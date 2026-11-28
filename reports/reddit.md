@@ -1,24 +1,24 @@
 # Reddit launch - what happens after the click
 
-Collected 2026-11-27T15:08:22.601Z. Days are PST. Population: michi-maker sessions tagged utm_source=reddit, last 30 days. Our own and QA accounts excluded (124 sessions in the lookback), plus 40 test-link sessions (test_ codes, or utm_medium test or qa). Organic Reddit links (any utm_medium other than paid_social) are their own campaign row, never pooled into an ad.
+Collected 2026-11-28T15:08:08.660Z. Days are PST. Population: michi-maker sessions tagged utm_source=reddit, last 30 days. Our own and QA accounts excluded (122 sessions in the lookback), plus 40 test-link sessions (test_ codes, or utm_medium test or qa). Organic Reddit links (any utm_medium other than paid_social) are their own campaign row, never pooled into an ad.
 
 ## Last 7 days
 
 | step | sessions | of arrivals |
 |---|---:|---:|
-| Arrived from Reddit | 46 |  |
-| Reached the binder editor | 41 | 89% |
-| Saw the first prompt (pocket ring, or Complete on a seeded page) | 40 | 87% |
-| Opened the card browser | 0 | 0% |
-| Placed a card (own tap, or a Fill/Complete that placed) | 1 | 2% |
-| Took a guest taste (Find similar, Fill page) | 1 | 2% |
+| Arrived from Reddit | 72 |  |
+| Reached the binder editor | 65 | 90% |
+| Saw the first prompt (pocket ring, or Complete on a seeded page) | 64 | 89% |
+| Opened the card browser | 2 | 3% |
+| Placed a card (own tap, or a Fill/Complete that placed) | 3 | 4% |
+| Took a guest taste (Find similar, Fill page) | 3 | 4% |
 | Opened Fill page | 0 | 0% |
-| Met the create-account wall | 1 | 2% |
-| Tapped Create account | 1 | 2% |
-| Became an account | 1 | 2% |
+| Met the create-account wall | 3 | 4% |
+| Tapped Create account | 2 | 3% |
+| Became an account | 1 | 1% |
 | Made a binder public | 0 | 0% |
 
-Phone 0, desktop 46, unknown 0. Bounced 3. Median stay 5 s. Came back a later day 0. Accounts by hop 1, stitched by time 0.
+Phone 0, desktop 72, unknown 0. Bounced 4. Median stay 5 s. Came back a later day 0. Accounts by hop 1, stitched by time 0.
 
 No spend rows in the last 7 days (../marketing-studio/assets/qr/spend.yaml).
 
@@ -26,7 +26,7 @@ No spend rows in the last 7 days (../marketing-studio/assets/qr/spend.yaml).
 
 | campaign | spend | clicks | arrivals | editor | placed | accounts | sign-up rate | per account |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Campaign 3 (Desktop, Sign up) | - | - | 46 | 41 | 1 | 1 | 2.2% | - |
+| Campaign 3 (Desktop, Sign up) | - | - | 72 | 65 | 3 | 1 | 1.4% | - |
 
 Campaign 2 is every paid session whose link carried utm_content (only its ads do) and no other campaign name; the wizard arm is utm_campaign michi_wizard_2026_11 (phone ad group in Campaign 2, lands on the wizard once michi routes it); arrivals and accounts are the site's count, spend and clicks the ledger's.
 
@@ -34,7 +34,8 @@ Campaign 2 is every paid session whose link carried utm_content (only its ads do
 
 | day | arrivals | phone | editor | placed | taste | fill | wall | accounts | returned | median stay | spend |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-11-27 | 14 | 0 | 13 | 1 | 1 | 0 | 1 | 1 | 0 | 5 s | - |
+| 2026-11-28 | 7 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 4 s | - |
+| 2026-11-27 | 33 | 0 | 31 | 3 | 3 | 0 | 3 | 1 | 0 | 5 s | - |
 | 2026-11-26 | 31 | 0 | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 5 s | - |
 | 2026-11-22 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 s | - |
 | 2026-11-18 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 39 s | - |
@@ -57,13 +58,13 @@ Campaign 2 is every paid session whose link carried utm_content (only its ads do
 | 2026-11-01 | 633 | 608 | 573 | 14 | 9 | 3 | 12 | 2 | 21 | 12 s | $79.79 |
 | 2026-10-31 | 527 | 466 | 484 | 13 | 5 | 1 | 7 | 1 | 13 | 12 s | $83.30 |
 | 2026-10-30 | 521 | 480 | 456 | 14 | 10 | 2 | 10 | 1 | 17 | 13 s | $77.70 |
-| 2026-10-29 | 487 | 82 | 188 | 9 | 0 | 1 | 1 | 3 | 8 | 11 s | $50.98 |
+| 2026-10-29 | 433 | 82 | 183 | 9 | 0 | 1 | 1 | 3 | 5 | 10 s | $50.98 |
 
 ## Per deploy (30 days)
 
 | segment | from (UTC) | arrivals | editor | placed | taste | fill | wall | tap | accounts | returned |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| before | - | 409 | 135 | 8 | 0 | 0 | 0 | 0 | 3 | 7 |
+| before | - | 355 | 130 | 8 | 0 | 0 | 0 | 0 | 3 | 4 |
 | 5873b67 | 2026-10-30T04:14:47.662Z | 8 | 7 | 1 | 0 | 1 | 1 | 1 | 0 | 0 |
 | 7bc1d40 | 2026-10-30T05:19:51.067Z | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | b6ab3d7 | 2026-10-30T05:51:35.514Z | 57 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
@@ -177,15 +178,15 @@ Campaign 2 is every paid session whose link carried utm_content (only its ads do
 | c653222 | 2026-11-26T21:37:37.761Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 3c03370 | 2026-11-26T21:39:31.704Z | 10 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | c4c2646 | 2026-11-27T04:40:03.396Z | 3 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 74ca054 | 2026-11-27T05:24:53.578Z | 14 | 13 | 1 | 1 | 0 | 1 | 1 | 1 | 0 |
+| 74ca054 | 2026-11-27T05:24:53.578Z | 40 | 37 | 3 | 3 | 0 | 3 | 2 | 1 | 0 |
 
 ## Per creative (30 days)
 
 | code | label | arrivals | editor | placed | accounts | returned | spend |
 |---|---|---:|---:|---:|---:|---:|---:|
-| rd_rainbow_image | Reddit ad - Rainbow image | 2851 | 2425 | 131 | 23 | 132 | - |
-| rd_lidi_image | Reddit ad - Lidi image | 974 | 693 | 53 | 12 | 41 | - |
-| rd_coverflow_4x5 | Reddit ad - Coverflow video (feed) | 254 | 136 | 5 | 1 | 2 | - |
+| rd_rainbow_image | Reddit ad - Rainbow image | 2854 | 2446 | 133 | 23 | 130 | - |
+| rd_lidi_image | Reddit ad - Lidi image | 951 | 692 | 53 | 12 | 40 | - |
+| rd_coverflow_4x5 | Reddit ad - Coverflow video (feed) | 246 | 135 | 5 | 1 | 2 | - |
 | (no code) | not in registry | 2 | 2 | 2 | 0 | 0 | - |
 
 > Fill page and the wall are recorded since michi 6d01a53 (2026-10-29 evening); the hop stitch since 7bc1d40 (2026-10-29 22:50 PT). Earlier zeros on those steps are blindness. Deploy markers since 2026-10-30 04:14 UTC.

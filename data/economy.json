@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-27T15:08:43.269Z",
+  "collectedAt": "2026-11-28T15:08:24.327Z",
   "windows": [
     "all",
     1,
@@ -12,8 +12,8 @@
     "doggle": {
       "currency": "points",
       "balances": {
-        "accounts": 13,
-        "outstanding": 13249,
+        "accounts": 14,
+        "outstanding": 13324,
         "excludedAccounts": 47,
         "distribution": {
           "buckets": [
@@ -25,31 +25,31 @@
           "byWindow": {
             "1": [
               0,
-              8,
+              9,
               3,
               2
             ],
             "7": [
               0,
-              8,
+              9,
               3,
               2
             ],
             "14": [
               0,
-              8,
+              9,
               3,
               2
             ],
             "30": [
               0,
-              8,
+              9,
               3,
               2
             ],
             "all": [
               0,
-              8,
+              9,
               3,
               2
             ]
@@ -58,34 +58,34 @@
       },
       "flows": {
         "1": {
-          "earned": 0,
+          "earned": 75,
           "spent": 0,
-          "rows": 0,
-          "earners": 0
+          "rows": 3,
+          "earners": 1
         },
         "7": {
-          "earned": 0,
+          "earned": 75,
           "spent": 0,
-          "rows": 0,
-          "earners": 0
+          "rows": 3,
+          "earners": 1
         },
         "14": {
-          "earned": 0,
+          "earned": 75,
           "spent": 0,
-          "rows": 0,
-          "earners": 0
+          "rows": 3,
+          "earners": 1
         },
         "30": {
-          "earned": 11104,
+          "earned": 11140,
           "spent": 0,
-          "rows": 71,
+          "rows": 72,
           "earners": 3
         },
         "all": {
-          "earned": 13249,
+          "earned": 13324,
           "spent": 0,
-          "rows": 171,
-          "earners": 13
+          "rows": 174,
+          "earners": 14
         }
       },
       "earnedDistribution": {
@@ -98,19 +98,19 @@
         "byWindow": {
           "1": [
             0,
-            0,
+            1,
             0,
             0
           ],
           "7": [
             0,
-            0,
+            1,
             0,
             0
           ],
           "14": [
             0,
-            0,
+            1,
             0,
             0
           ],
@@ -122,16 +122,55 @@
           ],
           "all": [
             0,
-            8,
+            9,
             3,
             2
           ]
         }
       },
       "byReason": {
-        "1": [],
-        "7": [],
-        "14": [],
+        "1": [
+          {
+            "category": "Onboarding",
+            "points": 60,
+            "rows": 2,
+            "users": 1
+          },
+          {
+            "category": "Login bonus",
+            "points": 15,
+            "rows": 1,
+            "users": 1
+          }
+        ],
+        "7": [
+          {
+            "category": "Onboarding",
+            "points": 60,
+            "rows": 2,
+            "users": 1
+          },
+          {
+            "category": "Login bonus",
+            "points": 15,
+            "rows": 1,
+            "users": 1
+          }
+        ],
+        "14": [
+          {
+            "category": "Onboarding",
+            "points": 60,
+            "rows": 2,
+            "users": 1
+          },
+          {
+            "category": "Login bonus",
+            "points": 15,
+            "rows": 1,
+            "users": 1
+          }
+        ],
         "30": [
           {
             "category": "Thank you for helping test Doggle",
@@ -141,15 +180,15 @@
           },
           {
             "category": "Login bonus",
-            "points": 369,
-            "rows": 15,
+            "points": 345,
+            "rows": 14,
             "users": 3
           },
           {
             "category": "Onboarding",
-            "points": 60,
-            "rows": 3,
-            "users": 2
+            "points": 120,
+            "rows": 5,
+            "users": 3
           },
           {
             "category": "Checked in at a dog place",
@@ -305,15 +344,15 @@
           },
           {
             "category": "Login bonus",
-            "points": 1497,
-            "rows": 71,
-            "users": 13
+            "points": 1512,
+            "rows": 72,
+            "users": 14
           },
           {
             "category": "Onboarding",
-            "points": 460,
-            "rows": 21,
-            "users": 11
+            "points": 520,
+            "rows": 23,
+            "users": 12
           },
           {
             "category": "Referral welcome",
@@ -599,13 +638,13 @@
         "counts": [
           0,
           0,
-          203,
+          206,
           0,
-          3844
+          3879
         ],
-        "users": 4047,
+        "users": 4085,
         "uncapped": 0,
-        "atCap": 3844
+        "atCap": 3879
       },
       "pagesPerBinder": {
         "app": "michi",
@@ -617,13 +656,13 @@
           "at / over cap"
         ],
         "counts": [
-          3686,
+          3720,
           122,
-          54,
-          17,
+          56,
+          18,
           52
         ],
-        "users": 3931,
+        "users": 3968,
         "uncapped": 0,
         "atCap": 52
       },
@@ -637,15 +676,15 @@
           "at / over cap"
         ],
         "counts": [
-          181,
+          185,
           59,
-          63,
-          42,
-          40
+          66,
+          39,
+          41
         ],
-        "users": 385,
+        "users": 390,
         "uncapped": 0,
-        "atCap": 40
+        "atCap": 41
       },
       "includedPrintsPerMonth": {
         "app": "michi",
@@ -684,7 +723,7 @@
           0
         ],
         "users": 0,
-        "uncapped": 1,
+        "uncapped": 2,
         "atCap": 0
       },
       "collections": {
@@ -701,11 +740,11 @@
           0,
           0,
           0,
-          191
+          196
         ],
-        "users": 191,
+        "users": 196,
         "uncapped": 0,
-        "atCap": 191
+        "atCap": 196
       },
       "cardsPerCollection": {
         "app": "tcgscan",
@@ -717,20 +756,20 @@
           "at / over cap"
         ],
         "counts": [
-          80,
-          6,
+          83,
+          7,
           6,
           2,
           4
         ],
-        "users": 98,
+        "users": 102,
         "uncapped": 0,
         "atCap": 4
       },
       "_accounts": {
-        "total": 8938,
-        "guests": 8519,
-        "excluded": 1464,
+        "total": 9012,
+        "guests": 8587,
+        "excluded": 1475,
         "excludedUsageRows": 195
       }
     }
