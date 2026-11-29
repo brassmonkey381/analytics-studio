@@ -638,7 +638,7 @@ function moneyGroups(id) {
       // was a subscription that ran out. Say which.
       const days = (Date.parse(r.expiresAt) - Date.parse(r.at)) / 86400000;
       const floor = r.interval === "year" ? 300 : r.interval === "month" ? 20 : 0;
-      const how = r.holiday || (floor && days < floor) ? `${r.holiday ? "holiday " : ""}trial ended ${end}, never charged` : `ended ${end}`;
+      const how = r.holiday || (floor && days < floor) ? `${r.holiday ? "holiday " : ""}trial ${r.cancelledAt ? `cancelled ${shortDate(r.cancelledAt)}` : `ended ${end}`}, never charged` : `ended ${end}`;
       g.lapsed.push({ who: r.user, what: `${tierName(r.product)}${r.interval ? ` ${r.interval}ly` : ""} · ${how}`, warn: false, sort: -Date.parse(r.expiresAt) });
     }
   }

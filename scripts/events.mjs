@@ -1484,6 +1484,24 @@ const isOneOff = (r) => String(r.product ?? "").startsWith("pdf_binder:");
 const HOLIDAY_TRIAL_ENDS = ["2027-01-01T08:00:00Z"].map((t) => Date.parse(t));
 const isHolidayTrial = (r) =>
   r.source === "stripe" && !!r.expires_at && HOLIDAY_TRIAL_ENDS.some((t) => Math.abs(Date.parse(r.expires_at) - t) < 3_600_000);
+// A FREE-DAYS ROW THAT OUTLIVED ITS CHECKOUT. Cancelling a holiday trial ends PRO at once (the
+// webhook ends the Stripe row at the moment of cancelling) but leaves pro_trials.expires_at on
+// Jan 1. Caught 2026-11-29: @gabe started a holiday trial at 23:28 UTC on Nov 27, cancelled at
+// 23:36, and the email listed them both "In trial, 33 days left" and "Lapsed". A running trial
+// row whose owner has a Stripe row granted within a day of the trial start, cancelled, and already
+// ended is that trial, over. Dropped from the running trials; the Lapsed line carries it.
+{
+  const endedEarly = purchaseRows.filter(
+    (r) => r.source === "stripe" && r.cancelled_at && r.expires_at && Date.parse(r.expires_at) < Date.now(),
+  );
+  for (let i = activeTrialRows.length - 1; i >= 0; i--) {
+    const t = activeTrialRows[i];
+    const start = Date.parse(t.started_at);
+    if (endedEarly.some((r) => r.app === t.app && r.user_id === t.user_id && Math.abs(Date.parse(r.ts) - start) < 86_400_000)) {
+      activeTrialRows.splice(i, 1);
+    }
+  }
+}
 function purchaseKind(r) {
   if (!PAYMENT_PROVIDERS.has(r.source ?? "")) return "comped";
   if (isOneOff(r)) return "oneoff";
