@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-28T15:08:24.327Z",
+  "collectedAt": "2026-11-29T15:08:20.738Z",
   "windows": [
     "all",
     1,
@@ -13,7 +13,7 @@
       "currency": "points",
       "balances": {
         "accounts": 14,
-        "outstanding": 13324,
+        "outstanding": 13339,
         "excludedAccounts": 47,
         "distribution": {
           "buckets": [
@@ -58,33 +58,33 @@
       },
       "flows": {
         "1": {
-          "earned": 75,
+          "earned": 15,
           "spent": 0,
-          "rows": 3,
+          "rows": 1,
           "earners": 1
         },
         "7": {
-          "earned": 75,
+          "earned": 90,
           "spent": 0,
-          "rows": 3,
-          "earners": 1
+          "rows": 4,
+          "earners": 2
         },
         "14": {
-          "earned": 75,
+          "earned": 90,
           "spent": 0,
-          "rows": 3,
-          "earners": 1
+          "rows": 4,
+          "earners": 2
         },
         "30": {
-          "earned": 11140,
+          "earned": 11032,
           "spent": 0,
-          "rows": 72,
-          "earners": 3
+          "rows": 65,
+          "earners": 4
         },
         "all": {
-          "earned": 13324,
+          "earned": 13339,
           "spent": 0,
-          "rows": 174,
+          "rows": 175,
           "earners": 14
         }
       },
@@ -104,19 +104,19 @@
           ],
           "7": [
             0,
-            1,
+            2,
             0,
             0
           ],
           "14": [
             0,
-            1,
+            2,
             0,
             0
           ],
           "30": [
             0,
-            1,
+            2,
             0,
             2
           ],
@@ -130,12 +130,6 @@
       },
       "byReason": {
         "1": [
-          {
-            "category": "Onboarding",
-            "points": 60,
-            "rows": 2,
-            "users": 1
-          },
           {
             "category": "Login bonus",
             "points": 15,
@@ -152,9 +146,9 @@
           },
           {
             "category": "Login bonus",
-            "points": 15,
-            "rows": 1,
-            "users": 1
+            "points": 30,
+            "rows": 2,
+            "users": 2
           }
         ],
         "14": [
@@ -166,9 +160,9 @@
           },
           {
             "category": "Login bonus",
-            "points": 15,
-            "rows": 1,
-            "users": 1
+            "points": 30,
+            "rows": 2,
+            "users": 2
           }
         ],
         "30": [
@@ -180,20 +174,14 @@
           },
           {
             "category": "Login bonus",
-            "points": 345,
-            "rows": 14,
-            "users": 3
+            "points": 312,
+            "rows": 13,
+            "users": 4
           },
           {
             "category": "Onboarding",
-            "points": 120,
-            "rows": 5,
-            "users": 3
-          },
-          {
-            "category": "Checked in at a dog place",
-            "points": 40,
-            "rows": 8,
+            "points": 60,
+            "rows": 2,
             "users": 1
           },
           {
@@ -231,6 +219,12 @@
             "points": 40,
             "rows": 2,
             "users": 2
+          },
+          {
+            "category": "Checked in at a dog place",
+            "points": 35,
+            "rows": 7,
+            "users": 1
           },
           {
             "category": "Park Pass tier 6",
@@ -317,22 +311,16 @@
             "users": 1
           },
           {
-            "category": "Vibe bonus",
-            "points": 15,
-            "rows": 3,
-            "users": 2
-          },
-          {
             "category": "Home visit",
             "points": 15,
             "rows": 1,
             "users": 1
           },
           {
-            "category": "Joined a group",
-            "points": 5,
-            "rows": 1,
-            "users": 1
+            "category": "Vibe bonus",
+            "points": 10,
+            "rows": 2,
+            "users": 2
           }
         ],
         "all": [
@@ -344,8 +332,8 @@
           },
           {
             "category": "Login bonus",
-            "points": 1512,
-            "rows": 72,
+            "points": 1527,
+            "rows": 73,
             "users": 14
           },
           {
@@ -638,13 +626,13 @@
         "counts": [
           0,
           0,
-          206,
+          207,
           0,
-          3879
+          3930
         ],
-        "users": 4085,
+        "users": 4137,
         "uncapped": 0,
-        "atCap": 3879
+        "atCap": 3930
       },
       "pagesPerBinder": {
         "app": "michi",
@@ -656,15 +644,15 @@
           "at / over cap"
         ],
         "counts": [
-          3720,
-          122,
-          56,
-          18,
-          52
+          3766,
+          123,
+          57,
+          19,
+          53
         ],
-        "users": 3968,
+        "users": 4018,
         "uncapped": 0,
-        "atCap": 52
+        "atCap": 53
       },
       "artUploads": {
         "app": "michi",
@@ -676,15 +664,15 @@
           "at / over cap"
         ],
         "counts": [
-          185,
-          59,
-          66,
-          39,
-          41
+          187,
+          58,
+          63,
+          43,
+          42
         ],
-        "users": 390,
+        "users": 393,
         "uncapped": 0,
-        "atCap": 41
+        "atCap": 42
       },
       "includedPrintsPerMonth": {
         "app": "michi",
@@ -740,11 +728,11 @@
           0,
           0,
           0,
-          196
+          199
         ],
-        "users": 196,
+        "users": 199,
         "uncapped": 0,
-        "atCap": 196
+        "atCap": 199
       },
       "cardsPerCollection": {
         "app": "tcgscan",
@@ -767,9 +755,9 @@
         "atCap": 4
       },
       "_accounts": {
-        "total": 9012,
-        "guests": 8587,
-        "excluded": 1475,
+        "total": 9096,
+        "guests": 8665,
+        "excluded": 1477,
         "excludedUsageRows": 195
       }
     }

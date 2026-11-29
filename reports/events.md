@@ -1,29 +1,29 @@
 # Event analytics — last 30 days
 
-Collected 2026-11-28T15:07:55.685Z. Own/QA/automated accounts excluded.
-Row cap: the lane fetches at most 50000 rows per project and hit it for michi-maker, tcgscan. Rows older than 2026-11-10 09:38:00.631059+00 were dropped, so any window reaching back past that point is a floor there; windows inside it are exact.
+Collected 2026-11-29T15:07:52.712Z. Own/QA/automated accounts excluded.
+Row cap: the lane fetches at most 50000 rows per project and hit it for michi-maker, tcgscan. Rows older than 2026-11-11 14:51:37.831+00 were dropped, so any window reaching back past that point is a floor there; windows inside it are exact.
 The HTML report carries a 24h / 7d / 14d / 30d toggle and hover rosters; this file is the 30d view.
 
 ## Michi-Maker
 
-6765 sessions · 43356 events · 206 accounts + 5023 guests · median session 11s
-Excluded: 953 sessions, 5273 events (our own, QA and automated accounts).
+6096 sessions · 43842 events · 211 accounts + 4414 guests · median session 11s
+Excluded: 942 sessions, 4782 events (our own, QA and automated accounts).
 
 | Window | Sessions | Events | People |
 | --- | ---: | ---: | ---: |
-| 24h | 122 | 3025 | 77 |
-| 7d | 567 | 15945 | 374 |
-| 14d | 1154 | 31026 | 779 |
-| 30d | 6765 | 43356 | 5229 |
+| 24h | 128 | 4421 | 103 |
+| 7d | 637 | 19118 | 421 |
+| 14d | 1131 | 32885 | 728 |
+| 30d | 6096 | 43842 | 4625 |
 
 ### PRO trial: awareness to activation
 
 _Of the people a trial can even be offered to, how many see it, and how many start one?_
 
-> **5023** of 5229 people in this window are guests and are not counted here. Guests are set aside, not counted as a drop-off. useTrial returns 'ineligible' with no session (use-trial.ts, the fetch effect returns early for guests), so TrialCta renders null and pro.offer_shown cannot fire for a signed-out visitor. Counting them made a structural impossibility look like a 95% leak. Their route into this population is the signup funnel above.
+> **4414** of 4625 people in this window are guests and are not counted here. Guests are set aside, not counted as a drop-off. useTrial returns 'ineligible' with no session (use-trial.ts, the fetch effect returns early for guests), so TrialCta renders null and pro.offer_shown cannot fire for a signed-out visitor. Counting them made a structural impossibility look like a 95% leak. Their route into this population is the signup funnel above.
 
-- **206** Signed-in account (100% of top)
-- **133** Did anything past the open (64.6% of top)
+- **211** Signed-in account (100% of top)
+- **134** Did anything past the open (63.5% of top)
 - **0** Was shown the PRO offer (0% of top)
 - **0** Started a PRO trial (0% of top)
 
@@ -31,7 +31,7 @@ _Of the people a trial can even be offered to, how many see it, and how many sta
 
 _When a plan limit actually stops someone, does the trial offer sitting there convert them?_
 
-- **90** Was stopped by a plan limit (1.7% of top)
+- **92** Was stopped by a plan limit (2% of top)
 - **0** Was shown the PRO offer (0% of top)
 - **0** Pressed start (0% of top)
 - **0** Started a PRO trial (0% of top)
@@ -40,37 +40,34 @@ _When a plan limit actually stops someone, does the trial offer sitting there co
 
 _Do people who open the app ever do the core thing it is for?_
 
-- **1267** Opened the app (24.2% of top)
-- **1244** Viewed a page (23.8% of top)
+- **1173** Opened the app (25.4% of top)
+- **1154** Viewed a page (25% of top)
 - **16** Tried a demo (0.3% of top)
-- **13** Made something real (0.2% of top)
+- **14** Made something real (0.3% of top)
 
 ### Guest to account
 
 _Do anonymous guests ever convert into real accounts, and does the upgrade actually complete?_
 
-- **5188** Started as a guest (100% of top)
-- **1225** Did anything at all (23.6% of top)
-- **83** Submitted the upgrade (1.6% of top) — see gap `upgrade_unconfirmed`
-- **83** Completed it (ground truth) (1.6% of top)
+- **4584** Started as a guest (100% of top)
+- **1134** Did anything at all (24.7% of top)
+- **85** Submitted the upgrade (1.9% of top) — see gap `upgrade_unconfirmed`
+- **85** Completed it (ground truth) (1.9% of top)
 
 ### Print & QR campaigns
 
 | Campaign | People | Sessions | Converted on a visit | Signups carrying the code |
 | --- | ---: | ---: | ---: | ---: |
-| `rd_rainbow_image` (reddit · paid_social) | 2462 | 2691 | 31 | 8 |
-| `rd_lidi_image` (reddit · paid_social) | 806 | 881 | 14 | 1 |
-| `rd_coverflow_4x5` (reddit · paid_social) | 199 | 212 | 0 | 0 |
+| `rd_rainbow_image` (reddit · paid_social) | 2311 | 2534 | 32 | 9 |
+| `rd_lidi_image` (reddit · paid_social) | 596 | 655 | 14 | 0 |
+| `rd_coverflow_4x5` (reddit · paid_social) | 55 | 59 | 0 | 0 |
 | `rd_lidi_video` (reddit · test) | 14 | 14 | 0 | 0 |
-| `ig_bio` (instagram · organic_social) | 8 | 8 | 0 | 0 |
+| `ig_bio` (instagram · organic_social) | 11 | 11 | 1 | 0 |
 | `sk_3c_a1_p1_four` (threads · organic_social) | 8 | 8 | 0 | 0 |
 | `sk_dr_a1_p1_four` (threads · organic_social) | 7 | 7 | 0 | 0 |
 | `ig_coverflow_loop` (instagram · organic_social) | 6 | 6 | 0 | 0 |
 | `sk_3c_g_story` (instagram · organic_social) | 4 | 4 | 0 | 0 |
-| `test_reddit_skip` (reddit · paid_social) | 2 | 2 | 0 | 0 |
-| `test` (reddit · cpc) | 2 | 2 | 0 | 0 |
 | `sk_3c_a1_p1_story` (instagram · organic_social) | 2 | 2 | 0 | 0 |
-| `test_reddit_new` (reddit · paid_social) | 1 | 1 | 0 | 0 |
 | `rd_rainbow_video` (reddit · test) | 1 | 1 | 0 | 0 |
 | `sk_dr_a1_p1_story` (instagram · organic_social) | 1 | 1 | 0 | 0 |
 | `sk_dr_group` (facebook · organic_social) | 1 | 1 | 0 | 0 |
@@ -84,122 +81,122 @@ _Do anonymous guests ever convert into real accounts, and does the upgrade actua
 
 | Wall | Where | Shown | People | Guests | How | Offer | Backed out |
 | --- | --- | ---: | ---: | ---: | --- | --- | --- |
-| `themeSearch` | binder_editor | 72 | 33 | 21 | dialog 27, toast 45 | upgrade 27, toast 45<br>_trial rendered on 0 of 72_ | not_now 6, close 17 |
-| `artUploads` | binder_editor | 45 | 21 | 7 | dialog 18, toast 27 | upgrade 18, toast 27<br>_trial rendered on 0 of 45_ | not_now 6, close 12 |
-| `findSimilar` | binder_editor | 38 | 16 | 7 | dialog 13, toast 25 | upgrade 13, toast 25<br>_trial rendered on 0 of 38_ | not_now 5, close 6 |
-| `binders` | my_binders | 32 | 27 | 21 | dialog 8, toast 24 | upgrade 8, toast 24<br>_trial rendered on 0 of 32_ | not_now 4, close 3 |
-| `pagesPerBinder` | binder_editor | 11 | 5 | 0 | dialog 7, toast 4 | upgrade 7, toast 4<br>_trial rendered on 0 of 11_ | not_now 1, close 6 |
+| `themeSearch` | binder_editor | 59 | 32 | 18 | dialog 22, toast 37 | upgrade 22, toast 37<br>_trial rendered on 0 of 59_ | not_now 4, close 16 |
+| `artUploads` | binder_editor | 50 | 21 | 7 | dialog 20, toast 30 | upgrade 20, toast 30<br>_trial rendered on 0 of 50_ | not_now 7, close 13 |
+| `binders` | my_binders | 40 | 32 | 24 | dialog 10, toast 30 | upgrade 10, toast 30<br>_trial rendered on 0 of 40_ | not_now 4, close 5 |
+| `findSimilar` | binder_editor | 39 | 17 | 7 | dialog 13, toast 26 | upgrade 13, toast 26<br>_trial rendered on 0 of 39_ | not_now 5, close 6 |
+| `pagesPerBinder` | binder_editor | 18 | 6 | 0 | dialog 8, toast 10 | upgrade 8, toast 10<br>_trial rendered on 0 of 18_ | not_now 2, close 6 |
 | `findSimilar` | browse | 6 | 5 | 4 | dialog 1, toast 5 | upgrade 1, toast 5<br>_trial rendered on 0 of 6_ | close 1 |
-| `themeSearch` | browse | 2 | 2 | 2 | toast 2 | toast 2<br>_trial rendered on 0 of 2_ | _none recorded_ |
 | `binders` | build_wizard | 1 | 1 | 1 | inline 1 | signin 1<br>_trial rendered on 0 of 1_ | _none recorded_ |
 | `binders` | browse | 1 | 1 | 1 | toast 1 | toast 1<br>_trial rendered on 0 of 1_ | _none recorded_ |
 | `pagesPerBinder` | home | 1 | 1 | 1 | toast 1 | toast 1<br>_trial rendered on 0 of 1_ | _none recorded_ |
+| `themeSearch` | browse | 1 | 1 | 1 | toast 1 | toast 1<br>_trial rendered on 0 of 1_ | _none recorded_ |
 
 A row is one wall — the `limit_key` and the surface it was met on. **Shown** counts impressions of the block, not people sitting at a cap: an account can be at 16 of 16 for weeks and emit nothing. The **Offer** column is two things: what the wall said it was about to draw, then what the stream saw render (a `pro.offer_shown` in the same session on the same `surface`, within a minute). Where they disagree, the second is the truth.
 
 | Prompt | Shown | People | What came back |
 | --- | ---: | ---: | --- |
-| The sharing attestation (`rights-attestation`) | 116 | 105 | accepted 35, dismissed 75, abandoned 1 _(+5 left with it open — tab shut before an answer)_ |
-| Their profile photo (`avatar-consent`) | 5 | 5 | dismissed 3, abandoned 3 |
+| The sharing attestation (`rights-attestation`) | 120 | 110 | accepted 40, dismissed 75, abandoned 1 _(+4 left with it open — tab shut before an answer)_ |
+| Their profile photo (`avatar-consent`) | 9 | 9 | accepted 2, dismissed 4, abandoned 4 |
 
 **dismissed** is a closed dialog, **abandoned** is a screen left with it open, **left with it open** is a tab shut before either — three different silences. Two of these are a privacy correction and a legal attestation: their numbers are a record of what was asked and answered, never a rate to drive up.
 
 ### What guests did past the open
 
-5188 people opened as a guest across 6261 sessions.
+4584 people opened as a guest across 5572 sessions.
 
-| How far they got | People | of 5188 |
+| How far they got | People | of 4584 |
 | --- | ---: | ---: |
-| Opened and left | 3961 | 76.3% |
-| Looked at a page or two | 359 | 6.9% |
-| Wandered the site | 159 | 3.1% |
-| Built something | 709 | 13.7% |
+| Opened and left | 3447 | 75.2% |
+| Looked at a page or two | 343 | 7.5% |
+| Wandered the site | 148 | 3.2% |
+| Built something | 646 | 14.1% |
 
-Of the 709 who built something, **88** created an account.
+Of the 646 who built something, **93** created an account.
 
-**70** guests walked to a pricing page; **0** saw the PRO offer. `TrialCta` renders only when `isSignedIn && !is_anonymous`, so a guest there sees no offer by design.
+**67** guests walked to a pricing page; **0** saw the PRO offer. `TrialCta` renders only when `isSignedIn && !is_anonymous`, so a guest there sees no offer by design.
 
 | Guest action | People | Times |
 | --- | ---: | ---: |
-| Created a binder (`binder.add`) | 696 | 754 |
-| Was shown the binder walkthrough (`walkthrough.shown`) | 665 | 746 |
-| Reached a walkthrough step (`walkthrough.step`) | 662 | 917 |
-| Added cards (`card.add`) | 623 | 3496 |
-| Skipped the landing page (tagged arrival) (`landing.skip`) | 481 | 481 |
-| Pressed a landing-page button (`landing.cta`) | 370 | 404 |
-| Left the walkthrough (`walkthrough.done`) | 310 | 326 |
-| Opened the new-binder wizard (`wizard.shown`) | 186 | 263 |
-| Picked a binder kind in the wizard (`wizard.kind`) | 168 | 262 |
-| Moved or swapped a pocket (`pocket.move`) | 140 | 5346 |
-| holiday.popup_shown (`holiday.popup_shown`) | 135 | 139 |
-| Pressed Create in the wizard (`wizard.create`) | 118 | 148 |
-| Added a page (`page.add`) | 117 | 548 |
-| Cleared pockets (`pocket.clear`) | 116 | 2049 |
-| Opened Complete page (`complete_open`) | 111 | 208 |
-| Saw a create-account wall (`signin.perk_shown`) | 108 | 204 |
-| Took a free taste of a PRO feature (`taste.used`) | 104 | 174 |
-| Started Google sign-in (`auth.oauth_start`) | 99 | 119 |
-| Was shown a prompt (`prompt.shown`) | 92 | 103 |
-| Answered a prompt (`prompt.answered`) | 91 | 101 |
-| Placed artwork (`pocket.art`) | 87 | 1565 |
-| Opened Arrange (`arrange_open`) | 86 | 430 |
-| Hit a plan limit (`cap.gate_shown`) | 86 | 200 |
-| Tried the theme search demo (`demo.theme_search`) | 85 | 420 |
-| Searched cards (`card.search`) | 85 | 216 |
-| Account created (`account.created`) | 83 | 93 |
-| Fill page composed (`autofill.run`) | 79 | 137 |
-| Ran a theme search that searched a synonym group (`similar_words.searched`) | 67 | 302 |
-| Was offered the daily puzzle (`puzzle.offer_shown`) | 57 | 151 |
-| Completed a page (`complete_pick`) | 53 | 72 |
-| Undo or redo (`editor.undo`) | 50 | 353 |
-| Changed the pocket grid (`binder.grid`) | 50 | 76 |
-| Searched stock art (`art.search`) | 40 | 132 |
-| Used the tray (`pocket.tray`) | 38 | 290 |
-| Removed a page (`page.remove`) | 33 | 144 |
-| pocket.art_edit (`pocket.art_edit`) | 32 | 240 |
-| Backed out of a limit (`cap.gate_dismissed`) | 32 | 60 |
-| Opened the daily puzzle (`puzzle.opened`) | 32 | 41 |
-| Changed the page background (`binder.background`) | 28 | 134 |
-| Opened Fill page (`autofill.open`) | 27 | 90 |
-| Deleted a binder (`binder.delete`) | 27 | 42 |
+| Created a binder (`binder.add`) | 634 | 708 |
+| Was shown the binder walkthrough (`walkthrough.shown`) | 604 | 702 |
+| Reached a walkthrough step (`walkthrough.step`) | 600 | 888 |
+| Added cards (`card.add`) | 562 | 3707 |
+| Skipped the landing page (tagged arrival) (`landing.skip`) | 413 | 413 |
+| Pressed a landing-page button (`landing.cta`) | 377 | 413 |
+| Left the walkthrough (`walkthrough.done`) | 296 | 318 |
+| holiday.popup_shown (`holiday.popup_shown`) | 207 | 213 |
+| Opened the new-binder wizard (`wizard.shown`) | 204 | 299 |
+| Picked a binder kind in the wizard (`wizard.kind`) | 186 | 307 |
+| Moved or swapped a pocket (`pocket.move`) | 144 | 5795 |
+| Pressed Create in the wizard (`wizard.create`) | 128 | 166 |
+| Cleared pockets (`pocket.clear`) | 122 | 2196 |
+| Added a page (`page.add`) | 119 | 538 |
+| Opened Complete page (`complete_open`) | 118 | 227 |
+| Saw a create-account wall (`signin.perk_shown`) | 108 | 195 |
+| Took a free taste of a PRO feature (`taste.used`) | 104 | 179 |
+| Started Google sign-in (`auth.oauth_start`) | 101 | 122 |
+| Was shown a prompt (`prompt.shown`) | 97 | 110 |
+| Answered a prompt (`prompt.answered`) | 96 | 108 |
+| Placed artwork (`pocket.art`) | 88 | 1760 |
+| Hit a plan limit (`cap.gate_shown`) | 88 | 207 |
+| Opened Arrange (`arrange_open`) | 85 | 415 |
+| Searched cards (`card.search`) | 85 | 222 |
+| Account created (`account.created`) | 85 | 96 |
+| Tried the theme search demo (`demo.theme_search`) | 84 | 378 |
+| Fill page composed (`autofill.run`) | 80 | 142 |
+| Ran a theme search that searched a synonym group (`similar_words.searched`) | 68 | 330 |
+| Completed a page (`complete_pick`) | 57 | 80 |
+| Was offered the daily puzzle (`puzzle.offer_shown`) | 55 | 159 |
+| Undo or redo (`editor.undo`) | 54 | 395 |
+| Changed the pocket grid (`binder.grid`) | 47 | 80 |
+| Used the tray (`pocket.tray`) | 40 | 297 |
+| Searched stock art (`art.search`) | 38 | 132 |
+| Deleted a binder (`binder.delete`) | 34 | 55 |
+| Backed out of a limit (`cap.gate_dismissed`) | 33 | 62 |
+| Removed a page (`page.remove`) | 32 | 129 |
+| Opened the daily puzzle (`puzzle.opened`) | 32 | 40 |
+| pocket.art_edit (`pocket.art_edit`) | 30 | 244 |
+| Changed the page background (`binder.background`) | 28 | 132 |
+| Made a binder public or private (`binder.public`) | 25 | 28 |
+| Opened Fill page (`autofill.open`) | 24 | 84 |
 | Picked a set over the page cap in the wizard (`wizard.cap_ask`) | 22 | 31 |
-| Saw the card-landed celebration (`walkthrough.celebration`) | 21 | 31 |
-| Made a binder public or private (`binder.public`) | 21 | 24 |
-| Signed in (`auth.login`) | 19 | 25 |
-| Google account already had a michi account (`auth.link_exists`) | 18 | 20 |
-| Previewed the print sheets (`print.preview`) | 16 | 27 |
+| Signed in (`auth.login`) | 21 | 28 |
+| Saw the card-landed celebration (`walkthrough.celebration`) | 20 | 29 |
+| Google account already had a michi account (`auth.link_exists`) | 19 | 19 |
 | Applied an arrangement (`arrange_pick`) | 16 | 26 |
-| Changed binder styling (`binder.style`) | 14 | 60 |
-| Set a pocket finish (`pocket.finish`) | 13 | 212 |
-| arrange_shuffle (`arrange_shuffle`) | 13 | 77 |
+| Changed binder styling (`binder.style`) | 15 | 65 |
+| Previewed the print sheets (`print.preview`) | 15 | 26 |
+| Set a pocket finish (`pocket.finish`) | 13 | 210 |
 | Tapped Create account on a wall (`signin.perk_click`) | 13 | 13 |
-| Opened Stripe Checkout (`offer.checkout_start`) | 12 | 17 |
-| Split an art piece (`pocket.split`) | 11 | 68 |
-| art.tidy (`art.tidy`) | 11 | 55 |
-| Guessed at the puzzle (`puzzle.guess_submitted`) | 10 | 60 |
-| Answered the puzzle offer (`puzzle.choice`) | 9 | 9 |
-| Reordered pages (`page.reorder`) | 8 | 128 |
-| Styled a pocket (`pocket.style`) | 8 | 44 |
+| arrange_shuffle (`arrange_shuffle`) | 12 | 72 |
+| Opened Stripe Checkout (`offer.checkout_start`) | 12 | 18 |
+| Guessed at the puzzle (`puzzle.guess_submitted`) | 11 | 67 |
+| art.tidy (`art.tidy`) | 11 | 53 |
+| Styled a pocket (`pocket.style`) | 10 | 73 |
+| Split an art piece (`pocket.split`) | 10 | 59 |
+| Reordered pages (`page.reorder`) | 8 | 166 |
+| Tried the example import (`demo.csv_import`) | 8 | 17 |
 | Tried tri-color search (`demo.tricolor_search`) | 8 | 10 |
-| Tried the example import (`demo.csv_import`) | 7 | 16 |
-| Sign-in return ended without an account (`auth.callback_failed`) | 6 | 10 |
-| Started a PRO trial (`trial.start`) | 6 | 6 |
-| puzzle.revealed (`puzzle.revealed`) | 6 | 6 |
+| Answered the puzzle offer (`puzzle.choice`) | 8 | 8 |
+| puzzle.revealed (`puzzle.revealed`) | 7 | 7 |
+| Sign-in return ended without an account (`auth.callback_failed`) | 6 | 7 |
 | Opened the wishlist (`wishlist.shown`) | 6 | 6 |
-| holiday.popup_cta (`holiday.popup_cta`) | 5 | 5 |
-| csv.analyzed (`csv.analyzed`) | 4 | 132 |
-| CSV import failed (`csv.import_failed`) | 4 | 39 |
-| Handed a binder page out as a picture (`page.picture`) | 4 | 21 |
-| Merged art pieces (`pocket.merge`) | 3 | 95 |
+| holiday.popup_cta (`holiday.popup_cta`) | 6 | 6 |
+| Started a PRO trial (`trial.start`) | 5 | 5 |
+| csv.analyzed (`csv.analyzed`) | 3 | 77 |
+| CSV import failed (`csv.import_failed`) | 3 | 33 |
+| Changed a binder cover (`binder.cover`) | 3 | 20 |
+| Handed a binder page out as a picture (`page.picture`) | 3 | 20 |
 | Solved the daily puzzle (`puzzle.solved`) | 3 | 5 |
 | Renamed a binder (`binder.rename`) | 3 | 3 |
-| Changed a binder cover (`binder.cover`) | 2 | 11 |
-| Imported a CSV (`csv.import`) | 2 | 8 |
+| Checkout could not be opened (`offer.checkout_failed`) | 3 | 3 |
+| Merged art pieces (`pocket.merge`) | 2 | 86 |
 | collector.binder (`collector.binder`) | 2 | 3 |
 | Clicked out to a store (`affiliate.click`) | 2 | 2 |
 | collector.print (`collector.print`) | 2 | 2 |
 | Opened the feedback form (`feedback.shown`) | 2 | 2 |
-| Checkout could not be opened (`offer.checkout_failed`) | 2 | 2 |
+| Imported a CSV (`csv.import`) | 1 | 7 |
 | Chose the pages a share shows (`share.pages_featured`) | 1 | 3 |
 | Shared a card picture (`card.picture`) | 1 | 1 |
 | Shared a binder link (`share.link`) | 1 | 1 |
@@ -211,107 +208,107 @@ Of the 709 who built something, **88** created an account.
 
 | Route guests reached | People | Views |
 | --- | ---: | ---: |
-| `/` | 976 | 1764 |
-| `/binder/:id` | 844 | 1852 |
-| `/my-binders` | 639 | 1106 |
-| `/welcome` | 263 | 307 |
-| `/new-binder` | 185 | 301 |
-| `/discover` | 114 | 265 |
-| `/auth-callback` | 97 | 119 |
-| `/michi-method` | 85 | 138 |
-| `/plans` _(pricing)_ | 70 | 157 |
-| `/browse` | 64 | 118 |
-| `/collect` | 49 | 69 |
-| `/learn` | 42 | 60 |
+| `/` | 903 | 1706 |
+| `/binder/:id` | 779 | 1826 |
+| `/my-binders` | 569 | 1032 |
+| `/welcome` | 226 | 260 |
+| `/new-binder` | 203 | 347 |
+| `/discover` | 115 | 265 |
+| `/auth-callback` | 100 | 121 |
+| `/michi-method` | 77 | 128 |
+| `/plans` _(pricing)_ | 67 | 158 |
+| `/browse` | 61 | 116 |
+| `/collect` | 44 | 64 |
+| `/learn` | 38 | 56 |
 
 | Event | Fired | People |
 | --- | ---: | ---: |
-| Left a page (dwell recorded) (`page.leave`) | 9794 | 1098 |
-| Viewed a page (`page.view`) | 6921 | 1248 |
-| Moved or swapped a pocket (`pocket.move`) | 5679 | 149 |
-| Added cards (`card.add`) | 3941 | 633 |
-| Cleared pockets (`pocket.clear`) | 2202 | 126 |
-| Session started (`session.start`) | 1785 | 1267 |
-| Placed artwork (`pocket.art`) | 1667 | 92 |
-| Reached a walkthrough step (`walkthrough.step`) | 927 | 665 |
-| Created a binder (`binder.add`) | 766 | 705 |
-| Was shown the binder walkthrough (`walkthrough.shown`) | 751 | 668 |
-| Added a page (`page.add`) | 624 | 128 |
-| Skipped the landing page (tagged arrival) (`landing.skip`) | 482 | 482 |
-| Opened Arrange (`arrange_open`) | 464 | 90 |
-| Tried the theme search demo (`demo.theme_search`) | 423 | 87 |
-| Pressed a landing-page button (`landing.cta`) | 405 | 371 |
-| Undo or redo (`editor.undo`) | 399 | 58 |
-| Left the walkthrough (`walkthrough.done`) | 328 | 312 |
-| Ran a theme search that searched a synonym group (`similar_words.searched`) | 304 | 68 |
-| Used the tray (`pocket.tray`) | 301 | 39 |
-| Opened the new-binder wizard (`wizard.shown`) | 265 | 188 |
-| Picked a binder kind in the wizard (`wizard.kind`) | 264 | 170 |
-| pocket.art_edit (`pocket.art_edit`) | 260 | 35 |
-| Set a pocket finish (`pocket.finish`) | 247 | 14 |
-| Searched cards (`card.search`) | 228 | 91 |
-| Saw a create-account wall (`signin.perk_shown`) | 221 | 116 |
-| Hit a plan limit (`cap.gate_shown`) | 209 | 90 |
-| Opened Complete page (`complete_open`) | 208 | 111 |
-| Was offered the daily puzzle (`puzzle.offer_shown`) | 186 | 69 |
-| Took a free taste of a PRO feature (`taste.used`) | 183 | 106 |
-| Reordered pages (`page.reorder`) | 150 | 11 |
-| Removed a page (`page.remove`) | 149 | 36 |
-| Pressed Create in the wizard (`wizard.create`) | 149 | 119 |
-| Fill page composed (`autofill.run`) | 144 | 80 |
-| holiday.popup_shown (`holiday.popup_shown`) | 142 | 138 |
-| Changed the page background (`binder.background`) | 137 | 30 |
-| Searched stock art (`art.search`) | 132 | 40 |
-| csv.analyzed (`csv.analyzed`) | 132 | 4 |
-| Was shown a prompt (`prompt.shown`) | 121 | 107 |
-| Started Google sign-in (`auth.oauth_start`) | 119 | 99 |
-| Answered a prompt (`prompt.answered`) | 117 | 104 |
-| Opened Fill page (`autofill.open`) | 104 | 30 |
-| Account created (`account.created`) | 96 | 85 |
-| Merged art pieces (`pocket.merge`) | 95 | 3 |
-| Changed the pocket grid (`binder.grid`) | 78 | 52 |
-| arrange_shuffle (`arrange_shuffle`) | 77 | 13 |
-| Split an art piece (`pocket.split`) | 74 | 13 |
-| Completed a page (`complete_pick`) | 72 | 53 |
-| Guessed at the puzzle (`puzzle.guess_submitted`) | 69 | 12 |
-| Backed out of a limit (`cap.gate_dismissed`) | 67 | 36 |
-| Changed binder styling (`binder.style`) | 60 | 14 |
-| art.tidy (`art.tidy`) | 55 | 11 |
-| Deleted a binder (`binder.delete`) | 46 | 29 |
-| Styled a pocket (`pocket.style`) | 46 | 9 |
-| Opened the daily puzzle (`puzzle.opened`) | 43 | 34 |
-| CSV import failed (`csv.import_failed`) | 39 | 4 |
-| Signed in (`auth.login`) | 35 | 25 |
-| Saw the card-landed celebration (`walkthrough.celebration`) | 31 | 21 |
+| Left a page (dwell recorded) (`page.leave`) | 9587 | 1018 |
+| Viewed a page (`page.view`) | 6712 | 1158 |
+| Moved or swapped a pocket (`pocket.move`) | 6111 | 153 |
+| Added cards (`card.add`) | 4137 | 572 |
+| Cleared pockets (`pocket.clear`) | 2326 | 132 |
+| Placed artwork (`pocket.art`) | 1856 | 92 |
+| Session started (`session.start`) | 1677 | 1173 |
+| Reached a walkthrough step (`walkthrough.step`) | 898 | 603 |
+| Created a binder (`binder.add`) | 720 | 643 |
+| Was shown the binder walkthrough (`walkthrough.shown`) | 707 | 607 |
+| Added a page (`page.add`) | 616 | 131 |
+| Opened Arrange (`arrange_open`) | 449 | 89 |
+| Undo or redo (`editor.undo`) | 438 | 62 |
+| Pressed a landing-page button (`landing.cta`) | 414 | 378 |
+| Skipped the landing page (tagged arrival) (`landing.skip`) | 413 | 413 |
+| Tried the theme search demo (`demo.theme_search`) | 383 | 87 |
+| Ran a theme search that searched a synonym group (`similar_words.searched`) | 333 | 70 |
+| Left the walkthrough (`walkthrough.done`) | 320 | 298 |
+| Picked a binder kind in the wizard (`wizard.kind`) | 309 | 188 |
+| Used the tray (`pocket.tray`) | 308 | 41 |
+| Opened the new-binder wizard (`wizard.shown`) | 301 | 206 |
+| pocket.art_edit (`pocket.art_edit`) | 264 | 33 |
+| Set a pocket finish (`pocket.finish`) | 244 | 14 |
+| Searched cards (`card.search`) | 238 | 91 |
+| Opened Complete page (`complete_open`) | 227 | 118 |
+| holiday.popup_shown (`holiday.popup_shown`) | 218 | 212 |
+| Hit a plan limit (`cap.gate_shown`) | 216 | 92 |
+| Saw a create-account wall (`signin.perk_shown`) | 210 | 115 |
+| Was offered the daily puzzle (`puzzle.offer_shown`) | 193 | 68 |
+| Took a free taste of a PRO feature (`taste.used`) | 188 | 106 |
+| Reordered pages (`page.reorder`) | 188 | 11 |
+| Pressed Create in the wizard (`wizard.create`) | 167 | 129 |
+| Fill page composed (`autofill.run`) | 149 | 81 |
+| Changed the page background (`binder.background`) | 135 | 30 |
+| Removed a page (`page.remove`) | 134 | 35 |
+| Searched stock art (`art.search`) | 132 | 38 |
+| Was shown a prompt (`prompt.shown`) | 129 | 112 |
+| Answered a prompt (`prompt.answered`) | 126 | 110 |
+| Started Google sign-in (`auth.oauth_start`) | 122 | 101 |
+| Account created (`account.created`) | 99 | 87 |
+| Opened Fill page (`autofill.open`) | 98 | 27 |
+| Merged art pieces (`pocket.merge`) | 86 | 2 |
+| Changed the pocket grid (`binder.grid`) | 82 | 49 |
+| Completed a page (`complete_pick`) | 80 | 57 |
+| csv.analyzed (`csv.analyzed`) | 77 | 3 |
+| Guessed at the puzzle (`puzzle.guess_submitted`) | 76 | 13 |
+| Styled a pocket (`pocket.style`) | 75 | 11 |
+| arrange_shuffle (`arrange_shuffle`) | 72 | 12 |
+| Backed out of a limit (`cap.gate_dismissed`) | 69 | 37 |
+| Changed binder styling (`binder.style`) | 65 | 15 |
+| Split an art piece (`pocket.split`) | 65 | 12 |
+| Deleted a binder (`binder.delete`) | 59 | 36 |
+| art.tidy (`art.tidy`) | 53 | 11 |
+| Opened the daily puzzle (`puzzle.opened`) | 42 | 34 |
+| Signed in (`auth.login`) | 37 | 27 |
+| Changed a binder cover (`binder.cover`) | 35 | 4 |
+| CSV import failed (`csv.import_failed`) | 33 | 3 |
 | Picked a set over the page cap in the wizard (`wizard.cap_ask`) | 31 | 22 |
+| Made a binder public or private (`binder.public`) | 30 | 27 |
+| Saw the card-landed celebration (`walkthrough.celebration`) | 29 | 20 |
 | Previewed the print sheets (`print.preview`) | 29 | 18 |
-| Made a binder public or private (`binder.public`) | 26 | 23 |
 | Applied an arrangement (`arrange_pick`) | 26 | 16 |
-| Changed a binder cover (`binder.cover`) | 26 | 3 |
-| Handed a binder page out as a picture (`page.picture`) | 21 | 4 |
-| Google account already had a michi account (`auth.link_exists`) | 20 | 18 |
+| Handed a binder page out as a picture (`page.picture`) | 20 | 3 |
+| Google account already had a michi account (`auth.link_exists`) | 19 | 19 |
 | Tried the example import (`demo.csv_import`) | 18 | 9 |
-| Opened Stripe Checkout (`offer.checkout_start`) | 17 | 12 |
-| Saw the returned-binder banner (`returned_binder.shown`) | 15 | 3 |
+| Opened Stripe Checkout (`offer.checkout_start`) | 18 | 12 |
+| Saw the returned-binder banner (`returned_binder.shown`) | 13 | 3 |
 | Tapped Create account on a wall (`signin.perk_click`) | 13 | 13 |
-| Sign-in return ended without an account (`auth.callback_failed`) | 10 | 6 |
 | Tried tri-color search (`demo.tricolor_search`) | 10 | 8 |
-| Answered the puzzle offer (`puzzle.choice`) | 9 | 9 |
-| Imported a CSV (`csv.import`) | 8 | 2 |
+| Answered the puzzle offer (`puzzle.choice`) | 8 | 8 |
+| puzzle.revealed (`puzzle.revealed`) | 7 | 7 |
 | Solved the daily puzzle (`puzzle.solved`) | 7 | 5 |
+| Sign-in return ended without an account (`auth.callback_failed`) | 7 | 6 |
 | Opened the wishlist (`wishlist.shown`) | 7 | 7 |
-| Started a PRO trial (`trial.start`) | 6 | 6 |
-| puzzle.revealed (`puzzle.revealed`) | 6 | 6 |
-| holiday.popup_cta (`holiday.popup_cta`) | 6 | 6 |
+| Imported a CSV (`csv.import`) | 7 | 1 |
+| holiday.popup_cta (`holiday.popup_cta`) | 7 | 7 |
 | Copied or moved a page to another binder (`page.send`) | 5 | 1 |
+| Started a PRO trial (`trial.start`) | 5 | 5 |
 | collector.binder (`collector.binder`) | 4 | 3 |
 | Renamed a binder (`binder.rename`) | 3 | 3 |
 | Clicked out to a store (`affiliate.click`) | 3 | 3 |
 | Chose the pages a share shows (`share.pages_featured`) | 3 | 1 |
+| Checkout could not be opened (`offer.checkout_failed`) | 3 | 3 |
 | collector.print (`collector.print`) | 2 | 2 |
 | Shared a binder link (`share.link`) | 2 | 2 |
 | Opened the feedback form (`feedback.shown`) | 2 | 2 |
-| Checkout could not be opened (`offer.checkout_failed`) | 2 | 2 |
 | Shared a card picture (`card.picture`) | 1 | 1 |
 | print.auto_download (`print.auto_download`) | 1 | 1 |
 | Downloaded print sheets (`print.download`) | 1 | 1 |
@@ -319,31 +316,31 @@ Of the 709 who built something, **88** created an account.
 | Downloaded the full-size share image (`share.hires`) | 1 | 1 |
 | Picked a share format (`share.format`) | 1 | 1 |
 
-Instrumentation: 90/116 events verified firing (all traffic, all time).
+Instrumentation: 88/116 events verified firing (all traffic, all time).
 
-Never fired by anyone (unverified): `deploy.live`, `returned_binder.open`, `returned_binder.dismiss`, `account.deleted`, `demo.curation`, `demo.print`, `compose.pages_kept`, `pro.offer_shown`, `pro.offer_declined`, `trial.start_click`, `trial.start_failed`, `search.no_results`, `tcgscan.pairing_click`, `wizard.preview`, `story.build`, `feedback.submitted`, `feedback.failed`, `wishlist.vote_failed`, `wishlist.submitted`, `wishlist.submit_failed`, `offer_checkout_start`, `puzzle.guess_failed`, `page.duplicate`, `page.swap`, `page.compact`, `art.link`
+Never fired by anyone (unverified): `deploy.live`, `returned_binder.open`, `returned_binder.dismiss`, `account.deleted`, `demo.curation`, `demo.print`, `compose.pages_kept`, `pro.offer_shown`, `pro.offer_declined`, `trial.start_click`, `trial.start_failed`, `search.no_results`, `tcgscan.pairing_click`, `wizard.chat`, `wizard.preview`, `story.build`, `feedback.submitted`, `feedback.failed`, `wishlist.vote_failed`, `wishlist.submitted`, `wishlist.submit_failed`, `offer_checkout_start`, `puzzle.guess_failed`, `binder.duplicate`, `page.duplicate`, `page.swap`, `page.compact`, `art.link`
 
-Works, but not yet from a real user: `names.ideas`, `names.ideas_limit`, `share.qr`, `binder.rebuild_from_tcgscan`, `wizard.chat`, `wizard.reveal`, `wizard.reveal_continue`, `binder.duplicate`
+Works, but not yet from a real user: `names.ideas`, `names.ideas_limit`, `share.qr`, `binder.rebuild_from_tcgscan`, `wizard.reveal`, `wizard.reveal_continue`
 
 Registered, not yet fired: `share.link_created`, `share.link_copied`, `share.link_opened`, `binder.reshare`
 
 ## TCGScan
 
-516 sessions · 1142 events · 7 accounts + 74 guests · median session 6s
-Excluded: 145 sessions, 229 events (our own, QA and automated accounts).
+508 sessions · 1145 events · 7 accounts + 71 guests · median session 6s
+Excluded: 139 sessions, 231 events (our own, QA and automated accounts).
 
 | Window | Sessions | Events | People |
 | --- | ---: | ---: | ---: |
-| 24h | 5 | 36 | 3 |
-| 7d | 12 | 104 | 9 |
-| 14d | 433 | 1092 | 30 |
-| 30d | 516 | 1142 | 81 |
+| 24h | 1 | 7 | 1 |
+| 7d | 13 | 111 | 10 |
+| 14d | 38 | 200 | 27 |
+| 30d | 508 | 1145 | 78 |
 
 ### PRO trial: awareness to activation
 
 _Of the people a trial can even be offered to, how many see it, and how many start one?_
 
-> **74** of 81 people in this window are guests and are not counted here. Guests are set aside, not counted as a drop-off. useTrial returns 'ineligible' with no session (use-trial.ts, the fetch effect returns early for guests), so TrialCta renders null and pro.offer_shown cannot fire for a signed-out visitor. Counting them made a structural impossibility look like a 95% leak. Their route into this population is the signup funnel above.
+> **71** of 78 people in this window are guests and are not counted here. Guests are set aside, not counted as a drop-off. useTrial returns 'ineligible' with no session (use-trial.ts, the fetch effect returns early for guests), so TrialCta renders null and pro.offer_shown cannot fire for a signed-out visitor. Counting them made a structural impossibility look like a 95% leak. Their route into this population is the signup funnel above.
 
 - **7** Signed-in account (100% of top)
 - **3** Did anything past the open (42.9% of top)
@@ -354,8 +351,8 @@ _Of the people a trial can even be offered to, how many see it, and how many sta
 
 _Do people who open the app ever do the core thing it is for?_
 
-- **39** Opened the app (48.1% of top)
-- **37** Viewed a page (45.7% of top)
+- **38** Opened the app (48.7% of top)
+- **36** Viewed a page (46.2% of top)
 - **0** Tried a demo (0% of top)
 - **0** Made something real (0% of top)
 
@@ -363,9 +360,9 @@ _Do people who open the app ever do the core thing it is for?_
 
 _Do anonymous guests ever convert into real accounts, and does the upgrade actually complete?_
 
-- **77** Started as a guest (100% of top)
-- **34** Did anything at all (44.2% of top)
-- **3** Submitted the upgrade (3.9% of top) — see gap `upgrade_unconfirmed`
+- **74** Started as a guest (100% of top)
+- **33** Did anything at all (44.6% of top)
+- **3** Submitted the upgrade (4.1% of top) — see gap `upgrade_unconfirmed`
 - **0** Completed it (ground truth) (0% of top)
 
 ### What we asked of people
@@ -380,14 +377,14 @@ A row is one wall — the `limit_key` and the surface it was met on. **Shown** c
 
 ### What guests did past the open
 
-77 people opened as a guest across 509 sessions.
+74 people opened as a guest across 501 sessions.
 
-| How far they got | People | of 77 |
+| How far they got | People | of 74 |
 | --- | ---: | ---: |
-| Opened and left | 43 | 55.8% |
-| Looked at a page or two | 12 | 15.6% |
-| Wandered the site | 17 | 22.1% |
-| Built something | 5 | 6.5% |
+| Opened and left | 41 | 55.4% |
+| Looked at a page or two | 10 | 13.5% |
+| Wandered the site | 18 | 24.3% |
+| Built something | 5 | 6.8% |
 
 Of the 5 who built something, **0** created an account.
 
@@ -409,10 +406,10 @@ Of the 5 who built something, **0** created an account.
 | Route guests reached | People | Views |
 | --- | ---: | ---: |
 | `/scan` | 28 | 52 |
-| `/` | 25 | 74 |
-| `/settings` | 13 | 36 |
-| `/browse` | 9 | 315 |
-| `/collection` | 9 | 47 |
+| `/` | 25 | 75 |
+| `/settings` | 14 | 37 |
+| `/browse` | 10 | 316 |
+| `/collection` | 10 | 48 |
 | `/plans` _(pricing)_ | 4 | 14 |
 | `/planned` | 3 | 5 |
 | `/auth-callback` | 3 | 3 |
@@ -423,8 +420,8 @@ Of the 5 who built something, **0** created an account.
 
 | Event | Fired | People |
 | --- | ---: | ---: |
-| Viewed a page (`page.view`) | 638 | 37 |
-| Session started (`session.start`) | 444 | 39 |
+| Viewed a page (`page.view`) | 642 | 36 |
+| Session started (`session.start`) | 443 | 38 |
 | Opened a card (`card.open`) | 26 | 2 |
 | Hit a plan limit (`cap.gate_shown`) | 6 | 4 |
 | Scanned a card (`scan.capture`) | 6 | 4 |
@@ -444,22 +441,22 @@ Works, but not yet from a real user: `collection.delete`, `collection.card_remov
 
 ## Doggle
 
-936 sessions · 3656 events · 3 accounts + 888 guests · median session 1s
-Excluded: 638 sessions, 4618 events (our own, QA and automated accounts).
+914 sessions · 3532 events · 4 accounts + 865 guests · median session 1s
+Excluded: 615 sessions, 4323 events (our own, QA and automated accounts).
 
 | Window | Sessions | Events | People |
 | --- | ---: | ---: | ---: |
-| 24h | 2 | 33 | 2 |
-| 7d | 9 | 68 | 7 |
-| 14d | 650 | 2562 | 636 |
-| 30d | 936 | 3656 | 891 |
+| 24h | 25 | 70 | 23 |
+| 7d | 34 | 138 | 30 |
+| 14d | 458 | 1402 | 442 |
+| 30d | 914 | 3532 | 869 |
 
 ### Visitor to account
 
 _Do signed-out visitors (QR scans included) become Doggle accounts?_
 
-- **890** Arrived signed out (100% of top)
-- **871** Viewed any screen (97.9% of top)
+- **866** Arrived signed out (100% of top)
+- **849** Viewed any screen (98% of top)
 - **2** Created an account (0.2% of top) — see gap `doggle_oauth_signup_untracked`
 - **1** Signed in on that visit (0.1% of top)
 
@@ -480,66 +477,57 @@ _Do signed-out visitors (QR scans included) become Doggle accounts?_
 
 ### What guests did past the open
 
-890 people opened as a guest across 909 sessions.
+866 people opened as a guest across 887 sessions.
 
-| How far they got | People | of 890 |
+| How far they got | People | of 866 |
 | --- | ---: | ---: |
-| Opened and left | 10 | 1.1% |
-| Looked at a page or two | 806 | 90.6% |
-| Wandered the site | 74 | 8.3% |
+| Opened and left | 9 | 1% |
+| Looked at a page or two | 788 | 91% |
+| Wandered the site | 69 | 8% |
 | Built something | 0 | 0% |
 
 | Guest action | People | Times |
 | --- | ---: | ---: |
-| Session revalidated (plumbing) (`session.check`) | 873 | 1184 |
-| Opened a Discover panel (`discover.tab`) | 22 | 32 |
+| Session revalidated (plumbing) (`session.check`) | 850 | 1144 |
+| Opened a Discover panel (`discover.tab`) | 21 | 31 |
 | Was shown a prompt (`prompt.shown`) | 3 | 3 |
-| recs.shown (`recs.shown`) | 2 | 5 |
 | Account created (`account.created`) | 2 | 2 |
-| Device reachable by push (`push.token_registered`) | 1 | 6 |
-| Tapped a notification (`push.opened`) | 1 | 3 |
-| Asked for location permission (`location.permission_requested`) | 1 | 2 |
-| location.status (`location.status`) | 1 | 2 |
-| Asked for push permission (`push.permission_requested`) | 1 | 1 |
-| Location permission answered (`location.permission_result`) | 1 | 1 |
-| Push permission answered (`push.permission_result`) | 1 | 1 |
 | Signed in (`auth.login`) | 1 | 1 |
+| recs.shown (`recs.shown`) | 1 | 1 |
 | recs.acted (`recs.acted`) | 1 | 1 |
 | Answered a prompt (`prompt.answered`) | 1 | 1 |
 
 | Route guests reached | People | Views |
 | --- | ---: | ---: |
-| `Landing` | 311 | 328 |
-| `Login` | 261 | 302 |
+| `Landing` | 270 | 287 |
+| `Login` | 257 | 298 |
 | `Blog` | 128 | 172 |
-| `BlogPost` | 92 | 105 |
-| `Home` | 63 | 88 |
-| `DogPlaceDetail` | 24 | 28 |
-| `DogProfile` | 24 | 24 |
+| `BlogPost` | 111 | 124 |
+| `Home` | 62 | 79 |
 | `MeetupDetail` | 24 | 24 |
-| `Discover` | 22 | 22 |
+| `DogPlaceDetail` | 23 | 27 |
+| `DogProfile` | 23 | 23 |
 | `Settings` | 21 | 31 |
+| `Discover` | 21 | 21 |
 | `PrivacyPolicy` | 20 | 20 |
 | `InviteLanding` | 20 | 20 |
 
 | Event | Fired | People |
 | --- | ---: | ---: |
-| Viewed a page (`page.view`) | 1419 | 872 |
-| Session revalidated (plumbing) (`session.check`) | 1211 | 874 |
-| Session started (`session.start`) | 917 | 868 |
-| Opened a Discover panel (`discover.tab`) | 36 | 23 |
-| Device reachable by push (`push.token_registered`) | 19 | 2 |
+| Viewed a page (`page.view`) | 1367 | 852 |
+| Session revalidated (plumbing) (`session.check`) | 1176 | 853 |
+| Session started (`session.start`) | 894 | 849 |
+| Opened a Discover panel (`discover.tab`) | 35 | 22 |
+| Device reachable by push (`push.token_registered`) | 15 | 2 |
 | recs.shown (`recs.shown`) | 14 | 3 |
 | location.status (`location.status`) | 11 | 2 |
-| Tapped a notification (`push.opened`) | 6 | 2 |
-| Checked in at a place (`checkin.create`) | 4 | 1 |
-| Asked for location permission (`location.permission_requested`) | 4 | 2 |
-| Location permission answered (`location.permission_result`) | 3 | 2 |
+| Tapped a notification (`push.opened`) | 3 | 2 |
+| Checked in at a place (`checkin.create`) | 3 | 1 |
 | recs.acted (`recs.acted`) | 3 | 2 |
 | Was shown a prompt (`prompt.shown`) | 3 | 3 |
+| Asked for location permission (`location.permission_requested`) | 2 | 1 |
+| Location permission answered (`location.permission_result`) | 2 | 1 |
 | Account created (`account.created`) | 2 | 2 |
-| Asked for push permission (`push.permission_requested`) | 1 | 1 |
-| Push permission answered (`push.permission_result`) | 1 | 1 |
 | Signed in (`auth.login`) | 1 | 1 |
 | Answered a prompt (`prompt.answered`) | 1 | 1 |
 
@@ -547,18 +535,18 @@ Instrumentation: 21/24 events verified firing (all traffic, all time).
 
 Never fired by anyone (unverified): `walk.cancel`, `session.expired`, `auth.signout_decision`
 
-Works, but not yet from a real user: `walk.start`, `walk.end`, `checkin.out`, `checkin.failed`, `session.recovered`, `session.unreachable`
+Works, but not yet from a real user: `push.permission_requested`, `push.permission_result`, `walk.start`, `walk.end`, `checkin.out`, `checkin.failed`, `session.recovered`, `session.unreachable`
 
 ## Pickleague
 
 404 sessions · 1408 events · 0 accounts + 331 guests · median session 1s
-Excluded: 160 sessions, 2314 events (our own, QA and automated accounts).
+Excluded: 143 sessions, 1973 events (our own, QA and automated accounts).
 
 | Window | Sessions | Events | People |
 | --- | ---: | ---: | ---: |
-| 24h | 1 | 2 | 1 |
+| 24h | 0 | 0 | 0 |
 | 7d | 21 | 40 | 19 |
-| 14d | 227 | 444 | 224 |
+| 14d | 74 | 138 | 71 |
 | 30d | 404 | 1408 | 331 |
 
 ### Visitor to account

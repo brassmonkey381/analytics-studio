@@ -1,8 +1,8 @@
 # Print & QR campaigns
 
-Collected 2026-11-28T15:08:05.735Z. All-time unless a window is named.
+Collected 2026-11-29T15:08:03.324Z. All-time unless a window is named.
 
-**3915 campaign arrivals** across 4 apps.
+**3951 campaign arrivals** across 4 apps.
 
 > 218 `?code=` arrival(s) ignored: OAuth sign-in callback codes (UUIDs), not campaigns. michi stopped recording them on 2026-10-29; these are older rows.
 
@@ -10,12 +10,12 @@ Collected 2026-11-28T15:08:05.735Z. All-time unless a window is named.
 
 | Campaign | Code | Arrivals | People | Went further | Became members | Came back |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Reddit ad - Rainbow image | `rd_rainbow_image` | 2714 | 2484 | 542 | 30 | 209 |
+| Reddit ad - Rainbow image | `rd_rainbow_image` | 2747 | 2516 | 556 | 31 | 212 |
 | Reddit ad - Lidi image | `rd_lidi_image` | 904 | 829 | 160 | 11 | 89 |
 | Reddit ad - Coverflow video (feed) | `rd_coverflow_4x5` | 220 | 207 | 14 | 0 | 9 |
 | Reddit ad - Lidi video | `rd_lidi_video` | 14 | 14 | 13 | 0 | 0 |
+| (unregistered) | `ig_bio` | 11 | 11 | 7 | 1 | 2 |
 | Instagram link in bio - Coverflow loop | `ig_coverflow_loop` | 10 | 10 | 1 | 0 | 1 |
-| (unregistered) | `ig_bio` | 8 | 8 | 4 | 0 | 1 |
 | (unregistered) | `sk_3c_a1_p1_four` | 8 | 8 | 0 | 0 | 0 |
 | (unregistered) | `sk_dr_a1_p1_four` | 7 | 7 | 0 | 0 | 0 |
 | (unregistered) | `sk_3c_g_story` | 4 | 4 | 0 | 0 | 0 |
@@ -68,7 +68,7 @@ No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from
 | Reddit ad - Coverflow video (desktop) | michi-maker | `rd_coverflow_16x9` | reddit paid ad | 0 | 0 |
 | Reddit ad - Lidi video | michi-maker | `rd_lidi_video` | reddit paid ad | 14 | 0 |
 | Reddit ad - Lidi image | michi-maker | `rd_lidi_image` | reddit paid ad | 904 | 11 |
-| Reddit ad - Rainbow image | michi-maker | `rd_rainbow_image` | reddit paid ad | 2714 | 30 |
+| Reddit ad - Rainbow image | michi-maker | `rd_rainbow_image` | reddit paid ad | 2747 | 31 |
 | Reddit ad - Max (one link for the campaign) | michi-maker | `rd_max` | reddit paid ad | 0 | 0 |
 | r/michimaker post - Coverflow loop | michi-maker | `rd_sub_coverflow_loop` | reddit organic post | 0 | 0 |
 | Reddit organic post - Coverflow loop | michi-maker | `rd_coverflow_loop` | reddit organic post | 0 | 0 |
@@ -81,8 +81,8 @@ All traffic, all time, exclusions included — capture is a property of the depl
 
 | App | Sessions | With landing route | With a code | With device id | Capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Michi-Maker | 12793 | 11783 | 4194 | 12304 | a code was recorded 2026-08-27 |
-| TCGScan | 1783 | 1614 | 8 | 1646 | a code was recorded 2026-10-11 |
-| Doggle | 2757 | 2635 | 27 | 2757 | a code was recorded 2026-08-13 |
+| Michi-Maker | 12930 | 11908 | 4227 | 12441 | a code was recorded 2026-08-27 |
+| TCGScan | 1785 | 1616 | 8 | 1648 | a code was recorded 2026-10-11 |
+| Doggle | 2782 | 2655 | 27 | 2782 | a code was recorded 2026-08-13 |
 | Pickleague | 867 | 813 | 0 | 867 | routes yes, never a code — a zero cannot be told from an unshipped build |
 
