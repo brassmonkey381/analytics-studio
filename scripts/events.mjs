@@ -149,10 +149,15 @@ const pricingRoutes = new Set(
 // Stripe checkout trial started inside the holiday window, when every checkout trial ends Jan 1
 // (go-live 2026-11-27; from Dec 30 they fall back to 3 days). Hoisted
 // because computeWindow runs before the HOLIDAY_TRIAL_ENDS block further down.
+// Per michi (stripe-checkout index.ts:1010-1018, 2026-11-27): a holiday checkout writes the usual
+// trial.start via 'stripe'; new ones from ship 334e36a add props.holiday = true. Bundle keys
+// (bundle_pro*) and the tcgscan app never get the holiday trial.
 function isHolidayTrialStart(e) {
-  if (e.props?.via === "holiday") return true;
+  if (e.props?.holiday === true || e.props?.via === "holiday") return true;
+  if (e.app !== "michi" || e.props?.via !== "stripe") return false;
+  if (String(e.props?.lookup_key ?? "").startsWith("bundle_pro")) return false;
   const t = Date.parse(String(e.ts).replace(" ", "T").replace(/([+-]\d{2})$/, "$1:00"));
-  return e.props?.via === "stripe" && t >= Date.parse("2026-11-27T00:00:00Z") && t < Date.parse("2026-12-30T08:00:00Z");
+  return t >= Date.parse("2026-11-27T00:00:00Z") && t < Date.parse("2026-12-30T08:00:00Z");
 }
 
 function labelFor(name) {
