@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-29T15:08:20.738Z",
+  "collectedAt": "2026-11-30T15:08:24.247Z",
   "windows": [
     "all",
     1,
@@ -58,10 +58,10 @@
       },
       "flows": {
         "1": {
-          "earned": 15,
+          "earned": 0,
           "spent": 0,
-          "rows": 1,
-          "earners": 1
+          "rows": 0,
+          "earners": 0
         },
         "7": {
           "earned": 90,
@@ -76,9 +76,9 @@
           "earners": 2
         },
         "30": {
-          "earned": 11032,
+          "earned": 11008,
           "spent": 0,
-          "rows": 65,
+          "rows": 64,
           "earners": 4
         },
         "all": {
@@ -98,7 +98,7 @@
         "byWindow": {
           "1": [
             0,
-            1,
+            0,
             0,
             0
           ],
@@ -129,14 +129,7 @@
         }
       },
       "byReason": {
-        "1": [
-          {
-            "category": "Login bonus",
-            "points": 15,
-            "rows": 1,
-            "users": 1
-          }
-        ],
+        "1": [],
         "7": [
           {
             "category": "Onboarding",
@@ -174,8 +167,8 @@
           },
           {
             "category": "Login bonus",
-            "points": 312,
-            "rows": 13,
+            "points": 288,
+            "rows": 12,
             "users": 4
           },
           {
@@ -506,7 +499,7 @@
           }
         ]
       },
-      "excludedLedgerRows": 1149
+      "excludedLedgerRows": 1150
     },
     "pickleague": {
       "currency": "pickles",
@@ -626,13 +619,13 @@
         "counts": [
           0,
           0,
-          207,
+          209,
           0,
-          3930
+          3980
         ],
-        "users": 4137,
+        "users": 4189,
         "uncapped": 0,
-        "atCap": 3930
+        "atCap": 3980
       },
       "pagesPerBinder": {
         "app": "michi",
@@ -644,13 +637,13 @@
           "at / over cap"
         ],
         "counts": [
-          3766,
-          123,
-          57,
+          3813,
+          126,
+          59,
           19,
           53
         ],
-        "users": 4018,
+        "users": 4070,
         "uncapped": 0,
         "atCap": 53
       },
@@ -666,11 +659,11 @@
         "counts": [
           187,
           58,
-          63,
+          65,
           43,
           42
         ],
-        "users": 393,
+        "users": 395,
         "uncapped": 0,
         "atCap": 42
       },
@@ -728,11 +721,11 @@
           0,
           0,
           0,
-          199
+          205
         ],
-        "users": 199,
+        "users": 205,
         "uncapped": 0,
-        "atCap": 199
+        "atCap": 205
       },
       "cardsPerCollection": {
         "app": "tcgscan",
@@ -744,20 +737,20 @@
           "at / over cap"
         ],
         "counts": [
-          83,
+          84,
           7,
           6,
           2,
           4
         ],
-        "users": 102,
+        "users": 103,
         "uncapped": 0,
         "atCap": 4
       },
       "_accounts": {
-        "total": 9096,
-        "guests": 8665,
-        "excluded": 1477,
+        "total": 9226,
+        "guests": 8789,
+        "excluded": 1501,
         "excludedUsageRows": 195
       }
     }
