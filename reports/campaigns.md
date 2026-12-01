@@ -1,8 +1,8 @@
 # Print & QR campaigns
 
-Collected 2026-11-30T15:08:05.429Z. All-time unless a window is named.
+Collected 2026-12-01T15:08:09.466Z. All-time unless a window is named.
 
-**4025 campaign arrivals** across 4 apps.
+**4035 campaign arrivals** across 4 apps.
 
 > 218 `?code=` arrival(s) ignored: OAuth sign-in callback codes (UUIDs), not campaigns. michi stopped recording them on 2026-10-29; these are older rows.
 
@@ -10,8 +10,8 @@ Collected 2026-11-30T15:08:05.429Z. All-time unless a window is named.
 
 | Campaign | Code | Arrivals | People | Went further | Became members | Came back |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Reddit ad - Rainbow image | `rd_rainbow_image` | 2794 | 2556 | 572 | 31 | 214 |
-| Reddit ad - Lidi image | `rd_lidi_image` | 904 | 829 | 160 | 11 | 89 |
+| Reddit ad - Rainbow image | `rd_rainbow_image` | 2804 | 2565 | 575 | 31 | 214 |
+| Reddit ad - Lidi image | `rd_lidi_image` | 904 | 829 | 160 | 11 | 91 |
 | Reddit ad - Coverflow video (feed) | `rd_coverflow_4x5` | 220 | 207 | 14 | 0 | 9 |
 | (unregistered) | `shorts_2026_11` | 25 | 25 | 0 | 0 | 0 |
 | Reddit ad - Lidi video | `rd_lidi_video` | 14 | 14 | 13 | 0 | 0 |
@@ -32,7 +32,7 @@ Collected 2026-11-30T15:08:05.429Z. All-time unless a window is named.
 | (unregistered) | `sk_dr_b02_pin` | 1 | 1 | 0 | 0 | 0 |
 | (unregistered) | `sk_dr_group` | 1 | 1 | 0 | 0 | 0 |
 
-Excluded from the above: 151 from our own/QA accounts, 3 verification scan(s).
+Excluded from the above: 152 from our own/QA accounts, 3 verification scan(s).
 
 ## TCGScan
 
@@ -49,7 +49,7 @@ Excluded from the above: 0 from our own/QA accounts, 1 verification scan(s).
 
 ## Pickleague
 
-No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (813 of 867 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
+No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (827 of 881 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
 
 ## Printed codes
 
@@ -70,7 +70,7 @@ No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from
 | Reddit ad - Coverflow video (desktop) | michi-maker | `rd_coverflow_16x9` | reddit paid ad | 0 | 0 |
 | Reddit ad - Lidi video | michi-maker | `rd_lidi_video` | reddit paid ad | 14 | 0 |
 | Reddit ad - Lidi image | michi-maker | `rd_lidi_image` | reddit paid ad | 904 | 11 |
-| Reddit ad - Rainbow image | michi-maker | `rd_rainbow_image` | reddit paid ad | 2794 | 31 |
+| Reddit ad - Rainbow image | michi-maker | `rd_rainbow_image` | reddit paid ad | 2804 | 31 |
 | Reddit ad - Max (one link for the campaign) | michi-maker | `rd_max` | reddit paid ad | 0 | 0 |
 | r/michimaker post - Coverflow loop | michi-maker | `rd_sub_coverflow_loop` | reddit organic post | 0 | 0 |
 | Reddit organic post - Coverflow loop | michi-maker | `rd_coverflow_loop` | reddit organic post | 0 | 0 |
@@ -83,8 +83,8 @@ All traffic, all time, exclusions included — capture is a property of the depl
 
 | App | Sessions | With landing route | With a code | With device id | Capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Michi-Maker | 13115 | 12084 | 4274 | 12626 | a code was recorded 2026-08-27 |
-| TCGScan | 1791 | 1622 | 8 | 1654 | a code was recorded 2026-10-11 |
-| Doggle | 2784 | 2657 | 27 | 2784 | a code was recorded 2026-08-13 |
-| Pickleague | 867 | 813 | 0 | 867 | routes yes, never a code — a zero cannot be told from an unshipped build |
+| Michi-Maker | 13244 | 12213 | 4284 | 12755 | a code was recorded 2026-08-27 |
+| TCGScan | 1795 | 1626 | 8 | 1658 | a code was recorded 2026-10-11 |
+| Doggle | 2786 | 2659 | 27 | 2786 | a code was recorded 2026-08-13 |
+| Pickleague | 881 | 827 | 0 | 881 | routes yes, never a code — a zero cannot be told from an unshipped build |
 
