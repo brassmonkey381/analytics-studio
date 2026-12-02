@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T15:08:15.816Z",
+  "collectedAt": "2026-12-02T15:08:19.736Z",
   "windows": [
     "all",
     1,
@@ -15,7 +15,7 @@
         "1": {
           "tiers": {
             "free": {
-              "real": 1,
+              "real": 0,
               "excluded": 0,
               "bySource": {}
             },
@@ -36,8 +36,8 @@
             }
           },
           "guests": {
-            "real": 31,
-            "excluded": 35
+            "real": 21,
+            "excluded": 59
           },
           "paying": 0,
           "onTrial": 0
@@ -45,43 +45,8 @@
         "7": {
           "tiers": {
             "free": {
-              "real": 37,
+              "real": 34,
               "excluded": 0,
-              "bySource": {}
-            },
-            "trial": {
-              "real": 0,
-              "excluded": 0,
-              "bySource": {}
-            },
-            "pro": {
-              "real": 1,
-              "excluded": 0,
-              "bySource": {
-                "stripe": {
-                  "real": 1,
-                  "excluded": 0
-                }
-              }
-            },
-            "vip": {
-              "real": 0,
-              "excluded": 0,
-              "bySource": {}
-            }
-          },
-          "guests": {
-            "real": 386,
-            "excluded": 109
-          },
-          "paying": 1,
-          "onTrial": 0
-        },
-        "14": {
-          "tiers": {
-            "free": {
-              "real": 58,
-              "excluded": 1,
               "bySource": {}
             },
             "trial": {
@@ -106,17 +71,17 @@
             }
           },
           "guests": {
-            "real": 618,
-            "excluded": 203
+            "real": 381,
+            "excluded": 150
           },
           "paying": 2,
           "onTrial": 0
         },
-        "30": {
+        "14": {
           "tiers": {
             "free": {
-              "real": 165,
-              "excluded": 14,
+              "real": 55,
+              "excluded": 0,
               "bySource": {}
             },
             "trial": {
@@ -125,11 +90,11 @@
               "bySource": {}
             },
             "pro": {
-              "real": 5,
+              "real": 3,
               "excluded": 0,
               "bySource": {
                 "stripe": {
-                  "real": 5,
+                  "real": 3,
                   "excluded": 0
                 }
               }
@@ -141,16 +106,51 @@
             }
           },
           "guests": {
-            "real": 3690,
-            "excluded": 762
+            "real": 592,
+            "excluded": 246
           },
-          "paying": 5,
+          "paying": 3,
+          "onTrial": 0
+        },
+        "30": {
+          "tiers": {
+            "free": {
+              "real": 155,
+              "excluded": 14,
+              "bySource": {}
+            },
+            "trial": {
+              "real": 0,
+              "excluded": 0,
+              "bySource": {}
+            },
+            "pro": {
+              "real": 6,
+              "excluded": 0,
+              "bySource": {
+                "stripe": {
+                  "real": 6,
+                  "excluded": 0
+                }
+              }
+            },
+            "vip": {
+              "real": 0,
+              "excluded": 0,
+              "bySource": {}
+            }
+          },
+          "guests": {
+            "real": 3066,
+            "excluded": 809
+          },
+          "paying": 6,
           "onTrial": 0
         },
         "all": {
           "tiers": {
             "free": {
-              "real": 362,
+              "real": 361,
               "excluded": 60,
               "bySource": {}
             },
@@ -160,7 +160,7 @@
               "bySource": {}
             },
             "pro": {
-              "real": 13,
+              "real": 14,
               "excluded": 1,
               "bySource": {
                 "contest-first-annual": {
@@ -172,7 +172,7 @@
                   "excluded": 1
                 },
                 "stripe": {
-                  "real": 11,
+                  "real": 12,
                   "excluded": 0
                 }
               }
@@ -193,10 +193,10 @@
             }
           },
           "guests": {
-            "real": 7096,
-            "excluded": 1759
+            "real": 7117,
+            "excluded": 1818
           },
-          "paying": 11,
+          "paying": 12,
           "onTrial": 0
         }
       }
@@ -207,7 +207,7 @@
         "1": {
           "tiers": {
             "free": {
-              "real": 1,
+              "real": 0,
               "excluded": 0,
               "bySource": {}
             },
@@ -228,8 +228,8 @@
             }
           },
           "guests": {
-            "real": 31,
-            "excluded": 35
+            "real": 21,
+            "excluded": 59
           },
           "paying": 0,
           "onTrial": 0
@@ -237,7 +237,7 @@
         "7": {
           "tiers": {
             "free": {
-              "real": 38,
+              "real": 36,
               "excluded": 0,
               "bySource": {}
             },
@@ -258,8 +258,8 @@
             }
           },
           "guests": {
-            "real": 386,
-            "excluded": 109
+            "real": 381,
+            "excluded": 150
           },
           "paying": 0,
           "onTrial": 0
@@ -267,8 +267,8 @@
         "14": {
           "tiers": {
             "free": {
-              "real": 60,
-              "excluded": 1,
+              "real": 58,
+              "excluded": 0,
               "bySource": {}
             },
             "trial": {
@@ -288,8 +288,8 @@
             }
           },
           "guests": {
-            "real": 618,
-            "excluded": 203
+            "real": 592,
+            "excluded": 246
           },
           "paying": 0,
           "onTrial": 0
@@ -297,7 +297,7 @@
         "30": {
           "tiers": {
             "free": {
-              "real": 170,
+              "real": 161,
               "excluded": 14,
               "bySource": {}
             },
@@ -318,8 +318,8 @@
             }
           },
           "guests": {
-            "real": 3690,
-            "excluded": 762
+            "real": 3066,
+            "excluded": 809
           },
           "paying": 0,
           "onTrial": 0
@@ -358,8 +358,8 @@
             }
           },
           "guests": {
-            "real": 7096,
-            "excluded": 1759
+            "real": 7117,
+            "excluded": 1818
           },
           "paying": 0,
           "onTrial": 0

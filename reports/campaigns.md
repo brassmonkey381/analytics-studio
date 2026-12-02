@@ -1,6 +1,6 @@
 # Print & QR campaigns
 
-Collected 2026-12-01T15:08:09.466Z. All-time unless a window is named.
+Collected 2026-12-02T15:08:10.020Z. All-time unless a window is named.
 
 **4035 campaign arrivals** across 4 apps.
 
@@ -83,8 +83,8 @@ All traffic, all time, exclusions included — capture is a property of the depl
 
 | App | Sessions | With landing route | With a code | With device id | Capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Michi-Maker | 13244 | 12213 | 4284 | 12755 | a code was recorded 2026-08-27 |
-| TCGScan | 1795 | 1626 | 8 | 1658 | a code was recorded 2026-10-11 |
-| Doggle | 2786 | 2659 | 27 | 2786 | a code was recorded 2026-08-13 |
+| Michi-Maker | 13358 | 12324 | 4284 | 12869 | a code was recorded 2026-08-27 |
+| TCGScan | 1801 | 1631 | 8 | 1664 | a code was recorded 2026-10-11 |
+| Doggle | 2788 | 2661 | 27 | 2788 | a code was recorded 2026-08-13 |
 | Pickleague | 881 | 827 | 0 | 881 | routes yes, never a code — a zero cannot be told from an unshipped build |
 

@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T15:08:09.466Z",
+  "collectedAt": "2026-12-02T15:08:10.020Z",
   "windows": [
     "all",
     1,
@@ -208,34 +208,34 @@
   "capture": {
     "tcgscan": {
       "app": "tcgscan",
-      "sessions": 1795,
-      "with_landing": 1626,
+      "sessions": 1801,
+      "with_landing": 1631,
       "with_code": 8,
-      "with_device": 1658,
+      "with_device": 1664,
       "first_session": "2026-08-05 20:37:24.627618+00",
-      "last_session": "2026-11-30 22:59:39.514742+00",
+      "last_session": "2026-12-01 22:59:19.989648+00",
       "first_landing": "2026-08-06 22:18:20.778075+00",
       "first_code": "2026-10-12 06:35:47.090437+00"
     },
     "michi-maker": {
       "app": "michi",
-      "sessions": 13244,
-      "with_landing": 12213,
+      "sessions": 13358,
+      "with_landing": 12324,
       "with_code": 4284,
-      "with_device": 12755,
+      "with_device": 12869,
       "first_session": "2026-08-05 17:56:45.400525+00",
-      "last_session": "2026-12-01 14:46:04.183402+00",
+      "last_session": "2026-12-02 14:32:44.244198+00",
       "first_landing": "2026-08-06 04:23:49.041089+00",
       "first_code": "2026-08-27 08:45:13.296511+00"
     },
     "doggle": {
       "app": "doggle",
-      "sessions": 2786,
-      "with_landing": 2659,
+      "sessions": 2788,
+      "with_landing": 2661,
       "with_code": 27,
-      "with_device": 2786,
+      "with_device": 2788,
       "first_session": "2026-08-14 06:30:45.05467+00",
-      "last_session": "2026-12-01 04:36:24.149156+00",
+      "last_session": "2026-12-02 06:34:58.577356+00",
       "first_landing": "2026-08-14 06:53:00.533601+00",
       "first_code": "2026-08-14 06:53:00.533601+00"
     },
@@ -260,38 +260,19 @@
       "byWindow": {
         "1": {
           "totals": {
-            "arrivals": 10,
-            "campaigns": 1,
-            "people": 10,
-            "stayed": 3,
+            "arrivals": 0,
+            "campaigns": 0,
+            "people": 0,
+            "stayed": 0,
             "signedUp": 0,
             "returned": 0,
             "alreadyMembers": 0,
             "submittedSignups": 0,
             "signupsWithCode": 0,
-            "excludedArrivals": 1,
+            "excludedArrivals": 0,
             "verificationArrivals": 0
           },
-          "campaigns": [
-            {
-              "code": "rd_rainbow_image",
-              "label": "Reddit ad - Rainbow image",
-              "registryId": "michi-rd-rainbow-image",
-              "piece": "reddit paid ad",
-              "printed": null,
-              "registered": true,
-              "source": "reddit",
-              "medium": "paid_social",
-              "arrivals": 10,
-              "people": 10,
-              "stayed": 3,
-              "signedUp": 0,
-              "returned": 0,
-              "signupsWithCode": 0,
-              "firstSeen": "2026-11-30 15:36:02.066487+00",
-              "lastSeen": "2026-12-01 10:06:33.407847+00"
-            }
-          ],
+          "campaigns": [],
           "daily": null
         },
         "7": {
@@ -402,10 +383,6 @@
           ],
           "daily": [
             {
-              "day": "2026-11-25",
-              "arrivals": 0
-            },
-            {
               "day": "2026-11-26",
               "arrivals": 32
             },
@@ -428,14 +405,18 @@
             {
               "day": "2026-12-01",
               "arrivals": 1
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
         "14": {
           "totals": {
-            "arrivals": 196,
+            "arrivals": 194,
             "campaigns": 5,
-            "people": 189,
+            "people": 187,
             "stayed": 62,
             "signedUp": 4,
             "returned": 5,
@@ -455,13 +436,13 @@
               "registered": true,
               "source": "reddit",
               "medium": "paid_social",
-              "arrivals": 159,
-              "people": 152,
+              "arrivals": 158,
+              "people": 151,
               "stayed": 54,
               "signedUp": 3,
               "returned": 3,
               "signupsWithCode": 2,
-              "firstSeen": "2026-11-17 21:39:53.764814+00",
+              "firstSeen": "2026-11-18 23:35:37.554328+00",
               "lastSeen": "2026-12-01 10:06:33.407847+00"
             },
             {
@@ -491,13 +472,13 @@
               "registered": false,
               "source": "instagram",
               "medium": "organic_social",
-              "arrivals": 9,
-              "people": 9,
+              "arrivals": 8,
+              "people": 8,
               "stayed": 7,
               "signedUp": 1,
               "returned": 2,
               "signupsWithCode": 0,
-              "firstSeen": "2026-11-18 00:18:21.881785+00",
+              "firstSeen": "2026-11-23 01:34:00.989988+00",
               "lastSeen": "2026-11-29 13:49:37.946817+00"
             },
             {
@@ -538,10 +519,6 @@
             }
           ],
           "daily": [
-            {
-              "day": "2026-11-18",
-              "arrivals": 1
-            },
             {
               "day": "2026-11-19",
               "arrivals": 0
@@ -593,20 +570,24 @@
             {
               "day": "2026-12-01",
               "arrivals": 1
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
         "30": {
           "totals": {
-            "arrivals": 2428,
+            "arrivals": 1842,
             "campaigns": 20,
-            "people": 2169,
-            "stayed": 644,
-            "signedUp": 40,
-            "returned": 239,
+            "people": 1643,
+            "stayed": 580,
+            "signedUp": 37,
+            "returned": 193,
             "alreadyMembers": 8,
-            "submittedSignups": 32,
-            "signupsWithCode": 32,
+            "submittedSignups": 30,
+            "signupsWithCode": 30,
             "excludedArrivals": 145,
             "verificationArrivals": 0
           },
@@ -620,13 +601,13 @@
               "registered": true,
               "source": "reddit",
               "medium": "paid_social",
-              "arrivals": 1895,
-              "people": 1717,
-              "stayed": 499,
-              "signedUp": 30,
-              "returned": 180,
-              "signupsWithCode": 24,
-              "firstSeen": "2026-11-01 15:12:18.731827+00",
+              "arrivals": 1365,
+              "people": 1238,
+              "stayed": 442,
+              "signedUp": 27,
+              "returned": 139,
+              "signupsWithCode": 22,
+              "firstSeen": "2026-11-02 15:08:49.731426+00",
               "lastSeen": "2026-12-01 10:06:33.407847+00"
             },
             {
@@ -638,13 +619,13 @@
               "registered": true,
               "source": "reddit",
               "medium": "paid_social",
-              "arrivals": 442,
-              "people": 395,
-              "stayed": 129,
+              "arrivals": 388,
+              "people": 346,
+              "stayed": 122,
               "signedUp": 10,
-              "returned": 63,
+              "returned": 58,
               "signupsWithCode": 8,
-              "firstSeen": "2026-11-01 15:11:40.365006+00",
+              "firstSeen": "2026-11-02 16:30:18.341944+00",
               "lastSeen": "2026-11-10 20:22:24.812815+00"
             },
             {
@@ -756,24 +737,6 @@
               "lastSeen": "2026-11-04 03:51:20.793608+00"
             },
             {
-              "code": "rd_coverflow_4x5",
-              "label": "Reddit ad - Coverflow video (feed)",
-              "registryId": "michi-rd-coverflow-4x5",
-              "piece": "reddit paid ad",
-              "printed": null,
-              "registered": true,
-              "source": "reddit",
-              "medium": "paid_social",
-              "arrivals": 4,
-              "people": 4,
-              "stayed": 0,
-              "signedUp": 0,
-              "returned": 0,
-              "signupsWithCode": 0,
-              "firstSeen": "2026-11-02 11:27:25.416216+00",
-              "lastSeen": "2026-11-02 15:59:23.842773+00"
-            },
-            {
               "code": "sk_3c_g_story",
               "label": null,
               "registryId": null,
@@ -808,6 +771,24 @@
               "signupsWithCode": 0,
               "firstSeen": "2026-11-30 07:30:20.301444+00",
               "lastSeen": "2026-11-30 07:30:20.667048+00"
+            },
+            {
+              "code": "rd_coverflow_4x5",
+              "label": "Reddit ad - Coverflow video (feed)",
+              "registryId": "michi-rd-coverflow-4x5",
+              "piece": "reddit paid ad",
+              "printed": null,
+              "registered": true,
+              "source": "reddit",
+              "medium": "paid_social",
+              "arrivals": 2,
+              "people": 2,
+              "stayed": 0,
+              "signedUp": 0,
+              "returned": 0,
+              "signupsWithCode": 0,
+              "firstSeen": "2026-11-02 15:15:40.536496+00",
+              "lastSeen": "2026-11-02 15:59:23.842773+00"
             },
             {
               "code": "sk_3c_a1_p1_story",
@@ -974,10 +955,6 @@
           ],
           "daily": [
             {
-              "day": "2026-11-02",
-              "arrivals": 341
-            },
-            {
               "day": "2026-11-03",
               "arrivals": 166
             },
@@ -1092,6 +1069,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 1
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
@@ -1629,6 +1610,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 1
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         }
@@ -1821,10 +1806,6 @@
           "campaigns": [],
           "daily": [
             {
-              "day": "2026-11-25",
-              "arrivals": 0
-            },
-            {
               "day": "2026-11-26",
               "arrivals": 0
             },
@@ -1847,6 +1828,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
@@ -1866,10 +1851,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-18",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-19",
               "arrivals": 0
@@ -1921,6 +1902,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
@@ -1940,10 +1925,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-02",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-03",
               "arrivals": 0
@@ -2059,6 +2040,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
@@ -2078,10 +2063,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-25",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-26",
               "arrivals": 0
@@ -2104,6 +2085,10 @@
             },
             {
               "day": "2026-12-01",
+              "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
               "arrivals": 0
             }
           ]
@@ -2149,10 +2134,6 @@
           "campaigns": [],
           "daily": [
             {
-              "day": "2026-11-25",
-              "arrivals": 0
-            },
-            {
               "day": "2026-11-26",
               "arrivals": 0
             },
@@ -2175,15 +2156,19 @@
             {
               "day": "2026-12-01",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
         "14": {
           "totals": {
-            "arrivals": 10,
+            "arrivals": 2,
             "campaigns": 1,
-            "people": 10,
-            "stayed": 10,
+            "people": 2,
+            "stayed": 2,
             "signedUp": 0,
             "returned": 0,
             "alreadyMembers": 0,
@@ -2202,21 +2187,17 @@
               "registered": false,
               "source": "flyer",
               "medium": null,
-              "arrivals": 10,
-              "people": 10,
-              "stayed": 10,
+              "arrivals": 2,
+              "people": 2,
+              "stayed": 2,
               "signedUp": 0,
               "returned": 0,
               "signupsWithCode": 0,
-              "firstSeen": "2026-11-18 03:22:01.496276+00",
+              "firstSeen": "2026-11-18 19:29:41.076192+00",
               "lastSeen": "2026-11-18 19:34:11.122162+00"
             }
           ],
           "daily": [
-            {
-              "day": "2026-11-18",
-              "arrivals": 4
-            },
             {
               "day": "2026-11-19",
               "arrivals": 0
@@ -2268,6 +2249,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
@@ -2306,10 +2291,6 @@
             }
           ],
           "daily": [
-            {
-              "day": "2026-11-02",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-03",
               "arrivals": 0
@@ -2424,6 +2405,10 @@
             },
             {
               "day": "2026-12-01",
+              "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
               "arrivals": 0
             }
           ]
@@ -2836,6 +2821,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         }
@@ -2895,10 +2884,6 @@
           "campaigns": [],
           "daily": [
             {
-              "day": "2026-11-25",
-              "arrivals": 0
-            },
-            {
               "day": "2026-11-26",
               "arrivals": 0
             },
@@ -2921,6 +2906,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
@@ -2940,10 +2929,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-18",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-19",
               "arrivals": 0
@@ -2995,6 +2980,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
@@ -3014,10 +3003,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-02",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-03",
               "arrivals": 0
@@ -3133,6 +3118,10 @@
             {
               "day": "2026-12-01",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
+              "arrivals": 0
             }
           ]
         },
@@ -3152,10 +3141,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-25",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-26",
               "arrivals": 0
@@ -3178,6 +3163,10 @@
             },
             {
               "day": "2026-12-01",
+              "arrivals": 0
+            },
+            {
+              "day": "2026-12-02",
               "arrivals": 0
             }
           ]
