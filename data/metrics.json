@@ -902,13 +902,19 @@
           "new_users": 0,
           "dau_guest": 0,
           "new_guest": 0
+        },
+        "2026-12-03": {
+          "dau": 0,
+          "new_users": 0,
+          "dau_guest": 0,
+          "new_guest": 0
         }
       },
       "totalUsers": 20,
       "guestUsers": 0,
       "excludedUsers": 47,
       "coverage": null,
-      "lastCollected": "2026-12-02T15:07:05.357Z",
+      "lastCollected": "2026-12-03T15:07:05.471Z",
       "lastSource": "sql",
       "retention": {
         "total": 20,
@@ -1836,6 +1842,10 @@
         "active_7": 0,
         "active_14": 0,
         "active_30": 0
+      },
+      "lastError": {
+        "at": "2026-12-03T15:07:08.212Z",
+        "message": "Management API 500: {\"message\":\"Failed to check user auth status\"}"
       }
     },
     "michi-maker": {
@@ -2700,7 +2710,7 @@
           "new_guest": 6
         },
         "2026-11-26": {
-          "dau": 19,
+          "dau": 18,
           "new_users": 10,
           "dau_guest": 37,
           "new_guest": 37
@@ -2718,13 +2728,13 @@
           "new_guest": 45
         },
         "2026-11-29": {
-          "dau": 14,
+          "dau": 13,
           "new_users": 2,
           "dau_guest": 53,
           "new_guest": 49
         },
         "2026-11-30": {
-          "dau": 10,
+          "dau": 9,
           "new_users": 2,
           "dau_guest": 19,
           "new_guest": 17
@@ -2736,28 +2746,34 @@
           "new_guest": 8
         },
         "2026-12-02": {
-          "dau": 3,
+          "dau": 6,
+          "new_users": 1,
+          "dau_guest": 6,
+          "new_guest": 5
+        },
+        "2026-12-03": {
+          "dau": 2,
           "new_users": 0,
-          "dau_guest": 2,
-          "new_guest": 2
+          "dau_guest": 1,
+          "new_guest": 1
         }
       },
-      "totalUsers": 319,
-      "guestUsers": 3783,
+      "totalUsers": 321,
+      "guestUsers": 3787,
       "excludedUsers": 185,
       "coverage": {
-        "registered": 375,
-        "guest_sessions": 7117,
-        "excluded": 1881,
+        "registered": 377,
+        "guest_sessions": 7134,
+        "excluded": 1892,
         "no_activity": 46
       },
-      "lastCollected": "2026-12-02T15:07:25.439Z",
+      "lastCollected": "2026-12-03T15:07:24.631Z",
       "lastSource": "sql",
       "retention": {
-        "total": 319,
-        "active_7": 52,
-        "active_14": 78,
-        "active_30": 286
+        "total": 321,
+        "active_7": 50,
+        "active_14": 76,
+        "active_30": 287
       }
     },
     "tcgscan": {
@@ -3658,27 +3674,33 @@
           "new_guest": 0
         },
         "2026-12-02": {
+          "dau": 1,
+          "new_users": 1,
+          "dau_guest": 1,
+          "new_guest": 0
+        },
+        "2026-12-03": {
           "dau": 0,
           "new_users": 0,
-          "dau_guest": 1,
+          "dau_guest": 0,
           "new_guest": 0
         }
       },
-      "totalUsers": 105,
+      "totalUsers": 106,
       "guestUsers": 109,
       "excludedUsers": 56,
       "coverage": {
-        "registered": 376,
-        "guest_sessions": 7402,
-        "excluded": 1595,
+        "registered": 378,
+        "guest_sessions": 7419,
+        "excluded": 1606,
         "no_activity": 46
       },
-      "lastCollected": "2026-12-02T15:07:36.616Z",
+      "lastCollected": "2026-12-03T15:07:36.539Z",
       "lastSource": "sql",
       "retention": {
-        "total": 105,
-        "active_7": 24,
-        "active_14": 39,
+        "total": 106,
+        "active_7": 21,
+        "active_14": 38,
         "active_30": 79
       },
       "lastError": {
