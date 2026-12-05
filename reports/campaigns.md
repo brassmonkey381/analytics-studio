@@ -1,6 +1,6 @@
 # Print & QR campaigns
 
-Collected 2026-12-04T21:13:37.221Z. All-time unless a window is named.
+Collected 2026-12-05T15:08:08.942Z. All-time unless a window is named.
 
 **4036 campaign arrivals** across 4 apps.
 
@@ -10,7 +10,7 @@ Collected 2026-12-04T21:13:37.221Z. All-time unless a window is named.
 
 | Campaign | Code | Arrivals | People | Went further | Became members | Came back |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Reddit ad - Rainbow image | `rd_rainbow_image` | 2804 | 2565 | 575 | 31 | 214 |
+| Reddit ad - Rainbow image | `rd_rainbow_image` | 2804 | 2565 | 575 | 31 | 215 |
 | Reddit ad - Lidi image | `rd_lidi_image` | 904 | 829 | 160 | 11 | 91 |
 | Reddit ad - Coverflow video (feed) | `rd_coverflow_4x5` | 220 | 207 | 14 | 0 | 9 |
 | (unregistered) | `shorts_2026_11` | 25 | 25 | 0 | 0 | 0 |
@@ -49,7 +49,7 @@ Excluded from the above: 0 from our own/QA accounts, 1 verification scan(s).
 
 ## Pickleague
 
-No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (831 of 885 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
+No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (833 of 887 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
 
 ## Printed codes
 
@@ -83,8 +83,8 @@ All traffic, all time, exclusions included — capture is a property of the depl
 
 | App | Sessions | With landing route | With a code | With device id | Capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Michi-Maker | 13504 | 12465 | 4284 | 13015 | a code was recorded 2026-08-27 |
+| Michi-Maker | 13539 | 12498 | 4284 | 13050 | a code was recorded 2026-08-27 |
 | TCGScan | 1817 | 1644 | 9 | 1680 | a code was recorded 2026-10-11 |
-| Doggle | 2795 | 2668 | 27 | 2795 | a code was recorded 2026-08-13 |
-| Pickleague | 885 | 831 | 0 | 885 | routes yes, never a code — a zero cannot be told from an unshipped build |
+| Doggle | 2801 | 2673 | 27 | 2801 | a code was recorded 2026-08-13 |
+| Pickleague | 887 | 833 | 0 | 887 | routes yes, never a code — a zero cannot be told from an unshipped build |
 
