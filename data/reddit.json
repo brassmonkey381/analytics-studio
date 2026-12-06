@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T15:08:11.396Z",
+  "collectedAt": "2026-12-06T15:08:07.176Z",
   "dayTz": "PST",
   "source": "reddit",
   "lookbackDays": 30,
@@ -19,30 +19,6 @@
     "declared": 24
   },
   "deploys": [
-    {
-      "ts": "2026-11-05 23:28:43.158213+00",
-      "short": "1b0993c"
-    },
-    {
-      "ts": "2026-11-06 01:13:35.223946+00",
-      "short": "b8beee8"
-    },
-    {
-      "ts": "2026-11-06 10:05:06.223759+00",
-      "short": "ff714e2"
-    },
-    {
-      "ts": "2026-11-06 10:41:01.215777+00",
-      "short": "9198f39"
-    },
-    {
-      "ts": "2026-11-06 10:45:58.053654+00",
-      "short": "9198f39"
-    },
-    {
-      "ts": "2026-11-06 11:27:16.518294+00",
-      "short": "1ae9af0"
-    },
     {
       "ts": "2026-11-07 02:45:48.992636+00",
       "short": "bbe68a1"
@@ -444,7 +420,7 @@
       "note": "Budgets by 2026-11-08 PT (Brian, 2026-11-08 evening): Campaign 3 desktop about USD 50/day, Campaign 2 about USD 25/day across its seeded and wizard ad groups. Exact change time unknown; stamped at the start of 11-08 PT. On the 11-08 evening screenshot Campaign 3 showed Not delivering, no active ad groups."
     }
   ],
-  "verificationSessions": 22,
+  "verificationSessions": 20,
   "byWindow": {
     "1": {
       "sessions": 0,
@@ -732,55 +708,55 @@
       "excludedSessions": 0
     },
     "7": {
-      "sessions": 95,
+      "sessions": 58,
       "phone": 0,
-      "desktop": 95,
+      "desktop": 58,
       "unknownDevice": 0,
-      "bounced": 6,
-      "medianSecs": 5.065,
-      "p90Secs": 327.51,
+      "bounced": 4,
+      "medianSecs": 5.334,
+      "p90Secs": 373.523,
       "returned": 0,
-      "dismissed": 29,
+      "dismissed": 16,
       "shelfNotes": 0,
-      "tasted": 6,
+      "tasted": 5,
       "tasteByFeature": {
-        "findSimilar": 4,
-        "fillPage": 4
+        "fillPage": 4,
+        "findSimilar": 3
       },
       "fillRuns": 4,
       "fillPlaced": 4,
-      "capGates": 3,
+      "capGates": 2,
       "proOffers": 0,
       "funnel": [
         {
           "id": "arrived",
           "label": "Arrived from Reddit",
-          "sessions": 95
+          "sessions": 58
         },
         {
           "id": "editor",
           "label": "Reached the binder editor",
-          "sessions": 82
+          "sessions": 48
         },
         {
           "id": "ring",
           "label": "Saw the first prompt (pocket ring, or Complete on a seeded page)",
-          "sessions": 82
+          "sessions": 47
         },
         {
           "id": "browser",
           "label": "Opened the card browser",
-          "sessions": 9
+          "sessions": 6
         },
         {
           "id": "placed",
           "label": "Placed a card (own tap, or a Fill/Complete that placed)",
-          "sessions": 8
+          "sessions": 5
         },
         {
           "id": "taste",
           "label": "Took a guest taste (Find similar, Fill page)",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "fill",
@@ -790,7 +766,7 @@
         {
           "id": "wall",
           "label": "Met the create-account wall",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "tap",
@@ -800,17 +776,17 @@
         {
           "id": "account",
           "label": "Became an account",
-          "sessions": 1
+          "sessions": 0
         },
         {
           "id": "public",
           "label": "Made a binder public",
-          "sessions": 1
+          "sessions": 0
         }
       ],
       "stitch": {
         "hop": 0,
-        "same_uid": 1,
+        "same_uid": 0,
         "time": 0
       },
       "cost": {
@@ -823,18 +799,18 @@
           "label": "Reddit ad - Rainbow image",
           "registered": true,
           "medium": "paid_social",
-          "sessions": 95,
+          "sessions": 58,
           "phone": 0,
-          "editor": 82,
-          "placed": 8,
-          "taste": 6,
+          "editor": 48,
+          "placed": 5,
+          "taste": 5,
           "fill": 2,
-          "wall": 6,
+          "wall": 5,
           "tap": 0,
-          "accounts": 1,
-          "public": 1,
+          "accounts": 0,
+          "public": 0,
           "returned": 0,
-          "medianSecs": 5.065,
+          "medianSecs": 5.334,
           "spend": null,
           "clicks": null
         }
@@ -846,12 +822,12 @@
           "day": null,
           "spend": null,
           "clicks": null,
-          "sessions": 95,
+          "sessions": 58,
           "phone": 0,
-          "editor": 82,
-          "placed": 8,
-          "accounts": 1,
-          "signupRate": 0.010526315789473684,
+          "editor": 48,
+          "placed": 5,
+          "accounts": 0,
+          "signupRate": 0,
           "perArrival": null,
           "perAccount": null,
           "ledgerRows": 0,
@@ -859,28 +835,12 @@
             {
               "campaign": "desktop",
               "label": "Campaign 3 (Desktop, Sign up)",
-              "day": "2026-11-28",
-              "spend": null,
-              "clicks": null,
-              "sessions": 29,
-              "phone": 0,
-              "editor": 26,
-              "placed": 3,
-              "accounts": 1,
-              "signupRate": 0.034482758620689655,
-              "perArrival": null,
-              "perAccount": null,
-              "ledgerRows": 0
-            },
-            {
-              "campaign": "desktop",
-              "label": "Campaign 3 (Desktop, Sign up)",
               "day": "2026-11-29",
               "spend": null,
               "clicks": null,
-              "sessions": 48,
+              "sessions": 40,
               "phone": 0,
-              "editor": 42,
+              "editor": 34,
               "placed": 3,
               "accounts": 0,
               "signupRate": 0,
@@ -926,48 +886,34 @@
       "audiences": [
         {
           "value": "2626589547104294002",
-          "sessions": 95,
-          "editor": 82,
-          "placed": 8,
-          "accounts": 1
+          "sessions": 58,
+          "editor": 48,
+          "placed": 5,
+          "accounts": 0
         }
       ],
       "ads": [
         {
           "value": "Rainbow",
-          "sessions": 95,
-          "editor": 82,
-          "placed": 8,
-          "accounts": 1
+          "sessions": 58,
+          "editor": 48,
+          "placed": 5,
+          "accounts": 0
         }
       ],
       "daily": [
         {
-          "day": "2026-11-28",
-          "sessions": 29,
-          "phone": 0,
-          "editor": 26,
-          "placed": 3,
-          "taste": 1,
-          "fill": 0,
-          "wall": 1,
-          "accounts": 1,
-          "returned": 0,
-          "medianSecs": 5.025,
-          "spend": null
-        },
-        {
           "day": "2026-11-29",
-          "sessions": 48,
+          "sessions": 40,
           "phone": 0,
-          "editor": 42,
+          "editor": 34,
           "placed": 3,
           "taste": 4,
           "fill": 2,
           "wall": 4,
           "accounts": 0,
           "returned": 0,
-          "medianSecs": 5.2955000000000005,
+          "medianSecs": 5.334,
           "spend": null
         },
         {
@@ -1004,112 +950,10 @@
           "id": "before",
           "kind": "before",
           "from": null,
-          "to": "2026-11-29T06:09:04.675Z",
-          "sessions": 29,
-          "phone": 0,
-          "editor": 26,
-          "placed": 3,
-          "taste": 1,
-          "fill": 0,
-          "wall": 1,
-          "tap": 0,
-          "accounts": 1,
-          "returned": 0,
-          "medianSecs": 5.025
-        },
-        {
-          "id": "13af89f",
-          "kind": "deploy",
-          "from": "2026-11-29T06:09:04.675Z",
-          "to": "2026-11-29T06:11:12.250Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "13af89f",
-          "kind": "deploy",
-          "from": "2026-11-29T06:11:12.250Z",
-          "to": "2026-11-29T06:17:54.617Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "e30ec5e",
-          "kind": "deploy",
-          "from": "2026-11-29T06:17:54.617Z",
-          "to": "2026-11-29T06:52:09.534Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "9023587",
-          "kind": "deploy",
-          "from": "2026-11-29T06:52:09.534Z",
-          "to": "2026-11-29T08:53:40.798Z",
-          "sessions": 1,
-          "phone": 0,
-          "editor": 1,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": 2.254
-        },
-        {
-          "id": "abd313d",
-          "kind": "deploy",
-          "from": "2026-11-29T08:53:40.798Z",
-          "to": "2026-11-29T10:28:31.653Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "f320a89",
-          "kind": "deploy",
-          "from": "2026-11-29T10:28:31.653Z",
           "to": "2026-11-30T05:12:58.995Z",
-          "sessions": 45,
+          "sessions": 38,
           "phone": 0,
-          "editor": 39,
+          "editor": 32,
           "placed": 2,
           "taste": 3,
           "fill": 1,
@@ -1117,7 +961,7 @@
           "tap": 0,
           "accounts": 0,
           "returned": 0,
-          "medianSecs": 5.526
+          "medianSecs": 5.334
         },
         {
           "id": "43f0bfe",
@@ -1223,52 +1067,52 @@
         }
       ],
       "search": {
-        "sessionsSearching": 4,
-        "searches": 6,
+        "sessionsSearching": 3,
+        "searches": 3,
         "noResults": 0,
         "sessionsWithNoResults": 0,
         "kinds": [
           {
             "kind": "similar",
-            "n": 4
+            "n": 2
           },
           {
             "kind": "color",
-            "n": 2
+            "n": 1
           }
         ]
       },
       "stalls": [
         {
           "event": "holiday.popup_shown",
-          "n": 42
-        },
-        {
-          "event": "walkthrough.done",
-          "n": 13
+          "n": 26
         },
         {
           "event": "page.view",
-          "n": 11
+          "n": 8
         },
         {
-          "event": "session.start",
+          "event": "walkthrough.done",
           "n": 7
         },
         {
-          "event": "walkthrough.step",
-          "n": 4
+          "event": "session.start",
+          "n": 5
         },
         {
-          "event": "binder.add",
-          "n": 2
+          "event": "walkthrough.step",
+          "n": 3
+        },
+        {
+          "event": "cap.gate_shown",
+          "n": 1
         },
         {
           "event": "card.add",
-          "n": 2
+          "n": 1
         },
         {
-          "event": "complete_open",
+          "event": "puzzle.opened",
           "n": 1
         }
       ],
@@ -1321,27 +1165,27 @@
       "desktopFunnel": [
         {
           "id": "arrived",
-          "sessions": 95
+          "sessions": 58
         },
         {
           "id": "editor",
-          "sessions": 82
+          "sessions": 48
         },
         {
           "id": "ring",
-          "sessions": 82
+          "sessions": 47
         },
         {
           "id": "browser",
-          "sessions": 9
+          "sessions": 6
         },
         {
           "id": "placed",
-          "sessions": 8
+          "sessions": 5
         },
         {
           "id": "taste",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "fill",
@@ -1349,7 +1193,7 @@
         },
         {
           "id": "wall",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "tap",
@@ -1357,41 +1201,41 @@
         },
         {
           "id": "account",
-          "sessions": 1
+          "sessions": 0
         },
         {
           "id": "public",
-          "sessions": 1
+          "sessions": 0
         }
       ],
-      "seeded": 81,
+      "seeded": 46,
       "themes": {
-        "autumn": 81
+        "autumn": 46
       },
       "seededFunnel": [
         {
           "id": "arrived",
-          "sessions": 81
+          "sessions": 46
         },
         {
           "id": "editor",
-          "sessions": 80
+          "sessions": 46
         },
         {
           "id": "ring",
-          "sessions": 81
+          "sessions": 46
         },
         {
           "id": "browser",
-          "sessions": 8
+          "sessions": 5
         },
         {
           "id": "placed",
-          "sessions": 7
+          "sessions": 4
         },
         {
           "id": "taste",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "fill",
@@ -1399,7 +1243,7 @@
         },
         {
           "id": "wall",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "tap",
@@ -1407,17 +1251,17 @@
         },
         {
           "id": "account",
-          "sessions": 1
+          "sessions": 0
         },
         {
           "id": "public",
-          "sessions": 1
+          "sessions": 0
         }
       ],
       "emptyFunnel": [
         {
           "id": "arrived",
-          "sessions": 14
+          "sessions": 12
         },
         {
           "id": "editor",
@@ -2556,99 +2400,99 @@
       "excludedSessions": 0
     },
     "30": {
-      "sessions": 1298,
-      "phone": 285,
-      "desktop": 1013,
+      "sessions": 1237,
+      "phone": 256,
+      "desktop": 981,
       "unknownDevice": 0,
-      "bounced": 108,
-      "medianSecs": 6.1115,
-      "p90Secs": 364.181,
-      "returned": 70,
-      "dismissed": 374,
+      "bounced": 98,
+      "medianSecs": 6.178,
+      "p90Secs": 373.523,
+      "returned": 63,
+      "dismissed": 360,
       "shelfNotes": 0,
-      "tasted": 59,
+      "tasted": 56,
       "tasteByFeature": {
-        "fillPage": 43,
-        "findSimilar": 27,
-        "binderCovers": 3,
-        "advancedSearch": 4
+        "fillPage": 40,
+        "findSimilar": 25,
+        "advancedSearch": 4,
+        "binderCovers": 2
       },
-      "fillRuns": 43,
-      "fillPlaced": 43,
-      "capGates": 51,
+      "fillRuns": 40,
+      "fillPlaced": 40,
+      "capGates": 49,
       "proOffers": 0,
       "funnel": [
         {
           "id": "arrived",
           "label": "Arrived from Reddit",
-          "sessions": 1298
+          "sessions": 1237
         },
         {
           "id": "editor",
           "label": "Reached the binder editor",
-          "sessions": 1042
+          "sessions": 995
         },
         {
           "id": "ring",
           "label": "Saw the first prompt (pocket ring, or Complete on a seeded page)",
-          "sessions": 1017
+          "sessions": 968
         },
         {
           "id": "browser",
           "label": "Opened the card browser",
-          "sessions": 132
+          "sessions": 126
         },
         {
           "id": "placed",
           "label": "Placed a card (own tap, or a Fill/Complete that placed)",
-          "sessions": 105
+          "sessions": 101
         },
         {
           "id": "taste",
           "label": "Took a guest taste (Find similar, Fill page)",
-          "sessions": 59
+          "sessions": 56
         },
         {
           "id": "fill",
           "label": "Opened Fill page",
-          "sessions": 14
+          "sessions": 12
         },
         {
           "id": "wall",
           "label": "Met the create-account wall",
-          "sessions": 57
+          "sessions": 53
         },
         {
           "id": "tap",
           "label": "Tapped Create account",
-          "sessions": 27
+          "sessions": 26
         },
         {
           "id": "account",
           "label": "Became an account",
-          "sessions": 25
+          "sessions": 24
         },
         {
           "id": "public",
           "label": "Made a binder public",
-          "sessions": 14
+          "sessions": 13
         }
       ],
       "stitch": {
         "hop": 0,
-        "same_uid": 25,
+        "same_uid": 24,
         "time": 0
       },
       "cost": {
-        "spend": 191.69,
+        "spend": 161.12,
         "clicks": 165,
-        "impressions": 19959,
-        "ledgerRows": 8,
-        "perArrival": 0.14768104776579352,
-        "perEditor": 0.18396353166986565,
-        "perPlaced": 1.8256190476190477,
-        "perAccount": 7.6676,
-        "perReturn": 2.7384285714285714
+        "impressions": 13584,
+        "ledgerRows": 6,
+        "perArrival": 0.13025060630557803,
+        "perEditor": 0.16192964824120604,
+        "perPlaced": 1.5952475247524753,
+        "perAccount": 6.713333333333334,
+        "perReturn": 2.5574603174603174
       },
       "perCode": [
         {
@@ -2656,18 +2500,18 @@
           "label": "Reddit ad - Rainbow image",
           "registered": true,
           "medium": "paid_social",
-          "sessions": 992,
-          "phone": 155,
-          "editor": 833,
-          "placed": 77,
-          "taste": 41,
-          "fill": 9,
-          "wall": 37,
+          "sessions": 950,
+          "phone": 136,
+          "editor": 800,
+          "placed": 74,
+          "taste": 39,
+          "fill": 7,
+          "wall": 34,
           "tap": 17,
           "accounts": 17,
-          "public": 11,
-          "returned": 46,
-          "medianSecs": 5.9175,
+          "public": 10,
+          "returned": 41,
+          "medianSecs": 5.888,
           "spend": null,
           "clicks": null
         },
@@ -2676,18 +2520,18 @@
           "label": "Reddit ad - Lidi image",
           "registered": true,
           "medium": "paid_social",
-          "sessions": 306,
-          "phone": 130,
-          "editor": 209,
-          "placed": 28,
-          "taste": 18,
+          "sessions": 287,
+          "phone": 120,
+          "editor": 195,
+          "placed": 27,
+          "taste": 17,
           "fill": 5,
-          "wall": 20,
-          "tap": 10,
-          "accounts": 8,
+          "wall": 19,
+          "tap": 9,
+          "accounts": 7,
           "public": 3,
-          "returned": 24,
-          "medianSecs": 7.021,
+          "returned": 22,
+          "medianSecs": 7.252,
           "spend": null,
           "clicks": null
         }
@@ -2699,9 +2543,9 @@
           "day": null,
           "spend": null,
           "clicks": null,
-          "sessions": 4,
-          "phone": 3,
-          "editor": 3,
+          "sessions": 3,
+          "phone": 2,
+          "editor": 2,
           "placed": 0,
           "accounts": 0,
           "signupRate": 0,
@@ -2709,22 +2553,6 @@
           "perAccount": null,
           "ledgerRows": 0,
           "days": [
-            {
-              "campaign": "traffic",
-              "label": "Campaign 1 (Traffic, clicks)",
-              "day": "2026-11-06",
-              "spend": null,
-              "clicks": null,
-              "sessions": 1,
-              "phone": 1,
-              "editor": 1,
-              "placed": 0,
-              "accounts": 0,
-              "signupRate": 0,
-              "perArrival": null,
-              "perAccount": null,
-              "ledgerRows": 0
-            },
             {
               "campaign": "traffic",
               "label": "Campaign 1 (Traffic, clicks)",
@@ -2779,49 +2607,33 @@
           "campaign": "sales",
           "label": "Campaign 2 (Sales, Sign up)",
           "day": null,
-          "spend": 70.7,
+          "spend": 45.830000000000005,
           "clicks": 31,
-          "sessions": 249,
-          "phone": 197,
-          "editor": 204,
-          "placed": 14,
+          "sessions": 216,
+          "phone": 169,
+          "editor": 181,
+          "placed": 13,
           "accounts": 2,
-          "signupRate": 0.008032128514056224,
-          "perArrival": 0.28393574297188756,
-          "perAccount": 35.35,
-          "ledgerRows": 3,
+          "signupRate": 0.009259259259259259,
+          "perArrival": 0.21217592592592596,
+          "perAccount": 22.915000000000003,
+          "ledgerRows": 2,
           "days": [
             {
               "campaign": "sales",
               "label": "Campaign 2 (Sales, Sign up)",
-              "day": "2026-11-05",
+              "day": "2026-11-06",
               "spend": null,
               "clicks": null,
-              "sessions": 32,
-              "phone": 27,
-              "editor": 22,
-              "placed": 1,
-              "accounts": 0,
-              "signupRate": 0,
+              "sessions": 118,
+              "phone": 101,
+              "editor": 97,
+              "placed": 8,
+              "accounts": 2,
+              "signupRate": 0.01694915254237288,
               "perArrival": null,
               "perAccount": null,
               "ledgerRows": 0
-            },
-            {
-              "campaign": "sales",
-              "label": "Campaign 2 (Sales, Sign up)",
-              "day": "2026-11-06",
-              "spend": 24.87,
-              "clicks": null,
-              "sessions": 119,
-              "phone": 102,
-              "editor": 98,
-              "placed": 8,
-              "accounts": 2,
-              "signupRate": 0.01680672268907563,
-              "perArrival": 0.20899159663865546,
-              "perAccount": 12.435,
-              "ledgerRows": 1
             },
             {
               "campaign": "sales",
@@ -2893,49 +2705,33 @@
           "campaign": "desktop",
           "label": "Campaign 3 (Desktop, Sign up)",
           "day": null,
-          "spend": 71.81,
+          "spend": 66.11,
           "clicks": 92,
-          "sessions": 948,
+          "sessions": 921,
           "phone": 10,
-          "editor": 829,
-          "placed": 91,
-          "accounts": 21,
-          "signupRate": 0.022151898734177215,
-          "perArrival": 0.07574894514767933,
-          "perAccount": 3.4195238095238096,
-          "ledgerRows": 3,
+          "editor": 806,
+          "placed": 88,
+          "accounts": 20,
+          "signupRate": 0.021715526601520086,
+          "perArrival": 0.07178067318132465,
+          "perAccount": 3.3055,
+          "ledgerRows": 2,
           "days": [
             {
               "campaign": "desktop",
               "label": "Campaign 3 (Desktop, Sign up)",
-              "day": "2026-11-05",
+              "day": "2026-11-06",
               "spend": null,
               "clicks": null,
-              "sessions": 26,
+              "sessions": 23,
               "phone": 0,
-              "editor": 22,
-              "placed": 3,
-              "accounts": 1,
-              "signupRate": 0.038461538461538464,
-              "perArrival": null,
-              "perAccount": null,
-              "ledgerRows": 0
-            },
-            {
-              "campaign": "desktop",
-              "label": "Campaign 3 (Desktop, Sign up)",
-              "day": "2026-11-06",
-              "spend": 5.7,
-              "clicks": null,
-              "sessions": 24,
-              "phone": 0,
-              "editor": 21,
+              "editor": 20,
               "placed": 2,
               "accounts": 0,
               "signupRate": 0,
-              "perArrival": 0.23750000000000002,
+              "perArrival": null,
               "perAccount": null,
-              "ledgerRows": 1
+              "ledgerRows": 0
             },
             {
               "campaign": "desktop",
@@ -3297,16 +3093,16 @@
       "audiences": [
         {
           "value": "2626589547104294002",
-          "sessions": 909,
-          "editor": 797,
-          "placed": 87,
-          "accounts": 20
+          "sessions": 882,
+          "editor": 774,
+          "placed": 84,
+          "accounts": 19
         },
         {
           "value": "2624415186179138648",
-          "sessions": 249,
-          "editor": 204,
-          "placed": 14,
+          "sessions": 216,
+          "editor": 181,
+          "placed": 13,
           "accounts": 2
         },
         {
@@ -3341,17 +3137,17 @@
       "ads": [
         {
           "value": "Rainbow",
-          "sessions": 988,
-          "editor": 830,
-          "placed": 77,
+          "sessions": 947,
+          "editor": 798,
+          "placed": 74,
           "accounts": 17
         },
         {
           "value": "Volcano",
-          "sessions": 305,
-          "editor": 208,
-          "placed": 28,
-          "accounts": 8
+          "sessions": 286,
+          "editor": 194,
+          "placed": 27,
+          "accounts": 7
         },
         {
           "value": "{{AD_NAME}}",
@@ -3363,31 +3159,17 @@
       ],
       "daily": [
         {
-          "day": "2026-11-05",
-          "sessions": 58,
-          "phone": 27,
-          "editor": 44,
-          "placed": 4,
-          "taste": 3,
-          "fill": 2,
-          "wall": 4,
-          "accounts": 1,
-          "returned": 7,
-          "medianSecs": 1.8945,
-          "spend": 28.66
-        },
-        {
           "day": "2026-11-06",
-          "sessions": 144,
-          "phone": 103,
-          "editor": 120,
+          "sessions": 141,
+          "phone": 101,
+          "editor": 117,
           "placed": 10,
           "taste": 6,
           "fill": 2,
           "wall": 5,
           "accounts": 2,
           "returned": 10,
-          "medianSecs": 11.207,
+          "medianSecs": 11.063,
           "spend": 30.57
         },
         {
@@ -3662,129 +3444,10 @@
           "id": "before",
           "kind": "before",
           "from": null,
-          "to": "2026-11-05T20:00:00.000Z",
-          "sessions": 42,
-          "phone": 20,
-          "editor": 33,
-          "placed": 2,
-          "taste": 2,
-          "fill": 1,
-          "wall": 3,
-          "tap": 1,
-          "accounts": 1,
-          "returned": 7,
-          "medianSecs": 2.9589999999999996
-        },
-        {
-          "id": "budget-5-each",
-          "kind": "change",
-          "from": "2026-11-05T20:00:00.000Z",
-          "to": "2026-11-05T23:28:43.158Z",
-          "sessions": 14,
-          "phone": 5,
-          "editor": 10,
-          "placed": 2,
-          "taste": 1,
-          "fill": 1,
-          "wall": 1,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": 1.732
-        },
-        {
-          "id": "1b0993c",
-          "kind": "deploy",
-          "from": "2026-11-05T23:28:43.158Z",
-          "to": "2026-11-06T01:13:35.223Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "b8beee8",
-          "kind": "deploy",
-          "from": "2026-11-06T01:13:35.223Z",
-          "to": "2026-11-06T10:05:06.223Z",
-          "sessions": 2,
-          "phone": 2,
-          "editor": 1,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": 4.6275
-        },
-        {
-          "id": "ff714e2",
-          "kind": "deploy",
-          "from": "2026-11-06T10:05:06.223Z",
-          "to": "2026-11-06T10:41:01.215Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "9198f39",
-          "kind": "deploy",
-          "from": "2026-11-06T10:41:01.215Z",
-          "to": "2026-11-06T10:45:58.053Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "9198f39",
-          "kind": "deploy",
-          "from": "2026-11-06T10:45:58.053Z",
-          "to": "2026-11-06T11:27:16.518Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "1ae9af0",
-          "kind": "deploy",
-          "from": "2026-11-06T11:27:16.518Z",
           "to": "2026-11-07T02:45:48.992Z",
-          "sessions": 114,
-          "phone": 81,
-          "editor": 95,
+          "sessions": 111,
+          "phone": 79,
+          "editor": 92,
           "placed": 8,
           "taste": 5,
           "fill": 2,
@@ -3792,7 +3455,7 @@
           "tap": 3,
           "accounts": 1,
           "returned": 8,
-          "medianSecs": 11.207
+          "medianSecs": 11.063
         },
         {
           "id": "bbe68a1",
@@ -5343,22 +5006,22 @@
         }
       ],
       "search": {
-        "sessionsSearching": 52,
-        "searches": 97,
+        "sessionsSearching": 48,
+        "searches": 89,
         "noResults": 0,
         "sessionsWithNoResults": 0,
         "kinds": [
           {
             "kind": "color",
-            "n": 70
+            "n": 66
           },
           {
             "kind": "similar",
-            "n": 17
+            "n": 15
           },
           {
             "kind": "viewSetById",
-            "n": 9
+            "n": 7
           },
           {
             "kind": "viewSet",
@@ -5369,69 +5032,69 @@
       "stalls": [
         {
           "event": "page.view",
-          "n": 290
+          "n": 283
         },
         {
           "event": "walkthrough.done",
-          "n": 196
+          "n": 188
         },
         {
           "event": "session.start",
-          "n": 189
+          "n": 178
         },
         {
           "event": "binder.add",
-          "n": 107
+          "n": 95
         },
         {
           "event": "walkthrough.step",
-          "n": 102
+          "n": 93
         },
         {
           "event": "card.add",
-          "n": 80
-        },
-        {
-          "event": "walkthrough.shown",
-          "n": 79
+          "n": 77
         },
         {
           "event": "holiday.popup_shown",
           "n": 76
+        },
+        {
+          "event": "walkthrough.shown",
+          "n": 74
         }
       ],
       "phoneFunnel": [
         {
           "id": "arrived",
-          "sessions": 285
+          "sessions": 256
         },
         {
           "id": "editor",
-          "sessions": 173
+          "sessions": 151
         },
         {
           "id": "ring",
-          "sessions": 166
+          "sessions": 142
         },
         {
           "id": "browser",
-          "sessions": 14
+          "sessions": 13
         },
         {
           "id": "placed",
-          "sessions": 11
+          "sessions": 10
         },
         {
           "id": "taste",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "fill",
-          "sessions": 1
+          "sessions": 0
         },
         {
           "id": "wall",
-          "sessions": 10
+          "sessions": 8
         },
         {
           "id": "tap",
@@ -5449,39 +5112,90 @@
       "desktopFunnel": [
         {
           "id": "arrived",
-          "sessions": 1013
+          "sessions": 981
         },
         {
           "id": "editor",
-          "sessions": 869
+          "sessions": 844
         },
         {
           "id": "ring",
-          "sessions": 851
+          "sessions": 826
         },
         {
           "id": "browser",
-          "sessions": 118
+          "sessions": 113
         },
         {
           "id": "placed",
-          "sessions": 94
+          "sessions": 91
         },
         {
           "id": "taste",
-          "sessions": 53
+          "sessions": 51
         },
         {
           "id": "fill",
-          "sessions": 13
+          "sessions": 12
         },
         {
           "id": "wall",
-          "sessions": 47
+          "sessions": 45
         },
         {
           "id": "tap",
-          "sessions": 21
+          "sessions": 20
+        },
+        {
+          "id": "account",
+          "sessions": 19
+        },
+        {
+          "id": "public",
+          "sessions": 12
+        }
+      ],
+      "seeded": 962,
+      "themes": {
+        "autumn": 787,
+        "volcano": 175
+      },
+      "seededFunnel": [
+        {
+          "id": "arrived",
+          "sessions": 962
+        },
+        {
+          "id": "editor",
+          "sessions": 951
+        },
+        {
+          "id": "ring",
+          "sessions": 959
+        },
+        {
+          "id": "browser",
+          "sessions": 106
+        },
+        {
+          "id": "placed",
+          "sessions": 92
+        },
+        {
+          "id": "taste",
+          "sessions": 50
+        },
+        {
+          "id": "fill",
+          "sessions": 11
+        },
+        {
+          "id": "wall",
+          "sessions": 48
+        },
+        {
+          "id": "tap",
+          "sessions": 20
         },
         {
           "id": "account",
@@ -5489,92 +5203,41 @@
         },
         {
           "id": "public",
-          "sessions": 13
-        }
-      ],
-      "seeded": 1008,
-      "themes": {
-        "autumn": 818,
-        "volcano": 190
-      },
-      "seededFunnel": [
-        {
-          "id": "arrived",
-          "sessions": 1008
-        },
-        {
-          "id": "editor",
-          "sessions": 996
-        },
-        {
-          "id": "ring",
-          "sessions": 1005
-        },
-        {
-          "id": "browser",
-          "sessions": 110
-        },
-        {
-          "id": "placed",
-          "sessions": 95
-        },
-        {
-          "id": "taste",
-          "sessions": 52
-        },
-        {
-          "id": "fill",
-          "sessions": 12
-        },
-        {
-          "id": "wall",
-          "sessions": 51
-        },
-        {
-          "id": "tap",
-          "sessions": 21
-        },
-        {
-          "id": "account",
-          "sessions": 21
-        },
-        {
-          "id": "public",
-          "sessions": 12
+          "sessions": 11
         }
       ],
       "emptyFunnel": [
         {
           "id": "arrived",
-          "sessions": 290
+          "sessions": 275
         },
         {
           "id": "editor",
-          "sessions": 46
+          "sessions": 44
         },
         {
           "id": "ring",
-          "sessions": 12
+          "sessions": 9
         },
         {
           "id": "browser",
-          "sessions": 22
+          "sessions": 20
         },
         {
           "id": "placed",
-          "sessions": 10
+          "sessions": 9
         },
         {
           "id": "taste",
-          "sessions": 7
+          "sessions": 6
         },
         {
           "id": "fill",
-          "sessions": 2
+          "sessions": 1
         },
         {
           "id": "wall",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "tap",
@@ -5589,90 +5252,90 @@
           "sessions": 2
         }
       ],
-      "excludedSessions": 110
+      "excludedSessions": 74
     },
     "all": {
-      "sessions": 1298,
-      "phone": 285,
-      "desktop": 1013,
+      "sessions": 1237,
+      "phone": 256,
+      "desktop": 981,
       "unknownDevice": 0,
-      "bounced": 108,
-      "medianSecs": 6.1115,
-      "p90Secs": 364.181,
-      "returned": 70,
-      "dismissed": 374,
+      "bounced": 98,
+      "medianSecs": 6.178,
+      "p90Secs": 373.523,
+      "returned": 63,
+      "dismissed": 360,
       "shelfNotes": 0,
-      "tasted": 59,
+      "tasted": 56,
       "tasteByFeature": {
-        "fillPage": 43,
-        "findSimilar": 27,
-        "binderCovers": 3,
-        "advancedSearch": 4
+        "fillPage": 40,
+        "findSimilar": 25,
+        "advancedSearch": 4,
+        "binderCovers": 2
       },
-      "fillRuns": 43,
-      "fillPlaced": 43,
-      "capGates": 51,
+      "fillRuns": 40,
+      "fillPlaced": 40,
+      "capGates": 49,
       "proOffers": 0,
       "funnel": [
         {
           "id": "arrived",
           "label": "Arrived from Reddit",
-          "sessions": 1298
+          "sessions": 1237
         },
         {
           "id": "editor",
           "label": "Reached the binder editor",
-          "sessions": 1042
+          "sessions": 995
         },
         {
           "id": "ring",
           "label": "Saw the first prompt (pocket ring, or Complete on a seeded page)",
-          "sessions": 1017
+          "sessions": 968
         },
         {
           "id": "browser",
           "label": "Opened the card browser",
-          "sessions": 132
+          "sessions": 126
         },
         {
           "id": "placed",
           "label": "Placed a card (own tap, or a Fill/Complete that placed)",
-          "sessions": 105
+          "sessions": 101
         },
         {
           "id": "taste",
           "label": "Took a guest taste (Find similar, Fill page)",
-          "sessions": 59
+          "sessions": 56
         },
         {
           "id": "fill",
           "label": "Opened Fill page",
-          "sessions": 14
+          "sessions": 12
         },
         {
           "id": "wall",
           "label": "Met the create-account wall",
-          "sessions": 57
+          "sessions": 53
         },
         {
           "id": "tap",
           "label": "Tapped Create account",
-          "sessions": 27
+          "sessions": 26
         },
         {
           "id": "account",
           "label": "Became an account",
-          "sessions": 25
+          "sessions": 24
         },
         {
           "id": "public",
           "label": "Made a binder public",
-          "sessions": 14
+          "sessions": 13
         }
       ],
       "stitch": {
         "hop": 0,
-        "same_uid": 25,
+        "same_uid": 24,
         "time": 0
       },
       "cost": {
@@ -5680,11 +5343,11 @@
         "clicks": 2266,
         "impressions": 155090,
         "ledgerRows": 24,
-        "perArrival": 0.5519414483821264,
-        "perEditor": 0.6875431861804223,
-        "perPlaced": 6.82304761904762,
-        "perAccount": 28.656800000000004,
-        "perReturn": 10.23457142857143
+        "perArrival": 0.5791592562651577,
+        "perEditor": 0.7200201005025126,
+        "perPlaced": 7.093267326732674,
+        "perAccount": 29.850833333333338,
+        "perReturn": 11.371746031746033
       },
       "perCode": [
         {
@@ -5692,18 +5355,18 @@
           "label": "Reddit ad - Rainbow image",
           "registered": true,
           "medium": "paid_social",
-          "sessions": 992,
-          "phone": 155,
-          "editor": 833,
-          "placed": 77,
-          "taste": 41,
-          "fill": 9,
-          "wall": 37,
+          "sessions": 950,
+          "phone": 136,
+          "editor": 800,
+          "placed": 74,
+          "taste": 39,
+          "fill": 7,
+          "wall": 34,
           "tap": 17,
           "accounts": 17,
-          "public": 11,
-          "returned": 46,
-          "medianSecs": 5.9175,
+          "public": 10,
+          "returned": 41,
+          "medianSecs": 5.888,
           "spend": null,
           "clicks": null
         },
@@ -5712,18 +5375,18 @@
           "label": "Reddit ad - Lidi image",
           "registered": true,
           "medium": "paid_social",
-          "sessions": 306,
-          "phone": 130,
-          "editor": 209,
-          "placed": 28,
-          "taste": 18,
+          "sessions": 287,
+          "phone": 120,
+          "editor": 195,
+          "placed": 27,
+          "taste": 17,
           "fill": 5,
-          "wall": 20,
-          "tap": 10,
-          "accounts": 8,
+          "wall": 19,
+          "tap": 9,
+          "accounts": 7,
           "public": 3,
-          "returned": 24,
-          "medianSecs": 7.021,
+          "returned": 22,
+          "medianSecs": 7.252,
           "spend": null,
           "clicks": null
         }
@@ -5735,13 +5398,13 @@
           "day": null,
           "spend": 223.16,
           "clicks": 2065,
-          "sessions": 4,
-          "phone": 3,
-          "editor": 3,
+          "sessions": 3,
+          "phone": 2,
+          "editor": 2,
           "placed": 0,
           "accounts": 0,
           "signupRate": 0,
-          "perArrival": 55.79,
+          "perArrival": 74.38666666666667,
           "perAccount": null,
           "ledgerRows": 5,
           "days": [
@@ -5828,22 +5491,6 @@
             {
               "campaign": "traffic",
               "label": "Campaign 1 (Traffic, clicks)",
-              "day": "2026-11-06",
-              "spend": null,
-              "clicks": null,
-              "sessions": 1,
-              "phone": 1,
-              "editor": 1,
-              "placed": 0,
-              "accounts": 0,
-              "signupRate": 0,
-              "perArrival": null,
-              "perAccount": null,
-              "ledgerRows": 0
-            },
-            {
-              "campaign": "traffic",
-              "label": "Campaign 1 (Traffic, clicks)",
               "day": "2026-11-08",
               "spend": null,
               "clicks": null,
@@ -5897,13 +5544,13 @@
           "day": null,
           "spend": 229.59000000000003,
           "clicks": 67,
-          "sessions": 249,
-          "phone": 197,
-          "editor": 204,
-          "placed": 14,
+          "sessions": 216,
+          "phone": 169,
+          "editor": 181,
+          "placed": 13,
           "accounts": 2,
-          "signupRate": 0.008032128514056224,
-          "perArrival": 0.9220481927710845,
+          "signupRate": 0.009259259259259259,
+          "perArrival": 1.0629166666666667,
           "perAccount": 114.79500000000002,
           "ledgerRows": 10,
           "days": [
@@ -6009,13 +5656,13 @@
               "day": "2026-11-05",
               "spend": 12.66,
               "clicks": null,
-              "sessions": 32,
-              "phone": 27,
-              "editor": 22,
-              "placed": 1,
+              "sessions": 0,
+              "phone": 0,
+              "editor": 0,
+              "placed": 0,
               "accounts": 0,
-              "signupRate": 0,
-              "perArrival": 0.395625,
+              "signupRate": null,
+              "perArrival": null,
               "perAccount": null,
               "ledgerRows": 1
             },
@@ -6025,13 +5672,13 @@
               "day": "2026-11-06",
               "spend": 24.87,
               "clicks": null,
-              "sessions": 119,
-              "phone": 102,
-              "editor": 98,
+              "sessions": 118,
+              "phone": 101,
+              "editor": 97,
               "placed": 8,
               "accounts": 2,
-              "signupRate": 0.01680672268907563,
-              "perArrival": 0.20899159663865546,
+              "signupRate": 0.01694915254237288,
+              "perArrival": 0.2107627118644068,
               "perAccount": 12.435,
               "ledgerRows": 1
             },
@@ -6107,14 +5754,14 @@
           "day": null,
           "spend": 214.48999999999998,
           "clicks": 92,
-          "sessions": 948,
+          "sessions": 921,
           "phone": 10,
-          "editor": 829,
-          "placed": 91,
-          "accounts": 21,
-          "signupRate": 0.022151898734177215,
-          "perArrival": 0.22625527426160336,
-          "perAccount": 10.213809523809523,
+          "editor": 806,
+          "placed": 88,
+          "accounts": 20,
+          "signupRate": 0.021715526601520086,
+          "perArrival": 0.23288816503800214,
+          "perAccount": 10.724499999999999,
           "ledgerRows": 7,
           "days": [
             {
@@ -6171,14 +5818,14 @@
               "day": "2026-11-05",
               "spend": 16,
               "clicks": null,
-              "sessions": 26,
+              "sessions": 0,
               "phone": 0,
-              "editor": 22,
-              "placed": 3,
-              "accounts": 1,
-              "signupRate": 0.038461538461538464,
-              "perArrival": 0.6153846153846154,
-              "perAccount": 16,
+              "editor": 0,
+              "placed": 0,
+              "accounts": 0,
+              "signupRate": null,
+              "perArrival": null,
+              "perAccount": null,
               "ledgerRows": 1
             },
             {
@@ -6187,13 +5834,13 @@
               "day": "2026-11-06",
               "spend": 5.7,
               "clicks": null,
-              "sessions": 24,
+              "sessions": 23,
               "phone": 0,
-              "editor": 21,
+              "editor": 20,
               "placed": 2,
               "accounts": 0,
               "signupRate": 0,
-              "perArrival": 0.23750000000000002,
+              "perArrival": 0.24782608695652175,
               "perAccount": null,
               "ledgerRows": 1
             },
@@ -6557,16 +6204,16 @@
       "audiences": [
         {
           "value": "2626589547104294002",
-          "sessions": 909,
-          "editor": 797,
-          "placed": 87,
-          "accounts": 20
+          "sessions": 882,
+          "editor": 774,
+          "placed": 84,
+          "accounts": 19
         },
         {
           "value": "2624415186179138648",
-          "sessions": 249,
-          "editor": 204,
-          "placed": 14,
+          "sessions": 216,
+          "editor": 181,
+          "placed": 13,
           "accounts": 2
         },
         {
@@ -6601,17 +6248,17 @@
       "ads": [
         {
           "value": "Rainbow",
-          "sessions": 988,
-          "editor": 830,
-          "placed": 77,
+          "sessions": 947,
+          "editor": 798,
+          "placed": 74,
           "accounts": 17
         },
         {
           "value": "Volcano",
-          "sessions": 305,
-          "editor": 208,
-          "placed": 28,
-          "accounts": 8
+          "sessions": 286,
+          "editor": 194,
+          "placed": 27,
+          "accounts": 7
         },
         {
           "value": "{{AD_NAME}}",
@@ -6623,31 +6270,17 @@
       ],
       "daily": [
         {
-          "day": "2026-11-05",
-          "sessions": 58,
-          "phone": 27,
-          "editor": 44,
-          "placed": 4,
-          "taste": 3,
-          "fill": 2,
-          "wall": 4,
-          "accounts": 1,
-          "returned": 7,
-          "medianSecs": 1.8945,
-          "spend": 28.66
-        },
-        {
           "day": "2026-11-06",
-          "sessions": 144,
-          "phone": 103,
-          "editor": 120,
+          "sessions": 141,
+          "phone": 101,
+          "editor": 117,
           "placed": 10,
           "taste": 6,
           "fill": 2,
           "wall": 5,
           "accounts": 2,
           "returned": 10,
-          "medianSecs": 11.207,
+          "medianSecs": 11.063,
           "spend": 30.57
         },
         {
@@ -6974,128 +6607,26 @@
           "kind": "change",
           "from": "2026-11-02T22:45:00.000Z",
           "to": "2026-11-05T20:00:00.000Z",
-          "sessions": 42,
-          "phone": 20,
-          "editor": 33,
-          "placed": 2,
-          "taste": 2,
-          "fill": 1,
-          "wall": 3,
-          "tap": 1,
-          "accounts": 1,
-          "returned": 7,
-          "medianSecs": 2.9589999999999996
+          "sessions": 0,
+          "phone": 0,
+          "editor": 0,
+          "placed": 0,
+          "taste": 0,
+          "fill": 0,
+          "wall": 0,
+          "tap": 0,
+          "accounts": 0,
+          "returned": 0,
+          "medianSecs": null
         },
         {
           "id": "budget-5-each",
           "kind": "change",
           "from": "2026-11-05T20:00:00.000Z",
-          "to": "2026-11-05T23:28:43.158Z",
-          "sessions": 14,
-          "phone": 5,
-          "editor": 10,
-          "placed": 2,
-          "taste": 1,
-          "fill": 1,
-          "wall": 1,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": 1.732
-        },
-        {
-          "id": "1b0993c",
-          "kind": "deploy",
-          "from": "2026-11-05T23:28:43.158Z",
-          "to": "2026-11-06T01:13:35.223Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "b8beee8",
-          "kind": "deploy",
-          "from": "2026-11-06T01:13:35.223Z",
-          "to": "2026-11-06T10:05:06.223Z",
-          "sessions": 2,
-          "phone": 2,
-          "editor": 1,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": 4.6275
-        },
-        {
-          "id": "ff714e2",
-          "kind": "deploy",
-          "from": "2026-11-06T10:05:06.223Z",
-          "to": "2026-11-06T10:41:01.215Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "9198f39",
-          "kind": "deploy",
-          "from": "2026-11-06T10:41:01.215Z",
-          "to": "2026-11-06T10:45:58.053Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "9198f39",
-          "kind": "deploy",
-          "from": "2026-11-06T10:45:58.053Z",
-          "to": "2026-11-06T11:27:16.518Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "1ae9af0",
-          "kind": "deploy",
-          "from": "2026-11-06T11:27:16.518Z",
           "to": "2026-11-07T02:45:48.992Z",
-          "sessions": 114,
-          "phone": 81,
-          "editor": 95,
+          "sessions": 111,
+          "phone": 79,
+          "editor": 92,
           "placed": 8,
           "taste": 5,
           "fill": 2,
@@ -7103,7 +6634,7 @@
           "tap": 3,
           "accounts": 1,
           "returned": 8,
-          "medianSecs": 11.207
+          "medianSecs": 11.063
         },
         {
           "id": "bbe68a1",
@@ -8654,22 +8185,22 @@
         }
       ],
       "search": {
-        "sessionsSearching": 52,
-        "searches": 97,
+        "sessionsSearching": 48,
+        "searches": 89,
         "noResults": 0,
         "sessionsWithNoResults": 0,
         "kinds": [
           {
             "kind": "color",
-            "n": 70
+            "n": 66
           },
           {
             "kind": "similar",
-            "n": 17
+            "n": 15
           },
           {
             "kind": "viewSetById",
-            "n": 9
+            "n": 7
           },
           {
             "kind": "viewSet",
@@ -8680,69 +8211,69 @@
       "stalls": [
         {
           "event": "page.view",
-          "n": 290
+          "n": 283
         },
         {
           "event": "walkthrough.done",
-          "n": 196
+          "n": 188
         },
         {
           "event": "session.start",
-          "n": 189
+          "n": 178
         },
         {
           "event": "binder.add",
-          "n": 107
+          "n": 95
         },
         {
           "event": "walkthrough.step",
-          "n": 102
+          "n": 93
         },
         {
           "event": "card.add",
-          "n": 80
-        },
-        {
-          "event": "walkthrough.shown",
-          "n": 79
+          "n": 77
         },
         {
           "event": "holiday.popup_shown",
           "n": 76
+        },
+        {
+          "event": "walkthrough.shown",
+          "n": 74
         }
       ],
       "phoneFunnel": [
         {
           "id": "arrived",
-          "sessions": 285
+          "sessions": 256
         },
         {
           "id": "editor",
-          "sessions": 173
+          "sessions": 151
         },
         {
           "id": "ring",
-          "sessions": 166
+          "sessions": 142
         },
         {
           "id": "browser",
-          "sessions": 14
+          "sessions": 13
         },
         {
           "id": "placed",
-          "sessions": 11
+          "sessions": 10
         },
         {
           "id": "taste",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "fill",
-          "sessions": 1
+          "sessions": 0
         },
         {
           "id": "wall",
-          "sessions": 10
+          "sessions": 8
         },
         {
           "id": "tap",
@@ -8760,39 +8291,90 @@
       "desktopFunnel": [
         {
           "id": "arrived",
-          "sessions": 1013
+          "sessions": 981
         },
         {
           "id": "editor",
-          "sessions": 869
+          "sessions": 844
         },
         {
           "id": "ring",
-          "sessions": 851
+          "sessions": 826
         },
         {
           "id": "browser",
-          "sessions": 118
+          "sessions": 113
         },
         {
           "id": "placed",
-          "sessions": 94
+          "sessions": 91
         },
         {
           "id": "taste",
-          "sessions": 53
+          "sessions": 51
         },
         {
           "id": "fill",
-          "sessions": 13
+          "sessions": 12
         },
         {
           "id": "wall",
-          "sessions": 47
+          "sessions": 45
         },
         {
           "id": "tap",
-          "sessions": 21
+          "sessions": 20
+        },
+        {
+          "id": "account",
+          "sessions": 19
+        },
+        {
+          "id": "public",
+          "sessions": 12
+        }
+      ],
+      "seeded": 962,
+      "themes": {
+        "autumn": 787,
+        "volcano": 175
+      },
+      "seededFunnel": [
+        {
+          "id": "arrived",
+          "sessions": 962
+        },
+        {
+          "id": "editor",
+          "sessions": 951
+        },
+        {
+          "id": "ring",
+          "sessions": 959
+        },
+        {
+          "id": "browser",
+          "sessions": 106
+        },
+        {
+          "id": "placed",
+          "sessions": 92
+        },
+        {
+          "id": "taste",
+          "sessions": 50
+        },
+        {
+          "id": "fill",
+          "sessions": 11
+        },
+        {
+          "id": "wall",
+          "sessions": 48
+        },
+        {
+          "id": "tap",
+          "sessions": 20
         },
         {
           "id": "account",
@@ -8800,92 +8382,41 @@
         },
         {
           "id": "public",
-          "sessions": 13
-        }
-      ],
-      "seeded": 1008,
-      "themes": {
-        "autumn": 818,
-        "volcano": 190
-      },
-      "seededFunnel": [
-        {
-          "id": "arrived",
-          "sessions": 1008
-        },
-        {
-          "id": "editor",
-          "sessions": 996
-        },
-        {
-          "id": "ring",
-          "sessions": 1005
-        },
-        {
-          "id": "browser",
-          "sessions": 110
-        },
-        {
-          "id": "placed",
-          "sessions": 95
-        },
-        {
-          "id": "taste",
-          "sessions": 52
-        },
-        {
-          "id": "fill",
-          "sessions": 12
-        },
-        {
-          "id": "wall",
-          "sessions": 51
-        },
-        {
-          "id": "tap",
-          "sessions": 21
-        },
-        {
-          "id": "account",
-          "sessions": 21
-        },
-        {
-          "id": "public",
-          "sessions": 12
+          "sessions": 11
         }
       ],
       "emptyFunnel": [
         {
           "id": "arrived",
-          "sessions": 290
+          "sessions": 275
         },
         {
           "id": "editor",
-          "sessions": 46
+          "sessions": 44
         },
         {
           "id": "ring",
-          "sessions": 12
+          "sessions": 9
         },
         {
           "id": "browser",
-          "sessions": 22
+          "sessions": 20
         },
         {
           "id": "placed",
-          "sessions": 10
+          "sessions": 9
         },
         {
           "id": "taste",
-          "sessions": 7
+          "sessions": 6
         },
         {
           "id": "fill",
-          "sessions": 2
+          "sessions": 1
         },
         {
           "id": "wall",
-          "sessions": 6
+          "sessions": 5
         },
         {
           "id": "tap",
@@ -8900,7 +8431,7 @@
           "sessions": 2
         }
       ],
-      "excludedSessions": 110
+      "excludedSessions": 74
     }
   }
 }

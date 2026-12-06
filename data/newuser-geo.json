@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T15:08:52.831Z",
+  "collectedAt": "2026-12-06T15:08:52.374Z",
   "windows": [
     1,
     7,
@@ -7,53 +7,29 @@
     90
   ],
   "activeDays": 14,
-  "geoCollectedAt": "2026-12-05T15:08:47.588Z",
+  "geoCollectedAt": "2026-12-06T15:08:46.104Z",
   "apps": {
     "doggle": {
       "unit": "places",
       "days": 90,
       "totals": {
-        "accounts": 16,
+        "accounts": 17,
         "excluded": 4,
         "guests": 0,
         "deletedOrNoProfile": 0,
-        "real": 12,
-        "signedOutDevices": 1281
+        "real": 13,
+        "signedOutDevices": 1280
       },
       "windows": {
         "1": {
-          "real": 0,
-          "active": 0,
-          "located": 0,
-          "foreign": 0,
-          "noLocation": 0,
-          "activeLocated": 0,
-          "bySource": {},
-          "byPlatform": {},
-          "byState": [],
-          "cities": []
-        },
-        "7": {
-          "real": 0,
-          "active": 0,
-          "located": 0,
-          "foreign": 0,
-          "noLocation": 0,
-          "activeLocated": 0,
-          "bySource": {},
-          "byPlatform": {},
-          "byState": [],
-          "cities": []
-        },
-        "30": {
           "real": 1,
           "active": 1,
           "located": 0,
-          "foreign": 0,
-          "noLocation": 1,
+          "foreign": 1,
+          "noLocation": 0,
           "activeLocated": 0,
           "bySource": {
-            "none": 1
+            "home": 1
           },
           "byPlatform": {
             "web": 1
@@ -61,19 +37,52 @@
           "byState": [],
           "cities": []
         },
-        "90": {
-          "real": 12,
+        "7": {
+          "real": 1,
+          "active": 1,
+          "located": 0,
+          "foreign": 1,
+          "noLocation": 0,
+          "activeLocated": 0,
+          "bySource": {
+            "home": 1
+          },
+          "byPlatform": {
+            "web": 1
+          },
+          "byState": [],
+          "cities": []
+        },
+        "30": {
+          "real": 2,
           "active": 2,
+          "located": 0,
+          "foreign": 1,
+          "noLocation": 1,
+          "activeLocated": 0,
+          "bySource": {
+            "none": 1,
+            "home": 1
+          },
+          "byPlatform": {
+            "web": 2
+          },
+          "byState": [],
+          "cities": []
+        },
+        "90": {
+          "real": 13,
+          "active": 4,
           "located": 5,
-          "foreign": 0,
+          "foreign": 1,
           "noLocation": 7,
           "activeLocated": 1,
           "bySource": {
             "none": 7,
-            "home": 5
+            "home": 6
           },
           "byPlatform": {
-            "web": 2,
+            "web": 3,
             "none": 2,
             "ios": 8
           },
@@ -204,59 +213,75 @@
       "unit": "venues",
       "days": 90,
       "totals": {
-        "accounts": 1,
+        "accounts": 2,
         "excluded": 1,
         "guests": 0,
         "deletedOrNoProfile": 0,
-        "real": 0,
-        "signedOutDevices": 352
+        "real": 1,
+        "signedOutDevices": 353
       },
       "windows": {
         "1": {
-          "real": 0,
-          "active": 0,
+          "real": 1,
+          "active": 1,
           "located": 0,
           "foreign": 0,
-          "noLocation": 0,
+          "noLocation": 1,
           "activeLocated": 0,
-          "bySource": {},
-          "byPlatform": {},
+          "bySource": {
+            "none": 1
+          },
+          "byPlatform": {
+            "web": 1
+          },
           "byState": [],
           "cities": []
         },
         "7": {
-          "real": 0,
-          "active": 0,
+          "real": 1,
+          "active": 1,
           "located": 0,
           "foreign": 0,
-          "noLocation": 0,
+          "noLocation": 1,
           "activeLocated": 0,
-          "bySource": {},
-          "byPlatform": {},
+          "bySource": {
+            "none": 1
+          },
+          "byPlatform": {
+            "web": 1
+          },
           "byState": [],
           "cities": []
         },
         "30": {
-          "real": 0,
-          "active": 0,
+          "real": 1,
+          "active": 1,
           "located": 0,
           "foreign": 0,
-          "noLocation": 0,
+          "noLocation": 1,
           "activeLocated": 0,
-          "bySource": {},
-          "byPlatform": {},
+          "bySource": {
+            "none": 1
+          },
+          "byPlatform": {
+            "web": 1
+          },
           "byState": [],
           "cities": []
         },
         "90": {
-          "real": 0,
-          "active": 0,
+          "real": 1,
+          "active": 1,
           "located": 0,
           "foreign": 0,
-          "noLocation": 0,
+          "noLocation": 1,
           "activeLocated": 0,
-          "bySource": {},
-          "byPlatform": {},
+          "bySource": {
+            "none": 1
+          },
+          "byPlatform": {
+            "web": 1
+          },
           "byState": [],
           "cities": []
         }

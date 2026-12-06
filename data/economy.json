@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T15:08:26.951Z",
+  "collectedAt": "2026-12-06T15:08:21.559Z",
   "windows": [
     "all",
     1,
@@ -12,8 +12,8 @@
     "doggle": {
       "currency": "points",
       "balances": {
-        "accounts": 14,
-        "outstanding": 13339,
+        "accounts": 15,
+        "outstanding": 13414,
         "excludedAccounts": 47,
         "distribution": {
           "buckets": [
@@ -25,31 +25,31 @@
           "byWindow": {
             "1": [
               0,
-              9,
+              10,
               3,
               2
             ],
             "7": [
               0,
-              9,
+              10,
               3,
               2
             ],
             "14": [
               0,
-              9,
+              10,
               3,
               2
             ],
             "30": [
               0,
-              9,
+              10,
               3,
               2
             ],
             "all": [
               0,
-              9,
+              10,
               3,
               2
             ]
@@ -58,34 +58,34 @@
       },
       "flows": {
         "1": {
-          "earned": 0,
-          "spent": 0,
-          "rows": 0,
-          "earners": 0
-        },
-        "7": {
-          "earned": 15,
-          "spent": 0,
-          "rows": 1,
-          "earners": 1
-        },
-        "14": {
-          "earned": 90,
+          "earned": 75,
           "spent": 0,
           "rows": 4,
-          "earners": 2
+          "earners": 3
+        },
+        "7": {
+          "earned": 75,
+          "spent": 0,
+          "rows": 4,
+          "earners": 3
+        },
+        "14": {
+          "earned": 165,
+          "spent": 0,
+          "rows": 8,
+          "earners": 5
         },
         "30": {
-          "earned": 10940,
+          "earned": 10960,
           "spent": 0,
-          "rows": 60,
-          "earners": 4
+          "rows": 58,
+          "earners": 5
         },
         "all": {
-          "earned": 13339,
+          "earned": 13414,
           "spent": 0,
-          "rows": 175,
-          "earners": 14
+          "rows": 179,
+          "earners": 15
         }
       },
       "earnedDistribution": {
@@ -98,42 +98,61 @@
         "byWindow": {
           "1": [
             0,
-            0,
+            3,
             0,
             0
           ],
           "7": [
             0,
-            1,
+            3,
             0,
             0
           ],
           "14": [
             0,
-            2,
+            5,
             0,
             0
           ],
           "30": [
             0,
-            2,
+            3,
             0,
             2
           ],
           "all": [
             0,
-            9,
+            10,
             3,
             2
           ]
         }
       },
       "byReason": {
-        "1": [],
+        "1": [
+          {
+            "category": "Login bonus",
+            "points": 45,
+            "rows": 3,
+            "users": 3
+          },
+          {
+            "category": "Onboarding",
+            "points": 30,
+            "rows": 1,
+            "users": 1
+          }
+        ],
         "7": [
           {
             "category": "Login bonus",
-            "points": 15,
+            "points": 45,
+            "rows": 3,
+            "users": 3
+          },
+          {
+            "category": "Onboarding",
+            "points": 30,
             "rows": 1,
             "users": 1
           }
@@ -141,15 +160,15 @@
         "14": [
           {
             "category": "Onboarding",
-            "points": 60,
-            "rows": 2,
-            "users": 1
+            "points": 90,
+            "rows": 3,
+            "users": 2
           },
           {
             "category": "Login bonus",
-            "points": 30,
-            "rows": 2,
-            "users": 2
+            "points": 75,
+            "rows": 5,
+            "users": 5
           }
         ],
         "30": [
@@ -161,15 +180,15 @@
           },
           {
             "category": "Login bonus",
-            "points": 225,
-            "rows": 9,
-            "users": 4
+            "points": 240,
+            "rows": 10,
+            "users": 5
           },
           {
             "category": "Onboarding",
-            "points": 60,
-            "rows": 2,
-            "users": 1
+            "points": 90,
+            "rows": 3,
+            "users": 2
           },
           {
             "category": "Park Pass tier 16",
@@ -257,8 +276,8 @@
           },
           {
             "category": "Checked in at a dog place",
-            "points": 30,
-            "rows": 6,
+            "points": 25,
+            "rows": 5,
             "users": 1
           },
           {
@@ -286,12 +305,6 @@
             "users": 1
           },
           {
-            "category": "Park Pass tier 1",
-            "points": 20,
-            "rows": 2,
-            "users": 2
-          },
-          {
             "category": "Park Pass tier 24",
             "points": 20,
             "rows": 1,
@@ -304,10 +317,10 @@
             "users": 1
           },
           {
-            "category": "Vibe bonus",
+            "category": "Park Pass tier 1",
             "points": 10,
-            "rows": 2,
-            "users": 2
+            "rows": 1,
+            "users": 1
           }
         ],
         "all": [
@@ -319,15 +332,15 @@
           },
           {
             "category": "Login bonus",
-            "points": 1527,
-            "rows": 73,
-            "users": 14
+            "points": 1572,
+            "rows": 76,
+            "users": 15
           },
           {
             "category": "Onboarding",
-            "points": 520,
-            "rows": 23,
-            "users": 12
+            "points": 550,
+            "rows": 24,
+            "users": 13
           },
           {
             "category": "Referral welcome",
@@ -493,15 +506,15 @@
           }
         ]
       },
-      "excludedLedgerRows": 1155
+      "excludedLedgerRows": 1157
     },
     "pickleague": {
       "currency": "pickles",
       "balances": {
-        "accounts": 10,
-        "outstanding": 17022,
+        "accounts": 11,
+        "outstanding": 18061,
         "excludedAccounts": 514,
-        "topShare": 24.8,
+        "topShare": 23.4,
         "distribution": {
           "buckets": [
             "1–9",
@@ -514,58 +527,58 @@
               0,
               0,
               5,
-              5
+              6
             ],
             "7": [
               0,
               0,
               5,
-              5
+              6
             ],
             "14": [
               0,
               0,
               5,
-              5
+              6
             ],
             "30": [
               0,
               0,
               5,
-              5
+              6
             ],
             "all": [
               0,
               0,
               5,
-              5
+              6
             ]
           }
         }
       },
       "flows": {
         "1": {
-          "earnedMeasured": 0,
+          "earnedMeasured": 39,
           "spent": 0,
           "grantEventsWithoutAmount": 0
         },
         "7": {
-          "earnedMeasured": 0,
+          "earnedMeasured": 39,
           "spent": 0,
           "grantEventsWithoutAmount": 0
         },
         "14": {
-          "earnedMeasured": 0,
+          "earnedMeasured": 39,
           "spent": 0,
           "grantEventsWithoutAmount": 0
         },
         "30": {
-          "earnedMeasured": 0,
+          "earnedMeasured": 39,
           "spent": 0,
           "grantEventsWithoutAmount": 3
         },
         "all": {
-          "earnedMeasured": 449,
+          "earnedMeasured": 488,
           "spent": 0,
           "grantEventsWithoutAmount": 5
         }
@@ -578,27 +591,27 @@
         "byWindow": {
           "1": [
             0,
-            0
+            1
           ],
           "7": [
             0,
-            0
+            1
           ],
           "14": [
             0,
-            0
+            1
           ],
           "30": [
             0,
-            0
+            1
           ],
           "all": [
             0,
-            5
+            6
           ]
         }
       },
-      "excludedFlowRows": 841
+      "excludedFlowRows": 843
     },
     "caps": {
       "binders": {
@@ -613,13 +626,13 @@
         "counts": [
           0,
           0,
-          213,
+          215,
           0,
-          4023
+          4027
         ],
-        "users": 4236,
+        "users": 4242,
         "uncapped": 0,
-        "atCap": 4023
+        "atCap": 4027
       },
       "pagesPerBinder": {
         "app": "michi",
@@ -631,15 +644,15 @@
           "at / over cap"
         ],
         "counts": [
-          3847,
+          3851,
           129,
-          61,
+          62,
           19,
-          61
+          62
         ],
-        "users": 4117,
+        "users": 4123,
         "uncapped": 0,
-        "atCap": 61
+        "atCap": 62
       },
       "artUploads": {
         "app": "michi",
@@ -653,11 +666,11 @@
         "counts": [
           193,
           59,
-          64,
+          65,
           44,
           42
         ],
-        "users": 402,
+        "users": 403,
         "uncapped": 0,
         "atCap": 42
       },
@@ -742,9 +755,9 @@
         "atCap": 4
       },
       "_accounts": {
-        "total": 9448,
-        "guests": 9002,
-        "excluded": 1617,
+        "total": 9475,
+        "guests": 9027,
+        "excluded": 1627,
         "excludedUsageRows": 193
       }
     }
