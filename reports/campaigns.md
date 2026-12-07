@@ -1,8 +1,8 @@
 # Print & QR campaigns
 
-Collected 2026-12-06T15:08:04.836Z. All-time unless a window is named.
+Collected 2026-12-07T15:08:07.081Z. All-time unless a window is named.
 
-**4036 campaign arrivals** across 4 apps.
+**4046 campaign arrivals** across 4 apps.
 
 > 219 `?code=` arrival(s) ignored: OAuth sign-in callback codes (UUIDs), not campaigns. michi stopped recording them on 2026-10-29; these are older rows.
 
@@ -14,8 +14,8 @@ Collected 2026-12-06T15:08:04.836Z. All-time unless a window is named.
 | Reddit ad - Lidi image | `rd_lidi_image` | 904 | 829 | 160 | 11 | 91 |
 | Reddit ad - Coverflow video (feed) | `rd_coverflow_4x5` | 220 | 207 | 14 | 0 | 9 |
 | (unregistered) | `shorts_2026_11` | 25 | 25 | 0 | 0 | 0 |
+| (unregistered) | `ig_bio` | 22 | 22 | 18 | 2 | 2 |
 | Reddit ad - Lidi video | `rd_lidi_video` | 14 | 14 | 13 | 0 | 0 |
-| (unregistered) | `ig_bio` | 12 | 12 | 8 | 1 | 2 |
 | Instagram link in bio - Coverflow loop | `ig_coverflow_loop` | 10 | 10 | 1 | 0 | 1 |
 | (unregistered) | `sk_3c_a1_p1_four` | 8 | 8 | 0 | 0 | 0 |
 | (unregistered) | `sk_dr_a1_p1_four` | 7 | 7 | 0 | 0 | 0 |
@@ -49,7 +49,7 @@ Excluded from the above: 0 from our own/QA accounts, 1 verification scan(s).
 
 ## Pickleague
 
-No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (843 of 899 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
+No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (857 of 916 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
 
 ## Printed codes
 
@@ -83,8 +83,8 @@ All traffic, all time, exclusions included — capture is a property of the depl
 
 | App | Sessions | With landing route | With a code | With device id | Capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Michi-Maker | 13600 | 12558 | 4284 | 13111 | a code was recorded 2026-08-27 |
-| TCGScan | 1817 | 1644 | 9 | 1680 | a code was recorded 2026-10-11 |
-| Doggle | 2812 | 2683 | 27 | 2812 | a code was recorded 2026-08-13 |
-| Pickleague | 899 | 843 | 0 | 899 | routes yes, never a code — a zero cannot be told from an unshipped build |
+| Michi-Maker | 13683 | 12631 | 4284 | 13194 | a code was recorded 2026-08-27 |
+| TCGScan | 1823 | 1645 | 9 | 1686 | a code was recorded 2026-10-11 |
+| Doggle | 2814 | 2685 | 27 | 2814 | a code was recorded 2026-08-13 |
+| Pickleague | 916 | 857 | 0 | 916 | routes yes, never a code — a zero cannot be told from an unshipped build |
 

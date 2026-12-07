@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T15:08:04.836Z",
+  "collectedAt": "2026-12-07T15:08:07.081Z",
   "windows": [
     "all",
     1,
@@ -208,45 +208,45 @@
   "capture": {
     "tcgscan": {
       "app": "tcgscan",
-      "sessions": 1817,
-      "with_landing": 1644,
+      "sessions": 1823,
+      "with_landing": 1645,
       "with_code": 9,
-      "with_device": 1680,
+      "with_device": 1686,
       "first_session": "2026-08-05 20:37:24.627618+00",
-      "last_session": "2026-12-04 11:54:43.597795+00",
+      "last_session": "2026-12-06 21:59:17.58007+00",
       "first_landing": "2026-08-06 22:18:20.778075+00",
       "first_code": "2026-10-12 06:35:47.090437+00"
     },
     "michi-maker": {
       "app": "michi",
-      "sessions": 13600,
-      "with_landing": 12558,
+      "sessions": 13683,
+      "with_landing": 12631,
       "with_code": 4284,
-      "with_device": 13111,
+      "with_device": 13194,
       "first_session": "2026-08-05 17:56:45.400525+00",
-      "last_session": "2026-12-06 14:56:20.683706+00",
+      "last_session": "2026-12-07 15:07:51.655161+00",
       "first_landing": "2026-08-06 04:23:49.041089+00",
       "first_code": "2026-08-27 08:45:13.296511+00"
     },
     "doggle": {
       "app": "doggle",
-      "sessions": 2812,
-      "with_landing": 2683,
+      "sessions": 2814,
+      "with_landing": 2685,
       "with_code": 27,
-      "with_device": 2812,
+      "with_device": 2814,
       "first_session": "2026-08-14 06:30:45.05467+00",
-      "last_session": "2026-12-06 08:17:34.612106+00",
+      "last_session": "2026-12-06 23:29:30.067006+00",
       "first_landing": "2026-08-14 06:53:00.533601+00",
       "first_code": "2026-08-14 06:53:00.533601+00"
     },
     "pickleague": {
       "app": "pickleague",
-      "sessions": 899,
-      "with_landing": 843,
+      "sessions": 916,
+      "with_landing": 857,
       "with_code": 0,
-      "with_device": 899,
+      "with_device": 916,
       "first_session": "2026-08-14 22:29:16.277305+00",
-      "last_session": "2026-12-06 08:54:42.333794+00",
+      "last_session": "2026-12-07 02:29:50.008727+00",
       "first_landing": "2026-08-14 22:29:16.277305+00",
       "first_code": null
     }
@@ -260,11 +260,11 @@
       "byWindow": {
         "1": {
           "totals": {
-            "arrivals": 0,
-            "campaigns": 0,
-            "people": 0,
-            "stayed": 0,
-            "signedUp": 0,
+            "arrivals": 10,
+            "campaigns": 1,
+            "people": 10,
+            "stayed": 10,
+            "signedUp": 1,
             "returned": 0,
             "alreadyMembers": 0,
             "submittedSignups": 0,
@@ -272,78 +272,7 @@
             "excludedArrivals": 0,
             "verificationArrivals": 0
           },
-          "campaigns": [],
-          "daily": null
-        },
-        "7": {
-          "totals": {
-            "arrivals": 85,
-            "campaigns": 4,
-            "people": 81,
-            "stayed": 19,
-            "signedUp": 0,
-            "returned": 0,
-            "alreadyMembers": 0,
-            "submittedSignups": 0,
-            "signupsWithCode": 0,
-            "excludedArrivals": 13,
-            "verificationArrivals": 0
-          },
           "campaigns": [
-            {
-              "code": "rd_rainbow_image",
-              "label": "Reddit ad - Rainbow image",
-              "registryId": "michi-rd-rainbow-image",
-              "piece": "reddit paid ad",
-              "printed": null,
-              "registered": true,
-              "source": "reddit",
-              "medium": "paid_social",
-              "arrivals": 57,
-              "people": 53,
-              "stayed": 18,
-              "signedUp": 0,
-              "returned": 0,
-              "signupsWithCode": 0,
-              "firstSeen": "2026-11-29 15:18:17.553183+00",
-              "lastSeen": "2026-12-01 10:06:33.407847+00"
-            },
-            {
-              "code": "shorts_2026_11",
-              "label": null,
-              "registryId": null,
-              "piece": null,
-              "printed": null,
-              "registered": false,
-              "source": "youtube",
-              "medium": "organic_social",
-              "arrivals": 25,
-              "people": 25,
-              "stayed": 0,
-              "signedUp": 0,
-              "returned": 0,
-              "signupsWithCode": 0,
-              "firstSeen": "2026-11-30 07:25:19.753623+00",
-              "lastSeen": "2026-11-30 07:29:23.04131+00"
-            },
-            {
-              "code": "channel",
-              "label": null,
-              "registryId": null,
-              "piece": null,
-              "printed": null,
-              "registered": false,
-              "source": "youtube",
-              "medium": "organic_social",
-              "arrivals": 2,
-              "people": 2,
-              "stayed": 0,
-              "signedUp": 0,
-              "returned": 0,
-              "signupsWithCode": 0,
-              "firstSeen": "2026-11-30 07:30:20.301444+00",
-              "lastSeen": "2026-11-30 07:30:20.667048+00"
-            },
             {
               "code": "ig_bio",
               "label": null,
@@ -353,21 +282,71 @@
               "registered": false,
               "source": "instagram",
               "medium": "organic_social",
-              "arrivals": 1,
-              "people": 1,
-              "stayed": 1,
-              "signedUp": 0,
+              "arrivals": 10,
+              "people": 10,
+              "stayed": 10,
+              "signedUp": 1,
+              "returned": 0,
+              "signupsWithCode": 0,
+              "firstSeen": "2026-12-07 02:52:07.118272+00",
+              "lastSeen": "2026-12-07 11:51:24.073107+00"
+            }
+          ],
+          "daily": null
+        },
+        "7": {
+          "totals": {
+            "arrivals": 21,
+            "campaigns": 2,
+            "people": 21,
+            "stayed": 14,
+            "signedUp": 1,
+            "returned": 0,
+            "alreadyMembers": 0,
+            "submittedSignups": 0,
+            "signupsWithCode": 0,
+            "excludedArrivals": 1,
+            "verificationArrivals": 0
+          },
+          "campaigns": [
+            {
+              "code": "ig_bio",
+              "label": null,
+              "registryId": null,
+              "piece": null,
+              "printed": null,
+              "registered": false,
+              "source": "instagram",
+              "medium": "organic_social",
+              "arrivals": 11,
+              "people": 11,
+              "stayed": 11,
+              "signedUp": 1,
               "returned": 0,
               "signupsWithCode": 0,
               "firstSeen": "2026-12-02 16:12:52.934001+00",
-              "lastSeen": "2026-12-02 16:12:52.934001+00"
+              "lastSeen": "2026-12-07 11:51:24.073107+00"
+            },
+            {
+              "code": "rd_rainbow_image",
+              "label": "Reddit ad - Rainbow image",
+              "registryId": "michi-rd-rainbow-image",
+              "piece": "reddit paid ad",
+              "printed": null,
+              "registered": true,
+              "source": "reddit",
+              "medium": "paid_social",
+              "arrivals": 10,
+              "people": 10,
+              "stayed": 3,
+              "signedUp": 0,
+              "returned": 0,
+              "signupsWithCode": 0,
+              "firstSeen": "2026-11-30 15:36:02.066487+00",
+              "lastSeen": "2026-12-01 10:06:33.407847+00"
             }
           ],
           "daily": [
-            {
-              "day": "2026-11-30",
-              "arrivals": 17
-            },
             {
               "day": "2026-12-01",
               "arrivals": 1
@@ -390,18 +369,22 @@
             },
             {
               "day": "2026-12-06",
-              "arrivals": 0
+              "arrivals": 9
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 1
             }
           ]
         },
         "14": {
           "totals": {
-            "arrivals": 194,
+            "arrivals": 202,
             "campaigns": 5,
-            "people": 187,
-            "stayed": 63,
-            "signedUp": 4,
-            "returned": 5,
+            "people": 195,
+            "stayed": 73,
+            "signedUp": 5,
+            "returned": 4,
             "alreadyMembers": 1,
             "submittedSignups": 2,
             "signupsWithCode": 2,
@@ -418,13 +401,13 @@
               "registered": true,
               "source": "reddit",
               "medium": "paid_social",
-              "arrivals": 157,
-              "people": 150,
+              "arrivals": 156,
+              "people": 149,
               "stayed": 54,
               "signedUp": 3,
               "returned": 3,
               "signupsWithCode": 2,
-              "firstSeen": "2026-11-22 20:52:39.339219+00",
+              "firstSeen": "2026-11-26 13:00:47.051423+00",
               "lastSeen": "2026-12-01 10:06:33.407847+00"
             },
             {
@@ -454,14 +437,14 @@
               "registered": false,
               "source": "instagram",
               "medium": "organic_social",
-              "arrivals": 9,
-              "people": 9,
-              "stayed": 8,
-              "signedUp": 1,
-              "returned": 2,
+              "arrivals": 18,
+              "people": 18,
+              "stayed": 18,
+              "signedUp": 2,
+              "returned": 1,
               "signupsWithCode": 0,
-              "firstSeen": "2026-11-23 01:34:00.989988+00",
-              "lastSeen": "2026-12-02 16:12:52.934001+00"
+              "firstSeen": "2026-11-26 23:33:31.596016+00",
+              "lastSeen": "2026-12-07 11:51:24.073107+00"
             },
             {
               "code": "channel",
@@ -501,10 +484,6 @@
             }
           ],
           "daily": [
-            {
-              "day": "2026-11-23",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-24",
               "arrivals": 0
@@ -555,22 +534,26 @@
             },
             {
               "day": "2026-12-06",
-              "arrivals": 0
+              "arrivals": 9
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 1
             }
           ]
         },
         "30": {
           "totals": {
-            "arrivals": 1232,
+            "arrivals": 1074,
             "campaigns": 16,
-            "people": 1128,
-            "stayed": 428,
-            "signedUp": 29,
-            "returned": 110,
-            "alreadyMembers": 6,
-            "submittedSignups": 24,
-            "signupsWithCode": 23,
-            "excludedArrivals": 81,
+            "people": 995,
+            "stayed": 380,
+            "signedUp": 26,
+            "returned": 84,
+            "alreadyMembers": 4,
+            "submittedSignups": 21,
+            "signupsWithCode": 20,
+            "excludedArrivals": 78,
             "verificationArrivals": 0
           },
           "campaigns": [
@@ -583,13 +566,13 @@
               "registered": true,
               "source": "reddit",
               "medium": "paid_social",
-              "arrivals": 886,
-              "people": 829,
-              "stayed": 332,
-              "signedUp": 21,
-              "returned": 69,
-              "signupsWithCode": 17,
-              "firstSeen": "2026-11-06 15:53:23.971919+00",
+              "arrivals": 796,
+              "people": 750,
+              "stayed": 293,
+              "signedUp": 18,
+              "returned": 55,
+              "signupsWithCode": 15,
+              "firstSeen": "2026-11-07 15:10:23.858365+00",
               "lastSeen": "2026-12-01 10:06:33.407847+00"
             },
             {
@@ -601,13 +584,13 @@
               "registered": true,
               "source": "reddit",
               "medium": "paid_social",
-              "arrivals": 279,
-              "people": 246,
-              "stayed": 90,
-              "signedUp": 7,
-              "returned": 40,
-              "signupsWithCode": 6,
-              "firstSeen": "2026-11-06 15:49:41.970634+00",
+              "arrivals": 201,
+              "people": 181,
+              "stayed": 71,
+              "signedUp": 6,
+              "returned": 28,
+              "signupsWithCode": 5,
+              "firstSeen": "2026-11-07 15:25:25.769246+00",
               "lastSeen": "2026-11-10 20:22:24.812815+00"
             },
             {
@@ -637,14 +620,14 @@
               "registered": false,
               "source": "instagram",
               "medium": "organic_social",
-              "arrivals": 12,
-              "people": 12,
-              "stayed": 8,
-              "signedUp": 1,
+              "arrivals": 22,
+              "people": 22,
+              "stayed": 18,
+              "signedUp": 2,
               "returned": 2,
               "signupsWithCode": 0,
               "firstSeen": "2026-11-09 02:36:13.0294+00",
-              "lastSeen": "2026-12-02 16:12:52.934001+00"
+              "lastSeen": "2026-12-07 11:51:24.073107+00"
             },
             {
               "code": "sk_3c_a1_p1_four",
@@ -865,10 +848,6 @@
           ],
           "daily": [
             {
-              "day": "2026-11-07",
-              "arrivals": 159
-            },
-            {
               "day": "2026-11-08",
               "arrivals": 158
             },
@@ -982,17 +961,21 @@
             },
             {
               "day": "2026-12-06",
-              "arrivals": 0
+              "arrivals": 9
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 1
             }
           ]
         },
         "all": {
           "totals": {
-            "arrivals": 4022,
+            "arrivals": 4032,
             "campaigns": 21,
-            "people": 3648,
-            "stayed": 767,
-            "signedUp": 42,
+            "people": 3658,
+            "stayed": 777,
+            "signedUp": 43,
             "returned": 310,
             "alreadyMembers": 9,
             "submittedSignups": 37,
@@ -1074,6 +1057,24 @@
               "lastSeen": "2026-11-30 07:29:23.04131+00"
             },
             {
+              "code": "ig_bio",
+              "label": null,
+              "registryId": null,
+              "piece": null,
+              "printed": null,
+              "registered": false,
+              "source": "instagram",
+              "medium": "organic_social",
+              "arrivals": 22,
+              "people": 22,
+              "stayed": 18,
+              "signedUp": 2,
+              "returned": 2,
+              "signupsWithCode": 0,
+              "firstSeen": "2026-11-09 02:36:13.0294+00",
+              "lastSeen": "2026-12-07 11:51:24.073107+00"
+            },
+            {
               "code": "rd_lidi_video",
               "label": "Reddit ad - Lidi video",
               "registryId": "michi-rd-lidi-video",
@@ -1090,24 +1091,6 @@
               "signupsWithCode": 0,
               "firstSeen": "2026-11-05 09:14:05.171386+00",
               "lastSeen": "2026-11-05 21:20:04.455636+00"
-            },
-            {
-              "code": "ig_bio",
-              "label": null,
-              "registryId": null,
-              "piece": null,
-              "printed": null,
-              "registered": false,
-              "source": "instagram",
-              "medium": "organic_social",
-              "arrivals": 12,
-              "people": 12,
-              "stayed": 8,
-              "signedUp": 1,
-              "returned": 2,
-              "signupsWithCode": 0,
-              "firstSeen": "2026-11-09 02:36:13.0294+00",
-              "lastSeen": "2026-12-02 16:12:52.934001+00"
             },
             {
               "code": "ig_coverflow_loop",
@@ -1539,7 +1522,11 @@
             },
             {
               "day": "2026-12-06",
-              "arrivals": 0
+              "arrivals": 9
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 1
             }
           ]
         }
@@ -1595,11 +1582,11 @@
           "lastSeen": "2026-11-05 10:58:14.489344+00"
         },
         "ig_bio": {
-          "arrivals": 12,
-          "people": 12,
-          "signedUp": 1,
+          "arrivals": 22,
+          "people": 22,
+          "signedUp": 2,
           "firstSeen": "2026-11-09 02:36:13.0294+00",
-          "lastSeen": "2026-12-02 16:12:52.934001+00"
+          "lastSeen": "2026-12-07 11:51:24.073107+00"
         },
         "sk_dr_a1_p1_story": {
           "arrivals": 1,
@@ -1732,10 +1719,6 @@
           "campaigns": [],
           "daily": [
             {
-              "day": "2026-11-30",
-              "arrivals": 0
-            },
-            {
               "day": "2026-12-01",
               "arrivals": 0
             },
@@ -1758,6 +1741,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         },
@@ -1777,10 +1764,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-23",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-24",
               "arrivals": 0
@@ -1832,6 +1815,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         },
@@ -1851,10 +1838,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-07",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-08",
               "arrivals": 0
@@ -1970,6 +1953,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         },
@@ -1989,10 +1976,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-30",
-              "arrivals": 0
-            },
             {
               "day": "2026-12-01",
               "arrivals": 0
@@ -2015,6 +1998,10 @@
             },
             {
               "day": "2026-12-06",
+              "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
               "arrivals": 0
             }
           ]
@@ -2060,10 +2047,6 @@
           "campaigns": [],
           "daily": [
             {
-              "day": "2026-11-30",
-              "arrivals": 0
-            },
-            {
               "day": "2026-12-01",
               "arrivals": 0
             },
@@ -2086,6 +2069,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         },
@@ -2105,10 +2092,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-23",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-24",
               "arrivals": 0
@@ -2160,6 +2143,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         },
@@ -2198,10 +2185,6 @@
             }
           ],
           "daily": [
-            {
-              "day": "2026-11-07",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-08",
               "arrivals": 0
@@ -2317,6 +2300,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         },
@@ -2373,10 +2360,6 @@
             }
           ],
           "daily": [
-            {
-              "day": "2026-09-08",
-              "arrivals": 0
-            },
             {
               "day": "2026-09-09",
               "arrivals": 0
@@ -2732,6 +2715,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         }
@@ -2791,10 +2778,6 @@
           "campaigns": [],
           "daily": [
             {
-              "day": "2026-11-30",
-              "arrivals": 0
-            },
-            {
               "day": "2026-12-01",
               "arrivals": 0
             },
@@ -2817,6 +2800,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         },
@@ -2836,10 +2823,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-23",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-24",
               "arrivals": 0
@@ -2891,6 +2874,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         },
@@ -2910,10 +2897,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-07",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-08",
               "arrivals": 0
@@ -3029,6 +3012,10 @@
             {
               "day": "2026-12-06",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
+              "arrivals": 0
             }
           ]
         },
@@ -3048,10 +3035,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-30",
-              "arrivals": 0
-            },
             {
               "day": "2026-12-01",
               "arrivals": 0
@@ -3074,6 +3057,10 @@
             },
             {
               "day": "2026-12-06",
+              "arrivals": 0
+            },
+            {
+              "day": "2026-12-07",
               "arrivals": 0
             }
           ]
