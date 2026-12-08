@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-07T15:08:59.759Z",
+  "collectedAt": "2026-12-08T15:08:58.083Z",
   "windows": [
     1,
     7,
@@ -7,18 +7,18 @@
     90
   ],
   "activeDays": 14,
-  "geoCollectedAt": "2026-12-07T15:08:53.182Z",
+  "geoCollectedAt": "2026-12-08T15:08:51.721Z",
   "apps": {
     "doggle": {
       "unit": "places",
       "days": 90,
       "totals": {
-        "accounts": 17,
+        "accounts": 16,
         "excluded": 4,
         "guests": 0,
         "deletedOrNoProfile": 0,
-        "real": 13,
-        "signedOutDevices": 1275
+        "real": 12,
+        "signedOutDevices": 1271
       },
       "windows": {
         "1": {
@@ -67,20 +67,20 @@
           "cities": []
         },
         "90": {
-          "real": 13,
+          "real": 12,
           "active": 4,
-          "located": 5,
+          "located": 4,
           "foreign": 1,
           "noLocation": 7,
           "activeLocated": 1,
           "bySource": {
             "none": 7,
-            "home": 6
+            "home": 5
           },
           "byPlatform": {
             "web": 3,
             "none": 2,
-            "ios": 8
+            "ios": 7
           },
           "byState": [
             {
@@ -93,10 +93,6 @@
             },
             {
               "state": "IN",
-              "users": 1
-            },
-            {
-              "state": "NJ",
               "users": 1
             }
           ],
@@ -162,26 +158,6 @@
               "alert": null
             },
             {
-              "city": "Egg Harbor Township",
-              "state": "NJ",
-              "users": 1,
-              "active": 0,
-              "sources": {
-                "home": 1
-              },
-              "lat": 39.414,
-              "lng": -74.589,
-              "coverage": {
-                "known": true,
-                "statePlaces": 3097,
-                "stateCovered": true,
-                "county": "Atlantic",
-                "fips": "34001",
-                "countyPlaces": 88
-              },
-              "alert": null
-            },
-            {
               "city": "Butler",
               "state": "WI",
               "users": 1,
@@ -214,22 +190,18 @@
         "guests": 0,
         "deletedOrNoProfile": 0,
         "real": 2,
-        "signedOutDevices": 358
+        "signedOutDevices": 357
       },
       "windows": {
         "1": {
-          "real": 1,
+          "real": 0,
           "active": 0,
           "located": 0,
           "foreign": 0,
-          "noLocation": 1,
+          "noLocation": 0,
           "activeLocated": 0,
-          "bySource": {
-            "none": 1
-          },
-          "byPlatform": {
-            "none": 1
-          },
+          "bySource": {},
+          "byPlatform": {},
           "byState": [],
           "cities": []
         },
