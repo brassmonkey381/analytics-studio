@@ -1,8 +1,8 @@
 # Print & QR campaigns
 
-Collected 2026-12-08T15:08:05.691Z. All-time unless a window is named.
+Collected 2026-12-09T15:08:17.236Z. All-time unless a window is named.
 
-**4046 campaign arrivals** across 4 apps.
+**4047 campaign arrivals** across 4 apps.
 
 > 219 `?code=` arrival(s) ignored: OAuth sign-in callback codes (UUIDs), not campaigns. michi stopped recording them on 2026-10-29; these are older rows.
 
@@ -10,11 +10,11 @@ Collected 2026-12-08T15:08:05.691Z. All-time unless a window is named.
 
 | Campaign | Code | Arrivals | People | Went further | Became members | Came back |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Reddit ad - Rainbow image | `rd_rainbow_image` | 2804 | 2565 | 575 | 31 | 215 |
+| Reddit ad - Rainbow image | `rd_rainbow_image` | 2804 | 2565 | 575 | 31 | 216 |
 | Reddit ad - Lidi image | `rd_lidi_image` | 904 | 829 | 160 | 11 | 91 |
 | Reddit ad - Coverflow video (feed) | `rd_coverflow_4x5` | 220 | 207 | 14 | 0 | 9 |
 | (unregistered) | `shorts_2026_11` | 25 | 25 | 0 | 0 | 0 |
-| (unregistered) | `ig_bio` | 22 | 22 | 18 | 2 | 2 |
+| (unregistered) | `ig_bio` | 23 | 22 | 18 | 3 | 3 |
 | Reddit ad - Lidi video | `rd_lidi_video` | 14 | 14 | 13 | 0 | 0 |
 | Instagram link in bio - Coverflow loop | `ig_coverflow_loop` | 10 | 10 | 1 | 0 | 1 |
 | (unregistered) | `sk_3c_a1_p1_four` | 8 | 8 | 0 | 0 | 0 |
@@ -49,7 +49,7 @@ Excluded from the above: 0 from our own/QA accounts, 1 verification scan(s).
 
 ## Pickleague
 
-No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (859 of 918 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
+No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (863 of 923 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
 
 ## Printed codes
 
@@ -83,8 +83,8 @@ All traffic, all time, exclusions included — capture is a property of the depl
 
 | App | Sessions | With landing route | With a code | With device id | Capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Michi-Maker | 13751 | 12699 | 4284 | 13262 | a code was recorded 2026-08-27 |
+| Michi-Maker | 13808 | 12754 | 4284 | 13319 | a code was recorded 2026-08-27 |
 | TCGScan | 1824 | 1646 | 9 | 1687 | a code was recorded 2026-10-11 |
-| Doggle | 2818 | 2689 | 27 | 2818 | a code was recorded 2026-08-13 |
-| Pickleague | 918 | 859 | 0 | 918 | routes yes, never a code — a zero cannot be told from an unshipped build |
+| Doggle | 2823 | 2694 | 27 | 2823 | a code was recorded 2026-08-13 |
+| Pickleague | 923 | 863 | 0 | 923 | routes yes, never a code — a zero cannot be told from an unshipped build |
 
