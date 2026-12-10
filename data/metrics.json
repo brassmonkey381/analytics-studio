@@ -944,13 +944,19 @@
           "new_users": 0,
           "dau_guest": 0,
           "new_guest": 0
+        },
+        "2026-12-10": {
+          "dau": 0,
+          "new_users": 0,
+          "dau_guest": 0,
+          "new_guest": 0
         }
       },
       "totalUsers": 21,
       "guestUsers": 0,
       "excludedUsers": 47,
       "coverage": null,
-      "lastCollected": "2026-12-09T15:07:06.347Z",
+      "lastCollected": "2026-12-10T15:07:05.870Z",
       "lastSource": "sql",
       "retention": {
         "total": 21,
@@ -1907,13 +1913,19 @@
           "new_users": 0,
           "dau_guest": 0,
           "new_guest": 0
+        },
+        "2026-12-10": {
+          "dau": 0,
+          "new_users": 0,
+          "dau_guest": 0,
+          "new_guest": 0
         }
       },
       "totalUsers": 15,
       "guestUsers": 1,
       "excludedUsers": 513,
       "coverage": null,
-      "lastCollected": "2026-12-09T15:07:10.061Z",
+      "lastCollected": "2026-12-10T15:07:09.482Z",
       "lastSource": "sql",
       "retention": {
         "total": 6,
@@ -2704,7 +2716,7 @@
           "new_guest": 56
         },
         "2026-11-12": {
-          "dau": 6,
+          "dau": 5,
           "new_users": 3,
           "dau_guest": 63,
           "new_guest": 62
@@ -2849,15 +2861,15 @@
         },
         "2026-12-06": {
           "dau": 13,
-          "new_users": 7,
+          "new_users": 8,
           "dau_guest": 12,
           "new_guest": 12
         },
         "2026-12-07": {
           "dau": 8,
-          "new_users": 4,
-          "dau_guest": 9,
-          "new_guest": 8
+          "new_users": 5,
+          "dau_guest": 8,
+          "new_guest": 7
         },
         "2026-12-08": {
           "dau": 9,
@@ -2866,28 +2878,34 @@
           "new_guest": 2
         },
         "2026-12-09": {
-          "dau": 3,
-          "new_users": 1,
-          "dau_guest": 0,
-          "new_guest": 0
+          "dau": 11,
+          "new_users": 4,
+          "dau_guest": 6,
+          "new_guest": 6
+        },
+        "2026-12-10": {
+          "dau": 1,
+          "new_users": 0,
+          "dau_guest": 3,
+          "new_guest": 3
         }
       },
-      "totalUsers": 344,
-      "guestUsers": 3826,
+      "totalUsers": 349,
+      "guestUsers": 3834,
       "excludedUsers": 185,
       "coverage": {
-        "registered": 402,
-        "guest_sessions": 7236,
+        "registered": 407,
+        "guest_sessions": 7250,
         "excluded": 1945,
         "no_activity": 47
       },
-      "lastCollected": "2026-12-09T15:07:27.577Z",
+      "lastCollected": "2026-12-10T15:07:26.169Z",
       "lastSource": "sql",
       "retention": {
-        "total": 344,
-        "active_7": 47,
-        "active_14": 82,
-        "active_30": 181
+        "total": 349,
+        "active_7": 50,
+        "active_14": 83,
+        "active_30": 153
       }
     },
     "tcgscan": {
@@ -3834,24 +3852,30 @@
           "new_users": 0,
           "dau_guest": 0,
           "new_guest": 0
+        },
+        "2026-12-10": {
+          "dau": 0,
+          "new_users": 0,
+          "dau_guest": 1,
+          "new_guest": 0
         }
       },
       "totalUsers": 118,
-      "guestUsers": 114,
+      "guestUsers": 115,
       "excludedUsers": 56,
       "coverage": {
-        "registered": 403,
-        "guest_sessions": 7521,
+        "registered": 408,
+        "guest_sessions": 7535,
         "excluded": 1659,
         "no_activity": 47
       },
-      "lastCollected": "2026-12-09T15:07:40.711Z",
+      "lastCollected": "2026-12-10T15:07:38.693Z",
       "lastSource": "sql",
       "retention": {
         "total": 118,
-        "active_7": 20,
-        "active_14": 38,
-        "active_30": 73
+        "active_7": 19,
+        "active_14": 34,
+        "active_30": 72
       },
       "lastError": {
         "at": "2026-08-04T06:19:23.607Z",
