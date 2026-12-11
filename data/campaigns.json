@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-10T15:08:13.036Z",
+  "collectedAt": "2026-12-11T15:08:07.598Z",
   "windows": [
     "all",
     1,
@@ -208,45 +208,45 @@
   "capture": {
     "tcgscan": {
       "app": "tcgscan",
-      "sessions": 1824,
-      "with_landing": 1646,
+      "sessions": 1825,
+      "with_landing": 1647,
       "with_code": 9,
-      "with_device": 1687,
+      "with_device": 1688,
       "first_session": "2026-08-05 20:37:24.627618+00",
-      "last_session": "2026-12-07 22:22:01.053174+00",
+      "last_session": "2026-12-11 06:27:23.420143+00",
       "first_landing": "2026-08-06 22:18:20.778075+00",
       "first_code": "2026-10-12 06:35:47.090437+00"
     },
     "michi-maker": {
       "app": "michi",
-      "sessions": 13857,
-      "with_landing": 12802,
+      "sessions": 13903,
+      "with_landing": 12846,
       "with_code": 4284,
-      "with_device": 13368,
+      "with_device": 13414,
       "first_session": "2026-08-05 17:56:45.400525+00",
-      "last_session": "2026-12-10 14:52:12.496278+00",
+      "last_session": "2026-12-11 14:57:26.21612+00",
       "first_landing": "2026-08-06 04:23:49.041089+00",
       "first_code": "2026-08-27 08:45:13.296511+00"
     },
     "doggle": {
       "app": "doggle",
-      "sessions": 2828,
-      "with_landing": 2699,
+      "sessions": 2831,
+      "with_landing": 2702,
       "with_code": 27,
-      "with_device": 2828,
+      "with_device": 2831,
       "first_session": "2026-08-14 06:30:45.05467+00",
-      "last_session": "2026-12-10 07:31:57.185888+00",
+      "last_session": "2026-12-11 04:45:12.225604+00",
       "first_landing": "2026-08-14 06:53:00.533601+00",
       "first_code": "2026-08-14 06:53:00.533601+00"
     },
     "pickleague": {
       "app": "pickleague",
-      "sessions": 928,
-      "with_landing": 867,
+      "sessions": 930,
+      "with_landing": 869,
       "with_code": 0,
-      "with_device": 928,
+      "with_device": 930,
       "first_session": "2026-08-14 22:29:16.277305+00",
-      "last_session": "2026-12-10 00:47:40.659955+00",
+      "last_session": "2026-12-11 04:45:11.680662+00",
       "first_landing": "2026-08-14 22:29:16.277305+00",
       "first_code": null
     }
@@ -260,10 +260,10 @@
       "byWindow": {
         "1": {
           "totals": {
-            "arrivals": 1,
-            "campaigns": 1,
-            "people": 1,
-            "stayed": 1,
+            "arrivals": 0,
+            "campaigns": 0,
+            "people": 0,
+            "stayed": 0,
             "signedUp": 0,
             "returned": 0,
             "alreadyMembers": 0,
@@ -272,26 +272,7 @@
             "excludedArrivals": 0,
             "verificationArrivals": 0
           },
-          "campaigns": [
-            {
-              "code": "ig_bio",
-              "label": null,
-              "registryId": null,
-              "piece": null,
-              "printed": null,
-              "registered": false,
-              "source": "instagram",
-              "medium": "organic_social",
-              "arrivals": 1,
-              "people": 1,
-              "stayed": 1,
-              "signedUp": 0,
-              "returned": 0,
-              "signupsWithCode": 0,
-              "firstSeen": "2026-12-10 02:50:07.708413+00",
-              "lastSeen": "2026-12-10 02:50:07.708413+00"
-            }
-          ],
+          "campaigns": [],
           "daily": null
         },
         "7": {
@@ -301,7 +282,7 @@
             "people": 11,
             "stayed": 11,
             "signedUp": 2,
-            "returned": 1,
+            "returned": 2,
             "alreadyMembers": 0,
             "submittedSignups": 0,
             "signupsWithCode": 0,
@@ -322,17 +303,13 @@
               "people": 11,
               "stayed": 11,
               "signedUp": 2,
-              "returned": 1,
+              "returned": 2,
               "signupsWithCode": 0,
               "firstSeen": "2026-12-07 02:52:07.118272+00",
               "lastSeen": "2026-12-10 02:50:07.708413+00"
             }
           ],
           "daily": [
-            {
-              "day": "2026-12-04",
-              "arrivals": 0
-            },
             {
               "day": "2026-12-05",
               "arrivals": 0
@@ -356,20 +333,24 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
         "14": {
           "totals": {
-            "arrivals": 200,
-            "campaigns": 5,
-            "people": 192,
-            "stayed": 71,
-            "signedUp": 6,
+            "arrivals": 159,
+            "campaigns": 4,
+            "people": 153,
+            "stayed": 56,
+            "signedUp": 5,
             "returned": 6,
-            "alreadyMembers": 1,
-            "submittedSignups": 2,
-            "signupsWithCode": 2,
+            "alreadyMembers": 0,
+            "submittedSignups": 1,
+            "signupsWithCode": 1,
             "excludedArrivals": 13,
             "verificationArrivals": 0
           },
@@ -383,13 +364,13 @@
               "registered": true,
               "source": "reddit",
               "medium": "paid_social",
-              "arrivals": 152,
-              "people": 145,
-              "stayed": 51,
-              "signedUp": 3,
-              "returned": 4,
-              "signupsWithCode": 2,
-              "firstSeen": "2026-11-26 15:25:01.810719+00",
+              "arrivals": 115,
+              "people": 110,
+              "stayed": 40,
+              "signedUp": 2,
+              "returned": 3,
+              "signupsWithCode": 1,
+              "firstSeen": "2026-11-27 15:55:22.465499+00",
               "lastSeen": "2026-12-01 10:06:33.407847+00"
             },
             {
@@ -419,13 +400,13 @@
               "registered": false,
               "source": "instagram",
               "medium": "organic_social",
-              "arrivals": 20,
-              "people": 19,
-              "stayed": 19,
+              "arrivals": 17,
+              "people": 16,
+              "stayed": 16,
               "signedUp": 3,
-              "returned": 2,
+              "returned": 3,
               "signupsWithCode": 0,
-              "firstSeen": "2026-11-26 23:33:31.596016+00",
+              "firstSeen": "2026-11-27 16:03:20.894317+00",
               "lastSeen": "2026-12-10 02:50:07.708413+00"
             },
             {
@@ -445,31 +426,9 @@
               "signupsWithCode": 0,
               "firstSeen": "2026-11-30 07:30:20.301444+00",
               "lastSeen": "2026-11-30 07:30:20.667048+00"
-            },
-            {
-              "code": "holiday2026",
-              "label": null,
-              "registryId": null,
-              "piece": null,
-              "printed": null,
-              "registered": false,
-              "source": null,
-              "medium": "email",
-              "arrivals": 1,
-              "people": 1,
-              "stayed": 1,
-              "signedUp": 0,
-              "returned": 0,
-              "signupsWithCode": 0,
-              "firstSeen": "2026-11-26 15:59:26.332687+00",
-              "lastSeen": "2026-11-26 15:59:26.332687+00"
             }
           ],
           "daily": [
-            {
-              "day": "2026-11-27",
-              "arrivals": 32
-            },
             {
               "day": "2026-11-28",
               "arrivals": 34
@@ -521,20 +480,24 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
         "30": {
           "totals": {
-            "arrivals": 644,
-            "campaigns": 12,
-            "people": 614,
-            "stayed": 226,
-            "signedUp": 15,
-            "returned": 32,
-            "alreadyMembers": 3,
-            "submittedSignups": 12,
-            "signupsWithCode": 10,
+            "arrivals": 559,
+            "campaigns": 11,
+            "people": 537,
+            "stayed": 203,
+            "signedUp": 14,
+            "returned": 27,
+            "alreadyMembers": 1,
+            "submittedSignups": 9,
+            "signupsWithCode": 9,
             "excludedArrivals": 14,
             "verificationArrivals": 0
           },
@@ -548,32 +511,14 @@
               "registered": true,
               "source": "reddit",
               "medium": "paid_social",
-              "arrivals": 552,
-              "people": 528,
-              "stayed": 198,
+              "arrivals": 493,
+              "people": 473,
+              "stayed": 183,
               "signedUp": 11,
-              "returned": 25,
+              "returned": 22,
               "signupsWithCode": 9,
-              "firstSeen": "2026-11-10 15:10:10.92511+00",
+              "firstSeen": "2026-11-11 20:45:13.26005+00",
               "lastSeen": "2026-12-01 10:06:33.407847+00"
-            },
-            {
-              "code": "rd_lidi_image",
-              "label": "Reddit ad - Lidi image",
-              "registryId": "michi-rd-lidi-image",
-              "piece": "reddit paid ad",
-              "printed": null,
-              "registered": true,
-              "source": "reddit",
-              "medium": "paid_social",
-              "arrivals": 26,
-              "people": 24,
-              "stayed": 8,
-              "signedUp": 1,
-              "returned": 3,
-              "signupsWithCode": 1,
-              "firstSeen": "2026-11-10 15:15:09.131927+00",
-              "lastSeen": "2026-11-10 20:22:24.812815+00"
             },
             {
               "code": "shorts_2026_11",
@@ -606,7 +551,7 @@
               "people": 21,
               "stayed": 19,
               "signedUp": 3,
-              "returned": 3,
+              "returned": 4,
               "signupsWithCode": 0,
               "firstSeen": "2026-11-18 00:18:21.881785+00",
               "lastSeen": "2026-12-10 02:50:07.708413+00"
@@ -758,10 +703,6 @@
           ],
           "daily": [
             {
-              "day": "2026-11-11",
-              "arrivals": 67
-            },
-            {
               "day": "2026-11-12",
               "arrivals": 66
             },
@@ -876,6 +817,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -886,7 +831,7 @@
             "people": 3659,
             "stayed": 778,
             "signedUp": 44,
-            "returned": 312,
+            "returned": 313,
             "alreadyMembers": 9,
             "submittedSignups": 37,
             "signupsWithCode": 37,
@@ -979,7 +924,7 @@
               "people": 23,
               "stayed": 19,
               "signedUp": 3,
-              "returned": 3,
+              "returned": 4,
               "signupsWithCode": 0,
               "firstSeen": "2026-11-09 02:36:13.0294+00",
               "lastSeen": "2026-12-10 02:50:07.708413+00"
@@ -1449,6 +1394,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         }
@@ -1641,10 +1590,6 @@
           "campaigns": [],
           "daily": [
             {
-              "day": "2026-12-04",
-              "arrivals": 0
-            },
-            {
               "day": "2026-12-05",
               "arrivals": 0
             },
@@ -1667,6 +1612,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -1686,10 +1635,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-27",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-28",
               "arrivals": 0
@@ -1741,6 +1686,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -1760,10 +1709,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-11",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-12",
               "arrivals": 0
@@ -1879,6 +1824,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -1898,10 +1847,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-12-04",
-              "arrivals": 0
-            },
             {
               "day": "2026-12-05",
               "arrivals": 0
@@ -1924,6 +1869,10 @@
             },
             {
               "day": "2026-12-10",
+              "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
               "arrivals": 0
             }
           ]
@@ -1969,10 +1918,6 @@
           "campaigns": [],
           "daily": [
             {
-              "day": "2026-12-04",
-              "arrivals": 0
-            },
-            {
               "day": "2026-12-05",
               "arrivals": 0
             },
@@ -1995,6 +1940,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -2014,10 +1963,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-27",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-28",
               "arrivals": 0
@@ -2069,6 +2014,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -2107,10 +2056,6 @@
             }
           ],
           "daily": [
-            {
-              "day": "2026-11-11",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-12",
               "arrivals": 0
@@ -2226,6 +2171,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -2282,10 +2231,6 @@
             }
           ],
           "daily": [
-            {
-              "day": "2026-09-12",
-              "arrivals": 0
-            },
             {
               "day": "2026-09-13",
               "arrivals": 0
@@ -2641,6 +2586,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         }
@@ -2700,10 +2649,6 @@
           "campaigns": [],
           "daily": [
             {
-              "day": "2026-12-04",
-              "arrivals": 0
-            },
-            {
               "day": "2026-12-05",
               "arrivals": 0
             },
@@ -2726,6 +2671,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -2745,10 +2694,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-27",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-28",
               "arrivals": 0
@@ -2800,6 +2745,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -2819,10 +2768,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-11-11",
-              "arrivals": 0
-            },
             {
               "day": "2026-11-12",
               "arrivals": 0
@@ -2938,6 +2883,10 @@
             {
               "day": "2026-12-10",
               "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
+              "arrivals": 0
             }
           ]
         },
@@ -2957,10 +2906,6 @@
           },
           "campaigns": [],
           "daily": [
-            {
-              "day": "2026-12-04",
-              "arrivals": 0
-            },
             {
               "day": "2026-12-05",
               "arrivals": 0
@@ -2983,6 +2928,10 @@
             },
             {
               "day": "2026-12-10",
+              "arrivals": 0
+            },
+            {
+              "day": "2026-12-11",
               "arrivals": 0
             }
           ]
