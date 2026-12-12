@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T15:08:24.849Z",
+  "collectedAt": "2026-12-12T15:08:23.957Z",
   "windows": [
     "all",
     1,
@@ -70,15 +70,15 @@
           "earners": 3
         },
         "14": {
+          "earned": 90,
+          "spent": 0,
+          "rows": 5,
+          "earners": 4
+        },
+        "30": {
           "earned": 165,
           "spent": 0,
           "rows": 8,
-          "earners": 5
-        },
-        "30": {
-          "earned": 180,
-          "spent": 0,
-          "rows": 9,
           "earners": 5
         },
         "all": {
@@ -110,7 +110,7 @@
           ],
           "14": [
             0,
-            5,
+            4,
             0,
             0
           ],
@@ -146,6 +146,20 @@
         ],
         "14": [
           {
+            "category": "Login bonus",
+            "points": 60,
+            "rows": 4,
+            "users": 4
+          },
+          {
+            "category": "Onboarding",
+            "points": 30,
+            "rows": 1,
+            "users": 1
+          }
+        ],
+        "30": [
+          {
             "category": "Onboarding",
             "points": 90,
             "rows": 3,
@@ -156,20 +170,6 @@
             "points": 75,
             "rows": 5,
             "users": 5
-          }
-        ],
-        "30": [
-          {
-            "category": "Login bonus",
-            "points": 90,
-            "rows": 6,
-            "users": 5
-          },
-          {
-            "category": "Onboarding",
-            "points": 90,
-            "rows": 3,
-            "users": 2
           }
         ],
         "all": [
@@ -355,15 +355,15 @@
           }
         ]
       },
-      "excludedLedgerRows": 1162
+      "excludedLedgerRows": 1163
     },
     "pickleague": {
       "currency": "pickles",
       "balances": {
-        "accounts": 11,
-        "outstanding": 18061,
+        "accounts": 12,
+        "outstanding": 18211,
         "excludedAccounts": 514,
-        "topShare": 23.4,
+        "topShare": 23.2,
         "distribution": {
           "buckets": [
             "1–9",
@@ -375,31 +375,31 @@
             "1": [
               0,
               0,
-              5,
+              6,
               6
             ],
             "7": [
               0,
               0,
-              5,
+              6,
               6
             ],
             "14": [
               0,
               0,
-              5,
+              6,
               6
             ],
             "30": [
               0,
               0,
-              5,
+              6,
               6
             ],
             "all": [
               0,
               0,
-              5,
+              6,
               6
             ]
           }
@@ -424,7 +424,7 @@
         "30": {
           "earnedMeasured": 39,
           "spent": 0,
-          "grantEventsWithoutAmount": 3
+          "grantEventsWithoutAmount": 0
         },
         "all": {
           "earnedMeasured": 488,
@@ -460,7 +460,7 @@
           ]
         }
       },
-      "excludedFlowRows": 847
+      "excludedFlowRows": 848
     },
     "caps": {
       "binders": {
@@ -475,13 +475,13 @@
         "counts": [
           0,
           0,
-          232,
+          233,
           0,
-          4067
+          4072
         ],
-        "users": 4299,
+        "users": 4305,
         "uncapped": 0,
-        "atCap": 4067
+        "atCap": 4072
       },
       "pagesPerBinder": {
         "app": "michi",
@@ -493,15 +493,15 @@
           "at / over cap"
         ],
         "counts": [
-          3890,
+          3894,
           132,
-          68,
+          69,
           21,
-          69
+          70
         ],
-        "users": 4180,
+        "users": 4186,
         "uncapped": 0,
-        "atCap": 69
+        "atCap": 70
       },
       "artUploads": {
         "app": "michi",
@@ -515,13 +515,13 @@
         "counts": [
           203,
           63,
-          65,
+          66,
           44,
-          43
+          44
         ],
-        "users": 418,
+        "users": 420,
         "uncapped": 0,
-        "atCap": 43
+        "atCap": 44
       },
       "includedPrintsPerMonth": {
         "app": "michi",
@@ -577,11 +577,11 @@
           0,
           0,
           0,
-          228
+          229
         ],
-        "users": 228,
+        "users": 229,
         "uncapped": 0,
-        "atCap": 228
+        "atCap": 229
       },
       "cardsPerCollection": {
         "app": "tcgscan",
@@ -604,9 +604,9 @@
         "atCap": 4
       },
       "_accounts": {
-        "total": 9624,
-        "guests": 9151,
-        "excluded": 1664,
+        "total": 9659,
+        "guests": 9184,
+        "excluded": 1676,
         "excludedUsageRows": 193
       }
     }
