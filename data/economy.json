@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-12T15:08:23.957Z",
+  "collectedAt": "2026-12-13T15:08:22.699Z",
   "windows": [
     "all",
     1,
@@ -64,16 +64,16 @@
           "earners": 0
         },
         "7": {
+          "earned": 0,
+          "spent": 0,
+          "rows": 0,
+          "earners": 0
+        },
+        "14": {
           "earned": 75,
           "spent": 0,
           "rows": 4,
           "earners": 3
-        },
-        "14": {
-          "earned": 90,
-          "spent": 0,
-          "rows": 5,
-          "earners": 4
         },
         "30": {
           "earned": 165,
@@ -104,13 +104,13 @@
           ],
           "7": [
             0,
-            3,
+            0,
             0,
             0
           ],
           "14": [
             0,
-            4,
+            3,
             0,
             0
           ],
@@ -130,26 +130,13 @@
       },
       "byReason": {
         "1": [],
-        "7": [
+        "7": [],
+        "14": [
           {
             "category": "Login bonus",
             "points": 45,
             "rows": 3,
             "users": 3
-          },
-          {
-            "category": "Onboarding",
-            "points": 30,
-            "rows": 1,
-            "users": 1
-          }
-        ],
-        "14": [
-          {
-            "category": "Login bonus",
-            "points": 60,
-            "rows": 4,
-            "users": 4
           },
           {
             "category": "Onboarding",
@@ -355,15 +342,15 @@
           }
         ]
       },
-      "excludedLedgerRows": 1163
+      "excludedLedgerRows": 1166
     },
     "pickleague": {
       "currency": "pickles",
       "balances": {
-        "accounts": 12,
-        "outstanding": 18211,
+        "accounts": 13,
+        "outstanding": 18361,
         "excludedAccounts": 514,
-        "topShare": 23.2,
+        "topShare": 23,
         "distribution": {
           "buckets": [
             "1–9",
@@ -375,31 +362,31 @@
             "1": [
               0,
               0,
-              6,
+              7,
               6
             ],
             "7": [
               0,
               0,
-              6,
+              7,
               6
             ],
             "14": [
               0,
               0,
-              6,
+              7,
               6
             ],
             "30": [
               0,
               0,
-              6,
+              7,
               6
             ],
             "all": [
               0,
               0,
-              6,
+              7,
               6
             ]
           }
@@ -412,7 +399,7 @@
           "grantEventsWithoutAmount": 0
         },
         "7": {
-          "earnedMeasured": 39,
+          "earnedMeasured": 0,
           "spent": 0,
           "grantEventsWithoutAmount": 0
         },
@@ -444,7 +431,7 @@
           ],
           "7": [
             0,
-            1
+            0
           ],
           "14": [
             0,
@@ -475,13 +462,13 @@
         "counts": [
           0,
           0,
-          233,
+          235,
           0,
-          4072
+          4076
         ],
-        "users": 4305,
+        "users": 4311,
         "uncapped": 0,
-        "atCap": 4072
+        "atCap": 4076
       },
       "pagesPerBinder": {
         "app": "michi",
@@ -493,13 +480,13 @@
           "at / over cap"
         ],
         "counts": [
-          3894,
+          3899,
           132,
-          69,
+          70,
           21,
           70
         ],
-        "users": 4186,
+        "users": 4192,
         "uncapped": 0,
         "atCap": 70
       },
@@ -513,13 +500,13 @@
           "at / over cap"
         ],
         "counts": [
-          203,
-          63,
+          204,
+          62,
           66,
-          44,
+          45,
           44
         ],
-        "users": 420,
+        "users": 421,
         "uncapped": 0,
         "atCap": 44
       },
@@ -604,8 +591,8 @@
         "atCap": 4
       },
       "_accounts": {
-        "total": 9659,
-        "guests": 9184,
+        "total": 9677,
+        "guests": 9199,
         "excluded": 1676,
         "excludedUsageRows": 193
       }

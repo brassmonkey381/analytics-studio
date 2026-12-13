@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-12T15:08:58.940Z",
+  "collectedAt": "2026-12-13T15:08:58.467Z",
   "windows": [
     1,
     7,
@@ -7,7 +7,7 @@
     90
   ],
   "activeDays": 14,
-  "geoCollectedAt": "2026-12-12T15:08:52.174Z",
+  "geoCollectedAt": "2026-12-13T15:08:51.954Z",
   "apps": {
     "doggle": {
       "unit": "places",
@@ -18,7 +18,7 @@
         "guests": 0,
         "deletedOrNoProfile": 0,
         "real": 11,
-        "signedOutDevices": 1267
+        "signedOutDevices": 1273
       },
       "windows": {
         "1": {
@@ -34,18 +34,14 @@
           "cities": []
         },
         "7": {
-          "real": 1,
-          "active": 1,
+          "real": 0,
+          "active": 0,
           "located": 0,
-          "foreign": 1,
+          "foreign": 0,
           "noLocation": 0,
           "activeLocated": 0,
-          "bySource": {
-            "home": 1
-          },
-          "byPlatform": {
-            "web": 1
-          },
+          "bySource": {},
+          "byPlatform": {},
           "byState": [],
           "cities": []
         },
@@ -68,11 +64,11 @@
         },
         "90": {
           "real": 11,
-          "active": 3,
+          "active": 2,
           "located": 3,
           "foreign": 1,
           "noLocation": 7,
-          "activeLocated": 1,
+          "activeLocated": 0,
           "bySource": {
             "none": 7,
             "home": 4
@@ -94,26 +90,6 @@
           ],
           "cities": [
             {
-              "city": "Suamico",
-              "state": "WI",
-              "users": 1,
-              "active": 1,
-              "sources": {
-                "home": 1
-              },
-              "lat": 44.632,
-              "lng": -88.039,
-              "coverage": {
-                "known": true,
-                "statePlaces": 11389,
-                "stateCovered": true,
-                "county": "Brown",
-                "fips": "55009",
-                "countyPlaces": 181
-              },
-              "alert": null
-            },
-            {
               "city": "Novato",
               "state": "CA",
               "users": 1,
@@ -130,6 +106,26 @@
                 "county": "Marin",
                 "fips": "06041",
                 "countyPlaces": 366
+              },
+              "alert": null
+            },
+            {
+              "city": "Suamico",
+              "state": "WI",
+              "users": 1,
+              "active": 0,
+              "sources": {
+                "home": 1
+              },
+              "lat": 44.632,
+              "lng": -88.039,
+              "coverage": {
+                "known": true,
+                "statePlaces": 11389,
+                "stateCovered": true,
+                "county": "Brown",
+                "fips": "55009",
+                "countyPlaces": 181
               },
               "alert": null
             },
@@ -182,18 +178,17 @@
           "cities": []
         },
         "7": {
-          "real": 2,
-          "active": 1,
+          "real": 1,
+          "active": 0,
           "located": 0,
           "foreign": 0,
-          "noLocation": 2,
+          "noLocation": 1,
           "activeLocated": 0,
           "bySource": {
-            "none": 2
+            "none": 1
           },
           "byPlatform": {
-            "none": 1,
-            "web": 1
+            "none": 1
           },
           "byState": [],
           "cities": []
