@@ -322,6 +322,16 @@ the last place search, else a device fix; Pickleague profiles have no home, so i
 check-in fix or the venue, match, league, tournament or DUPR club the person touched. Cities
 are resolved through each app's own `us_cities` table; no IP is ever geolocated.
 
+**Doggle area requests** (DOG-054, added 2026-12-16, **dry run only**).
+`scripts/coverage-requests.mjs` finds real new Doggle accounts with a US location and fewer
+than 5 mapped places within 10 miles, and lists the area it would ask Doggle's daily ingest
+job to load. It uses the same definition of a real, located user as the new-user lane
+(`scripts/lib/doggle-location.mjs`). `--examples` adds fixed covered and uncovered points;
+`--since <date>` previews past sign-ups. The live mode (`--file`) is the only code in this
+repo that would write to an app's database, and it leads to pushes, so it refuses to run until
+Brian approves and `liveSince` is set in `config/coverage-requests.json`. Only accounts created
+after that instant can be filed, each at most once. Accounts with no location are never filed.
+
 **Wishlist** (added 2026-10-28). Who voted for what on michi-maker.com/wishlist, and what
 they wrote in the box. The page shows everyone a tally and nobody a name (the
 `feature_vote_counts` RPC returns counts only), so the digest is where the owner sees the

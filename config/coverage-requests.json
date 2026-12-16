@@ -1,0 +1,5 @@
+{
+  "_doc": "Doggle automatic area requests (DOG-054), read by scripts/coverage-requests.mjs. liveSince is the ISO instant Brian approved turning it on: only accounts created at or after it can ever be filed. While it is null, --file refuses to run and the lane is a dry run. maxPerRun caps the live calls in one run, because each new area is a push to Doggle's admins and later a push to the user.",
+  "liveSince": null,
+  "maxPerRun": 5
+}

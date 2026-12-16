@@ -33,6 +33,7 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 import { ROOT, loadEnv, readConfig, runSql, exclusionCte } from "./lib/studio.mjs";
+import { doggleLocationCtes } from "./lib/doggle-location.mjs";
 import { loadTopo, decode, contains, FIPS_TO_POSTAL } from "./lib/usmap.mjs";
 
 loadEnv();
@@ -51,9 +52,6 @@ const DAYS = 90;
 const WINDOWS = [1, 7, 30, 90];
 const ACTIVE_DAYS = 14;
 
-// Doggle's 0158 column default. A profile sitting exactly here never chose a location.
-const DOGGLE_DEFAULT = { city: "alameda", state: "CA", lat: 37.7652, lng: -122.2416 };
-
 const US_STATES = new Set(Object.values(FIPS_TO_POSTAL));
 const inUS = (la, ln) =>
   (la > 24 && la < 50 && ln > -125 && ln < -66) || (la > 51 && la < 72 && ln > -170 && ln < -129) || (la > 18 && la < 23 && ln > -161 && ln < -154);
@@ -62,40 +60,7 @@ const inUS = (la, ln) =>
 
 function doggleSql() {
   return `
-with ${exclusionCte("doggle")},
-nu as (
-  select u.id, u.created_at, u.is_anonymous, p.city, p.state, p.lat, p.lng, p.last_place_search, null::timestamptz as deleted_at, (p.id is null) as no_profile
-  from auth.users u left join public.profiles p on p.id = u.id
-  where u.created_at >= now() - interval '${DAYS} days'
-),
-t as (select n.*, (n.id in (select id from excluded_users)) as ex from nu n),
-real as (select * from t where not ex and not coalesce(is_anonymous,false) and deleted_at is null and not no_profile),
-gps as (
-  select distinct on (user_id) user_id, lat, lng from (
-    select profile_id as user_id, fix_lat lat, fix_lng lng, created_at at from public.dog_place_checkins where fix_lat is not null
-    union all select profile_id, start_lat, start_lng, started_at from public.walks where start_lat is not null
-    union all select profile_id, lat, lng, at from public.gps_debug_events where lat is not null and kind in ('fix','checkin','passive_tick','walk_eval')
-  ) x where user_id in (select id from real) order by user_id, at desc
-),
-per as (
-  select r.id, r.created_at,
-    case
-      when r.lat is not null and not (r.lat = ${DOGGLE_DEFAULT.lat} and r.lng = ${DOGGLE_DEFAULT.lng} and lower(r.city) = '${DOGGLE_DEFAULT.city}' and r.state = '${DOGGLE_DEFAULT.state}') then 'home'
-      when (r.last_place_search->>'lat') is not null then 'last_place_search'
-      when g.lat is not null then 'device_gps'
-    end as src,
-    case
-      when r.lat is not null and not (r.lat = ${DOGGLE_DEFAULT.lat} and r.lng = ${DOGGLE_DEFAULT.lng} and lower(r.city) = '${DOGGLE_DEFAULT.city}' and r.state = '${DOGGLE_DEFAULT.state}') then r.lat
-      when (r.last_place_search->>'lat') is not null then (r.last_place_search->>'lat')::float8
-      else g.lat end as lat,
-    case
-      when r.lat is not null and not (r.lat = ${DOGGLE_DEFAULT.lat} and r.lng = ${DOGGLE_DEFAULT.lng} and lower(r.city) = '${DOGGLE_DEFAULT.city}' and r.state = '${DOGGLE_DEFAULT.state}') then r.lng
-      when (r.last_place_search->>'lng') is not null then (r.last_place_search->>'lng')::float8
-      else g.lng end as lng,
-    exists (select 1 from public.analytics_sessions s where s.user_id = r.id and s.started_at >= now() - interval '${ACTIVE_DAYS} days') as active,
-    (select platform from public.analytics_sessions s where s.user_id = r.id order by started_at limit 1) as platform
-  from real r left join gps g on g.user_id = r.id
-)
+${doggleLocationCtes({ createdWhere: `u.created_at >= now() - interval '${DAYS} days'`, activeDays: ACTIVE_DAYS })}
 select
   (select count(*)::int from nu) as total,
   (select count(*)::int from t where ex) as excluded,

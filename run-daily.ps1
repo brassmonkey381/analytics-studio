@@ -61,6 +61,12 @@ $geoExit = $LASTEXITCODE
 & node (Join-Path $root "scripts\newuser-geo.mjs") 2>&1 | Out-File $log -Append -Encoding utf8
 $newuserGeoExit = $LASTEXITCODE
 
+# Doggle area requests (DOG-054): DRY RUN. Lists new sign-ups in areas with almost no
+# mapped places. Filing for real needs Brian's yes: add --file here AND set liveSince in
+# config/coverage-requests.json. Non-fatal.
+& node (Join-Path $root "scripts\coverage-requests.mjs") 2>&1 | Out-File $log -Append -Encoding utf8
+$coverageRequestsExit = $LASTEXITCODE
+
 # Wishlist lane: who voted for what on michi-maker.com/wishlist. The digest reads it. Non-fatal.
 & node (Join-Path $root "scripts\wishlist.mjs") 2>&1 | Out-File $log -Append -Encoding utf8
 $wishlistExit = $LASTEXITCODE
@@ -69,7 +75,7 @@ $wishlistExit = $LASTEXITCODE
 & node (Join-Path $root "scriptssources.mjs") 2>&1 | Out-File $log -Append -Encoding utf8
 $sourcesExit = $LASTEXITCODE
 
-"collect exit=$collectExit report exit=$reportExit events exit=$eventsExit eventsReport exit=$eventsReportExit campaigns exit=$campaignsExit reddit exit=$redditExit plans exit=$plansExit shares exit=$sharesExit usage exit=$usageExit economy exit=$economyExit geo exit=$geoExit newuser-geo exit=$newuserGeoExit wishlist exit=$wishlistExit sources exit=$sourcesExit" | Out-File $log -Append -Encoding utf8
+"collect exit=$collectExit report exit=$reportExit events exit=$eventsExit eventsReport exit=$eventsReportExit campaigns exit=$campaignsExit reddit exit=$redditExit plans exit=$plansExit shares exit=$sharesExit usage exit=$usageExit economy exit=$economyExit geo exit=$geoExit newuser-geo exit=$newuserGeoExit coverage-requests exit=$coverageRequestsExit wishlist exit=$wishlistExit sources exit=$sourcesExit" | Out-File $log -Append -Encoding utf8
 
 # Daily digest email: new accounts, plan/PRO/trial interactions, yesterday's DAU
 # and what those people did. Runs LAST because it reads the other lanes' output
