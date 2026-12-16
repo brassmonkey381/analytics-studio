@@ -1,6 +1,6 @@
 # Reddit launch - what happens after the click
 
-Collected 2026-12-15T15:08:16.099Z. Days are PST. Population: michi-maker sessions tagged utm_source=reddit, last 30 days. Our own and QA accounts excluded (0 sessions in the lookback), plus 0 test-link sessions (test_ codes, or utm_medium test or qa). Organic Reddit links (any utm_medium other than paid_social) are their own campaign row, never pooled into an ad.
+Collected 2026-12-16T20:19:18.529Z. Days are PST. Population: michi-maker sessions tagged utm_source=reddit, last 30 days. Our own and QA accounts excluded (0 sessions in the lookback), plus 0 test-link sessions (test_ codes, or utm_medium test or qa). Organic Reddit links (any utm_medium other than paid_social) are their own campaign row, never pooled into an ad.
 
 ## Last 7 days
 
@@ -43,7 +43,6 @@ Campaign 2 is every paid session whose link carried utm_content (only its ads do
 | 2026-11-18 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 39 s | - |
 | 2026-11-17 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 27 s | - |
 | 2026-11-16 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 46 s | - |
-| 2026-11-15 | 46 | 0 | 41 | 6 | 2 | 0 | 1 | 1 | 1 | 8 s | - |
 
 ## Per deploy (30 days)
 
@@ -55,7 +54,7 @@ Campaign 2 is every paid session whose link carried utm_content (only its ads do
 | c2-budget-15 | 2026-11-02T22:45:00.000Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | budget-5-each | 2026-11-05T20:00:00.000Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | wizard-arm | 2026-11-07T08:21:07.000Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| budgets-50-desktop-25-c2 | 2026-11-08T08:00:00.000Z | 48 | 41 | 6 | 2 | 0 | 1 | 1 | 1 | 3 |
+| budgets-50-desktop-25-c2 | 2026-11-08T08:00:00.000Z | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | 0898a0d | 2026-11-17T09:59:00.000Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | d5bcc78 | 2026-11-17T10:37:00.000Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 3cf425d | 2026-11-17T11:54:00.000Z | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -106,7 +105,7 @@ Campaign 2 is every paid session whose link carried utm_content (only its ads do
 
 | code | label | arrivals | editor | placed | accounts | returned | spend |
 |---|---|---:|---:|---:|---:|---:|---:|
-| rd_rainbow_image | Reddit ad - Rainbow image | 217 | 188 | 18 | 3 | 5 | - |
+| rd_rainbow_image | Reddit ad - Rainbow image | 171 | 147 | 12 | 2 | 4 | - |
 
 > Fill page and the wall are recorded since michi 6d01a53 (2026-10-29 evening); the hop stitch since 7bc1d40 (2026-10-29 22:50 PT). Earlier zeros on those steps are blindness. Deploy markers since 2026-10-30 04:14 UTC.
 
