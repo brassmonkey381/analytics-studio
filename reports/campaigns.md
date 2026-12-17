@@ -1,8 +1,8 @@
 # Print & QR campaigns
 
-Collected 2026-12-16T20:19:16.291Z. All-time unless a window is named.
+Collected 2026-12-17T15:08:26.757Z. All-time unless a window is named.
 
-**4051 campaign arrivals** across 4 apps.
+**4055 campaign arrivals** across 4 apps.
 
 > 219 `?code=` arrival(s) ignored: OAuth sign-in callback codes (UUIDs), not campaigns. michi stopped recording them on 2026-10-29; these are older rows.
 
@@ -13,13 +13,13 @@ Collected 2026-12-16T20:19:16.291Z. All-time unless a window is named.
 | Reddit ad - Rainbow image | `rd_rainbow_image` | 2804 | 2565 | 575 | 31 | 216 |
 | Reddit ad - Lidi image | `rd_lidi_image` | 904 | 829 | 160 | 11 | 91 |
 | Reddit ad - Coverflow video (feed) | `rd_coverflow_4x5` | 220 | 207 | 14 | 0 | 9 |
-| (unregistered) | `ig_bio` | 25 | 24 | 20 | 3 | 4 |
+| (unregistered) | `ig_bio` | 26 | 25 | 21 | 4 | 4 |
 | (unregistered) | `shorts_2026_11` | 25 | 25 | 0 | 0 | 0 |
 | Reddit ad - Lidi video | `rd_lidi_video` | 14 | 14 | 13 | 0 | 0 |
 | Instagram link in bio - Coverflow loop | `ig_coverflow_loop` | 10 | 10 | 1 | 0 | 1 |
 | (unregistered) | `sk_3c_a1_p1_four` | 8 | 8 | 0 | 0 | 0 |
+| (unregistered) | `channel` | 7 | 6 | 0 | 0 | 1 |
 | (unregistered) | `sk_dr_a1_p1_four` | 7 | 7 | 0 | 0 | 0 |
-| (unregistered) | `channel` | 4 | 4 | 0 | 0 | 0 |
 | (unregistered) | `sk_3c_g_story` | 4 | 4 | 0 | 0 | 0 |
 | (unregistered) | `sk_3c_a1_p1_story` | 2 | 2 | 0 | 0 | 0 |
 | (unregistered) | `test` | 2 | 2 | 2 | 0 | 0 |
@@ -83,7 +83,7 @@ All traffic, all time, exclusions included — capture is a property of the depl
 
 | App | Sessions | With landing route | With a code | With device id | Capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Michi-Maker | 14277 | 13205 | 4284 | 13788 | a code was recorded 2026-08-27 |
+| Michi-Maker | 14322 | 13248 | 4284 | 13833 | a code was recorded 2026-08-27 |
 | TCGScan | 1834 | 1655 | 9 | 1697 | a code was recorded 2026-10-11 |
 | Doggle | 2867 | 2724 | 27 | 2867 | a code was recorded 2026-08-13 |
 | Pickleague | 944 | 882 | 0 | 944 | routes yes, never a code — a zero cannot be told from an unshipped build |
