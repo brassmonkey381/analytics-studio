@@ -1,6 +1,6 @@
 # Reddit launch - what happens after the click
 
-Collected 2026-12-17T15:08:29.334Z. Days are PST. Population: michi-maker sessions tagged utm_source=reddit, last 30 days. Our own and QA accounts excluded (0 sessions in the lookback), plus 0 test-link sessions (test_ codes, or utm_medium test or qa). Organic Reddit links (any utm_medium other than paid_social) are their own campaign row, never pooled into an ad.
+Collected 2026-12-18T15:08:34.825Z. Days are PST. Population: michi-maker sessions tagged utm_source=reddit, last 30 days. Our own and QA accounts excluded (0 sessions in the lookback), plus 0 test-link sessions (test_ codes, or utm_medium test or qa). Organic Reddit links (any utm_medium other than paid_social) are their own campaign row, never pooled into an ad.
 
 ## Last 7 days
 
@@ -41,7 +41,6 @@ Campaign 2 is every paid session whose link carried utm_content (only its ads do
 | 2026-11-26 | 31 | 0 | 28 | 0 | 0 | 0 | 0 | 0 | 1 | 5 s | - |
 | 2026-11-22 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 14 s | - |
 | 2026-11-18 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 39 s | - |
-| 2026-11-17 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 27 s | - |
 
 ## Per deploy (30 days)
 
@@ -56,14 +55,7 @@ Campaign 2 is every paid session whose link carried utm_content (only its ads do
 | budgets-50-desktop-25-c2 | 2026-11-08T08:00:00.000Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 0898a0d | 2026-11-17T09:59:00.000Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | d5bcc78 | 2026-11-17T10:37:00.000Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 3cf425d | 2026-11-17T11:54:00.000Z | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 1a5e391 | 2026-11-18T02:57:54.714Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ba871c8 | 2026-11-18T05:42:02.196Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 7f26efd | 2026-11-18T05:58:45.516Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| eba264a | 2026-11-18T07:19:32.671Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| cd8af32 | 2026-11-18T08:41:27.647Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 6fb31f2 | 2026-11-18T08:55:13.842Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 8023f42 | 2026-11-18T08:57:16.181Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 3cf425d | 2026-11-17T11:54:00.000Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 03bb1dc | 2026-11-18T19:32:38.999Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 1443d25 | 2026-11-18T22:05:59.325Z | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2707ed9 | 2026-11-19T05:48:08.811Z | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -104,7 +96,7 @@ Campaign 2 is every paid session whose link carried utm_content (only its ads do
 
 | code | label | arrivals | editor | placed | accounts | returned | spend |
 |---|---|---:|---:|---:|---:|---:|---:|
-| rd_rainbow_image | Reddit ad - Rainbow image | 169 | 147 | 12 | 2 | 2 | - |
+| rd_rainbow_image | Reddit ad - Rainbow image | 168 | 147 | 12 | 2 | 2 | - |
 
 > Fill page and the wall are recorded since michi 6d01a53 (2026-10-29 evening); the hop stitch since 7bc1d40 (2026-10-29 22:50 PT). Earlier zeros on those steps are blindness. Deploy markers since 2026-10-30 04:14 UTC.
 

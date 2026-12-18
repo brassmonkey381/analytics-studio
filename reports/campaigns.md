@@ -1,6 +1,6 @@
 # Print & QR campaigns
 
-Collected 2026-12-17T15:08:26.757Z. All-time unless a window is named.
+Collected 2026-12-18T15:08:32.085Z. All-time unless a window is named.
 
 **4055 campaign arrivals** across 4 apps.
 
@@ -49,7 +49,7 @@ Excluded from the above: 0 from our own/QA accounts, 1 verification scan(s).
 
 ## Pickleague
 
-No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (882 of 944 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
+No campaign-tagged arrival, all time. Excluded from that zero: 2 arrival(s) from our own/QA accounts, 0 verification scan(s) of our own. Landing routes are recorded (885 of 947 sessions, first on 2026-08-14) but not one has ever carried a code, so this zero cannot yet be told apart from a build that has not shipped — see qr_campaign_capture below.
 
 ## Printed codes
 
@@ -83,8 +83,8 @@ All traffic, all time, exclusions included — capture is a property of the depl
 
 | App | Sessions | With landing route | With a code | With device id | Capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Michi-Maker | 14322 | 13248 | 4284 | 13833 | a code was recorded 2026-08-27 |
-| TCGScan | 1834 | 1655 | 9 | 1697 | a code was recorded 2026-10-11 |
-| Doggle | 2867 | 2724 | 27 | 2867 | a code was recorded 2026-08-13 |
-| Pickleague | 944 | 882 | 0 | 944 | routes yes, never a code — a zero cannot be told from an unshipped build |
+| Michi-Maker | 14381 | 13306 | 4284 | 13892 | a code was recorded 2026-08-27 |
+| TCGScan | 1835 | 1656 | 9 | 1698 | a code was recorded 2026-10-11 |
+| Doggle | 2868 | 2724 | 27 | 2868 | a code was recorded 2026-08-13 |
+| Pickleague | 947 | 885 | 0 | 947 | routes yes, never a code — a zero cannot be told from an unshipped build |
 
