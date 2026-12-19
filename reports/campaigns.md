@@ -1,8 +1,8 @@
 # Print & QR campaigns
 
-Collected 2026-12-18T15:08:32.085Z. All-time unless a window is named.
+Collected 2026-12-19T18:46:04.206Z. All-time unless a window is named.
 
-**4055 campaign arrivals** across 4 apps.
+**4057 campaign arrivals** across 4 apps.
 
 > 219 `?code=` arrival(s) ignored: OAuth sign-in callback codes (UUIDs), not campaigns. michi stopped recording them on 2026-10-29; these are older rows.
 
@@ -13,7 +13,7 @@ Collected 2026-12-18T15:08:32.085Z. All-time unless a window is named.
 | Reddit ad - Rainbow image | `rd_rainbow_image` | 2804 | 2565 | 575 | 31 | 216 |
 | Reddit ad - Lidi image | `rd_lidi_image` | 904 | 829 | 160 | 11 | 91 |
 | Reddit ad - Coverflow video (feed) | `rd_coverflow_4x5` | 220 | 207 | 14 | 0 | 9 |
-| (unregistered) | `ig_bio` | 26 | 25 | 21 | 4 | 4 |
+| (unregistered) | `ig_bio` | 28 | 27 | 23 | 4 | 4 |
 | (unregistered) | `shorts_2026_11` | 25 | 25 | 0 | 0 | 0 |
 | Reddit ad - Lidi video | `rd_lidi_video` | 14 | 14 | 13 | 0 | 0 |
 | Instagram link in bio - Coverflow loop | `ig_coverflow_loop` | 10 | 10 | 1 | 0 | 1 |
@@ -83,7 +83,7 @@ All traffic, all time, exclusions included — capture is a property of the depl
 
 | App | Sessions | With landing route | With a code | With device id | Capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Michi-Maker | 14381 | 13306 | 4284 | 13892 | a code was recorded 2026-08-27 |
+| Michi-Maker | 14436 | 13358 | 4284 | 13947 | a code was recorded 2026-08-27 |
 | TCGScan | 1835 | 1656 | 9 | 1698 | a code was recorded 2026-10-11 |
 | Doggle | 2868 | 2724 | 27 | 2868 | a code was recorded 2026-08-13 |
 | Pickleague | 947 | 885 | 0 | 947 | routes yes, never a code — a zero cannot be told from an unshipped build |
