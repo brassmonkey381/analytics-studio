@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-19T18:46:06.253Z",
+  "collectedAt": "2026-12-21T18:45:46.782Z",
   "dayTz": "PST",
   "source": "reddit",
   "lookbackDays": 30,
@@ -30,14 +30,6 @@
     {
       "ts": "2026-11-17T11:54:00Z",
       "short": "3cf425d"
-    },
-    {
-      "ts": "2026-11-19 20:41:01.544524+00",
-      "short": "bfec412"
-    },
-    {
-      "ts": "2026-11-20 22:04:54.446107+00",
-      "short": "d367ad4"
     },
     {
       "ts": "2026-11-26 00:09:27.053313+00",
@@ -860,25 +852,7 @@
       "audiences": [],
       "ads": [],
       "daily": [],
-      "segments": [
-        {
-          "id": "fe8bc9d",
-          "kind": "deploy",
-          "from": "2026-12-07T03:11:04.538Z",
-          "to": null,
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        }
-      ],
+      "segments": [],
       "search": {
         "sessionsSearching": 0,
         "searches": 0,
@@ -1435,26 +1409,9 @@
       ],
       "segments": [
         {
-          "id": "bfec412",
-          "kind": "deploy",
-          "from": "2026-11-19T20:41:01.544Z",
-          "to": "2026-11-20T22:04:54.446Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "d367ad4",
-          "kind": "deploy",
-          "from": "2026-11-20T22:04:54.446Z",
+          "id": "before",
+          "kind": "before",
+          "from": null,
           "to": "2026-11-26T00:09:27.053Z",
           "sessions": 1,
           "phone": 0,
@@ -3163,40 +3120,6 @@
           "id": "3cf425d",
           "kind": "deploy",
           "from": "2026-11-17T11:54:00.000Z",
-          "to": "2026-11-19T20:41:01.544Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "bfec412",
-          "kind": "deploy",
-          "from": "2026-11-19T20:41:01.544Z",
-          "to": "2026-11-20T22:04:54.446Z",
-          "sessions": 0,
-          "phone": 0,
-          "editor": 0,
-          "placed": 0,
-          "taste": 0,
-          "fill": 0,
-          "wall": 0,
-          "tap": 0,
-          "accounts": 0,
-          "returned": 0,
-          "medianSecs": null
-        },
-        {
-          "id": "d367ad4",
-          "kind": "deploy",
-          "from": "2026-11-20T22:04:54.446Z",
           "to": "2026-11-26T00:09:27.053Z",
           "sessions": 1,
           "phone": 0,

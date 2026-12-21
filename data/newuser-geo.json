@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-19T18:46:56.401Z",
+  "collectedAt": "2026-12-21T18:46:36.926Z",
   "windows": [
     1,
     7,
@@ -7,18 +7,18 @@
     90
   ],
   "activeDays": 14,
-  "geoCollectedAt": "2026-12-19T18:46:49.721Z",
+  "geoCollectedAt": "2026-12-21T18:46:30.682Z",
   "apps": {
     "doggle": {
       "unit": "places",
       "days": 90,
       "totals": {
-        "accounts": 15,
+        "accounts": 14,
         "excluded": 4,
         "guests": 0,
         "deletedOrNoProfile": 0,
-        "real": 11,
-        "signedOutDevices": 1273
+        "real": 10,
+        "signedOutDevices": 1276
       },
       "windows": {
         "1": {
@@ -63,52 +63,28 @@
           "cities": []
         },
         "90": {
-          "real": 11,
-          "active": 1,
-          "located": 3,
+          "real": 10,
+          "active": 0,
+          "located": 2,
           "foreign": 1,
           "noLocation": 7,
           "activeLocated": 0,
           "bySource": {
             "none": 7,
-            "home": 4
+            "home": 3
           },
           "byPlatform": {
             "web": 2,
             "none": 2,
-            "ios": 7
+            "ios": 6
           },
           "byState": [
             {
               "state": "WI",
               "users": 2
-            },
-            {
-              "state": "CA",
-              "users": 1
             }
           ],
           "cities": [
-            {
-              "city": "Novato",
-              "state": "CA",
-              "users": 1,
-              "active": 0,
-              "sources": {
-                "home": 1
-              },
-              "lat": 38.116,
-              "lng": -122.571,
-              "coverage": {
-                "known": true,
-                "statePlaces": 16487,
-                "stateCovered": true,
-                "county": "Marin",
-                "fips": "06041",
-                "countyPlaces": 366
-              },
-              "alert": null
-            },
             {
               "city": "Suamico",
               "state": "WI",
@@ -191,7 +167,7 @@
         },
         "30": {
           "real": 2,
-          "active": 1,
+          "active": 0,
           "located": 0,
           "foreign": 0,
           "noLocation": 2,
@@ -208,7 +184,7 @@
         },
         "90": {
           "real": 2,
-          "active": 1,
+          "active": 0,
           "located": 0,
           "foreign": 0,
           "noLocation": 2,
