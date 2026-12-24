@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T15:08:05.370Z",
+  "collectedAt": "2026-12-24T15:08:14.015Z",
   "scope": "All time. Excludes our own and QA accounts, verification codes (test_), and OAuth callback UUIDs; a person counts once per row. went_further = did more than land; members = arrived anonymous and gained an identity (ground truth, not the submitted sign-up); came_back = had a later session. utm_* are what the landing URL carried; code is null when the link had none.",
   "columns": [
     "app",
@@ -144,6 +144,20 @@
     },
     {
       "app": "michi-maker",
+      "code": null,
+      "utm_source": "instagram",
+      "utm_campaign": "ig_bio",
+      "utm_content": "link_in_bio",
+      "arrivals": 32,
+      "people": 31,
+      "went_further": 29,
+      "members": 5,
+      "came_back": 4,
+      "first_seen": "2026-11-18 00:18:21.881785+00",
+      "last_seen": "2026-12-23 17:50:38.530677+00"
+    },
+    {
+      "app": "michi-maker",
       "code": "rd_coverflow_4x5",
       "utm_source": "reddit",
       "utm_campaign": "michi_launch_2026_11",
@@ -155,20 +169,6 @@
       "came_back": 2,
       "first_seen": "2026-10-30 21:14:47.088297+00",
       "last_seen": "2026-11-01 11:34:56.262948+00"
-    },
-    {
-      "app": "michi-maker",
-      "code": null,
-      "utm_source": "instagram",
-      "utm_campaign": "ig_bio",
-      "utm_content": "link_in_bio",
-      "arrivals": 29,
-      "people": 28,
-      "went_further": 26,
-      "members": 4,
-      "came_back": 4,
-      "first_seen": "2026-11-18 00:18:21.881785+00",
-      "last_seen": "2026-12-23 07:53:28.189936+00"
     },
     {
       "app": "michi-maker",

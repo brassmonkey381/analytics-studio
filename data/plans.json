@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T15:08:09.653Z",
+  "collectedAt": "2026-12-24T15:08:18.676Z",
   "windows": [
     "all",
     1,
@@ -15,7 +15,7 @@
         "1": {
           "tiers": {
             "free": {
-              "real": 5,
+              "real": 4,
               "excluded": 0,
               "bySource": {}
             },
@@ -25,71 +25,11 @@
               "bySource": {}
             },
             "pro": {
-              "real": 0,
-              "excluded": 0,
-              "bySource": {}
-            },
-            "vip": {
-              "real": 0,
-              "excluded": 0,
-              "bySource": {}
-            }
-          },
-          "guests": {
-            "real": 71,
-            "excluded": 26
-          },
-          "paying": 0,
-          "onTrial": 0
-        },
-        "7": {
-          "tiers": {
-            "free": {
-              "real": 17,
-              "excluded": 0,
-              "bySource": {}
-            },
-            "trial": {
-              "real": 0,
-              "excluded": 0,
-              "bySource": {}
-            },
-            "pro": {
-              "real": 0,
-              "excluded": 0,
-              "bySource": {}
-            },
-            "vip": {
-              "real": 0,
-              "excluded": 0,
-              "bySource": {}
-            }
-          },
-          "guests": {
-            "real": 227,
-            "excluded": 52
-          },
-          "paying": 0,
-          "onTrial": 0
-        },
-        "14": {
-          "tiers": {
-            "free": {
-              "real": 38,
-              "excluded": 0,
-              "bySource": {}
-            },
-            "trial": {
-              "real": 0,
-              "excluded": 0,
-              "bySource": {}
-            },
-            "pro": {
-              "real": 1,
+              "real": 3,
               "excluded": 0,
               "bySource": {
                 "stripe": {
-                  "real": 1,
+                  "real": 3,
                   "excluded": 0
                 }
               }
@@ -101,16 +41,51 @@
             }
           },
           "guests": {
-            "real": 369,
-            "excluded": 119
+            "real": 28,
+            "excluded": 681
           },
-          "paying": 1,
+          "paying": 3,
           "onTrial": 0
         },
-        "30": {
+        "7": {
           "tiers": {
             "free": {
-              "real": 108,
+              "real": 19,
+              "excluded": 0,
+              "bySource": {}
+            },
+            "trial": {
+              "real": 0,
+              "excluded": 0,
+              "bySource": {}
+            },
+            "pro": {
+              "real": 3,
+              "excluded": 0,
+              "bySource": {
+                "stripe": {
+                  "real": 3,
+                  "excluded": 0
+                }
+              }
+            },
+            "vip": {
+              "real": 0,
+              "excluded": 0,
+              "bySource": {}
+            }
+          },
+          "guests": {
+            "real": 233,
+            "excluded": 726
+          },
+          "paying": 3,
+          "onTrial": 0
+        },
+        "14": {
+          "tiers": {
+            "free": {
+              "real": 39,
               "excluded": 0,
               "bySource": {}
             },
@@ -136,16 +111,51 @@
             }
           },
           "guests": {
-            "real": 929,
-            "excluded": 352
+            "real": 382,
+            "excluded": 800
           },
           "paying": 4,
+          "onTrial": 0
+        },
+        "30": {
+          "tiers": {
+            "free": {
+              "real": 108,
+              "excluded": 0,
+              "bySource": {}
+            },
+            "trial": {
+              "real": 0,
+              "excluded": 0,
+              "bySource": {}
+            },
+            "pro": {
+              "real": 7,
+              "excluded": 0,
+              "bySource": {
+                "stripe": {
+                  "real": 7,
+                  "excluded": 0
+                }
+              }
+            },
+            "vip": {
+              "real": 0,
+              "excluded": 0,
+              "bySource": {}
+            }
+          },
+          "guests": {
+            "real": 920,
+            "excluded": 1032
+          },
+          "paying": 7,
           "onTrial": 0
         },
         "all": {
           "tiers": {
             "free": {
-              "real": 428,
+              "real": 433,
               "excluded": 60,
               "bySource": {}
             },
@@ -155,7 +165,7 @@
               "bySource": {}
             },
             "pro": {
-              "real": 17,
+              "real": 20,
               "excluded": 1,
               "bySource": {
                 "contest-first-annual": {
@@ -167,7 +177,7 @@
                   "excluded": 1
                 },
                 "stripe": {
-                  "real": 15,
+                  "real": 18,
                   "excluded": 0
                 }
               }
@@ -188,10 +198,10 @@
             }
           },
           "guests": {
-            "real": 7601,
-            "excluded": 2001
+            "real": 7629,
+            "excluded": 2682
           },
-          "paying": 15,
+          "paying": 18,
           "onTrial": 0
         }
       }
@@ -202,7 +212,7 @@
         "1": {
           "tiers": {
             "free": {
-              "real": 5,
+              "real": 7,
               "excluded": 0,
               "bySource": {}
             },
@@ -223,8 +233,8 @@
             }
           },
           "guests": {
-            "real": 71,
-            "excluded": 26
+            "real": 28,
+            "excluded": 681
           },
           "paying": 0,
           "onTrial": 0
@@ -232,7 +242,7 @@
         "7": {
           "tiers": {
             "free": {
-              "real": 17,
+              "real": 22,
               "excluded": 0,
               "bySource": {}
             },
@@ -253,8 +263,8 @@
             }
           },
           "guests": {
-            "real": 227,
-            "excluded": 52
+            "real": 233,
+            "excluded": 726
           },
           "paying": 0,
           "onTrial": 0
@@ -262,7 +272,7 @@
         "14": {
           "tiers": {
             "free": {
-              "real": 39,
+              "real": 43,
               "excluded": 0,
               "bySource": {}
             },
@@ -283,8 +293,8 @@
             }
           },
           "guests": {
-            "real": 369,
-            "excluded": 119
+            "real": 382,
+            "excluded": 800
           },
           "paying": 0,
           "onTrial": 0
@@ -292,7 +302,7 @@
         "30": {
           "tiers": {
             "free": {
-              "real": 112,
+              "real": 115,
               "excluded": 0,
               "bySource": {}
             },
@@ -313,8 +323,8 @@
             }
           },
           "guests": {
-            "real": 929,
-            "excluded": 352
+            "real": 920,
+            "excluded": 1032
           },
           "paying": 0,
           "onTrial": 0
@@ -322,7 +332,7 @@
         "all": {
           "tiers": {
             "free": {
-              "real": 445,
+              "real": 453,
               "excluded": 60,
               "bySource": {}
             },
@@ -353,8 +363,8 @@
             }
           },
           "guests": {
-            "real": 7601,
-            "excluded": 2001
+            "real": 7629,
+            "excluded": 2682
           },
           "paying": 0,
           "onTrial": 0
