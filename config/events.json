@@ -489,6 +489,51 @@
       ],
       "failure": true
     },
+    "_saveErrorDoc": "save_error.* (michi 695b260, live on the website about 20:20 PT 2026-12-24, MIC-100; web only). .shown fires when the 'A change didn't save' banner appears; group it by props.edit and props.error_class. The rest join to it on props.incident_id: .reload / .reload_failed / .dismissed are what the member did next, .checked carries counts of cards, art and other items affected plus whether the server was compared, .put_back carries tried / restored / skipped / failed. Read by ts, not insert time: offline events arrive late. No card names or titles are sent. The release checks used a mocked server, so no rows before the first real failure is not proof of a fault. First read planned 2026-12-31: people affected, top cause, how often put_back restored everything, and 1-7 day return rate against active members with no .shown that week.",
+    "save_error.shown": {
+      "label": "Saw a change-didn't-save banner",
+      "stage": "engagement",
+      "apps": [
+        "michi"
+      ],
+      "failure": true
+    },
+    "save_error.reload": {
+      "label": "Reloaded after a save error",
+      "stage": "engagement",
+      "apps": [
+        "michi"
+      ]
+    },
+    "save_error.reload_failed": {
+      "label": "Reload after a save error failed",
+      "stage": "engagement",
+      "apps": [
+        "michi"
+      ],
+      "failure": true
+    },
+    "save_error.dismissed": {
+      "label": "Dismissed a save-error banner",
+      "stage": "engagement",
+      "apps": [
+        "michi"
+      ]
+    },
+    "save_error.checked": {
+      "label": "Save error checked against the server",
+      "stage": "engagement",
+      "apps": [
+        "michi"
+      ]
+    },
+    "save_error.put_back": {
+      "label": "Tried to put back unsaved changes",
+      "stage": "engagement",
+      "apps": [
+        "michi"
+      ]
+    },
     "search.no_results": {
       "label": "Search returned nothing",
       "stage": "engagement",
