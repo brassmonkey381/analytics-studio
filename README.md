@@ -506,6 +506,29 @@ Cap definitions come from the **app code**, not from guessing at the rows:
 binder. An empty cap chart states *why* it is empty — nobody has used it, versus
 everyone who used it is excluded — because those are not the same fact.
 
+## Weekly Michi new-user report
+
+`node scripts/ftue-week.mjs` (ANA-018, added 2026-12-29). One 7-day window, by
+default the 7 full Pacific days before today, next to the 7 days before that;
+`--from` / `--to` pick another window and `--no-charts` skips the PNGs. Read-only
+on the Michi database, website only.
+
+It writes `state/ftue-week/<from>_<to>/` (gitignored): `numbers.json` (counts
+only, no ids), `findings.md` and 7 charts: how far new users get in the first
+visit, where one-visit people left, the "Start a binder" funnel, cards placed,
+search use, came back the next day, and new people by device and account. Every
+rate carries its count and base; a base under 15 people is marked small. It also
+lists Michi commits in the window that touch tracking or first-run screens, since
+those make a week-on-week comparison unfair.
+
+Definitions are Triage's 2026-12-28 study
+(`triage-studio/state/ftue/2026-12-28/DEFINITIONS.md`), ported into
+`scripts/lib/ftue.mjs`. That file lists the three differences: Pacific days,
+"new" checked against all history, and the study's corrections built in. The
+chart renderer (`scripts/lib/ftue-render.mjs`) borrows playwright-core from
+michi-maker's `node_modules` and runs Edge headless. Not in `run-daily.ps1`:
+Triage runs it weekly.
+
 ## Events lane
 
 Michi-Maker and TCGScan write a first-party event stream into two tables on
