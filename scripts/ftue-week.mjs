@@ -1,21 +1,30 @@
-// Weekly Michi new-user report (ANA-018): where new people leave, over ONE 7-day window, next to the
-// 7 days before it. Read-only on the Michi database; website sessions only.
+// Weekly Michi new-user report (ANA-018): where new people leave, one Monday-to-Sunday Pacific week at a
+// time, next to the week before, plus trend lines over every stored week. Read-only on the Michi
+// database; website sessions only.
 //
-//   node scripts/ftue-week.mjs                          # the 7 full Pacific days before today
-//   node scripts/ftue-week.mjs --from 2026-12-22 --to 2026-12-28
-//   node scripts/ftue-week.mjs --no-charts              # numbers only
+//   node scripts/ftue-week.mjs                 # the latest full week (Mon-Sun) + the trend charts
+//   node scripts/ftue-week.mjs --weeks 24      # backfill: the last 24 full weeks, then the trends
+//   node scripts/ftue-week.mjs --week 2026-12-21   # the week containing that date
+//   node scripts/ftue-week.mjs --no-charts     # numbers only
 //
-// Writes state/ftue-week/<from>_<to>/ (gitignored): numbers.json, findings.md and the PNG charts.
-// numbers.json holds counts only, no ids, names or emails.
+// Writes, all under state/ftue-week/ (gitignored):
+//   weeks/<monday>.json        one numbers file per week (counts only; no ids, names or emails)
+//   <monday>_<sunday>/         the latest week: numbers.json, findings.md, 7 comparison PNGs
+//   trends/all/, trends/last8/ line charts redrawn from every stored week file, plus trends.json
+// Each run stores the weeks it computed and redraws the trends from everything stored, so a Monday
+// run adds one point.
 //
 // Definitions follow Triage's 2026-12-28 study (triage-studio/state/ftue/2026-12-28/DEFINITIONS.md);
 // scripts/lib/ftue.mjs lists the three places this version differs and why. Short version:
 //   - new user = first seen in the week, no session before it, user row created in it, not an account
-//     from before (all history checked, not just 30 days), and has events.
+//     from before (all history checked), and has events.
 //   - a day is a Pacific day; "came back within 1 day" = a later visit starting on the next Pacific
 //     day, counted only for people whose next day is fully over.
 //   - sign-up = account.created before the week ends.
 //   - every rate carries its count and base; a base under 15 people is marked small.
+//   - a metric is not computed for a week its events were not yet tracked in; the week tracking
+//     started is marked partial. Weeks before the first stored session are marked missing.
+// Site and tracking changes to mark on the trend lines: config/ftue-changes.json.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -32,22 +41,25 @@ const DAY = 86400000;
 const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const addDays = (d, n) => new Date(Date.parse(d + "T00:00:00Z") + n * DAY).toISOString().slice(0, 10);
 const today = isoDate(new Date());
-const to = arg("--to") || addDays(today, -1);
-const from = arg("--from") || addDays(to, -6);
-if (!/^\d{4}-\d{2}-\d{2}$/.test(from) || !/^\d{4}-\d{2}-\d{2}$/.test(to) || from > to) throw new Error(`bad window ${from}..${to}`);
-const weekLen = (Date.parse(to) - Date.parse(from)) / DAY + 1;
-const prevTo = addDays(from, -1), prevFrom = addDays(prevTo, -(weekLen - 1));
-const W = { label: "this week", from, to, start: startOfDay(from), end: startOfDay(addDays(to, 1)) };
-const P = { label: "week before", from: prevFrom, to: prevTo, start: startOfDay(prevFrom), end: startOfDay(addDays(prevTo, 1)) };
-const OUT = arg("--out") || join(ROOT, "state", "ftue-week", `${from}_${to}`);
+const mondayOf = (d) => addDays(d, -((new Date(d + "T00:00:00Z").getUTCDay() + 6) % 7));
+const lastFull = arg("--week") ? mondayOf(arg("--week")) : addDays(mondayOf(today), -7);
+if (addDays(lastFull, 6) >= today) throw new Error(`week ${lastFull} is not over yet`);
+const nWeeks = Math.max(1, parseInt(arg("--weeks") || "1", 10));
+const weekOf = (mon) => ({ monday: mon, from: mon, to: addDays(mon, 6), start: startOfDay(mon), end: startOfDay(addDays(mon, 7)) });
+const targets = Array.from({ length: nWeeks }, (_, i) => weekOf(addDays(lastFull, -7 * (nWeeks - 1 - i))));
+const W = weekOf(lastFull), P = weekOf(addDays(lastFull, -7));
+const from = W.from, to = W.to, prevFrom = P.from, prevTo = P.to;
+const BASE = join(ROOT, "state", "ftue-week");
+const OUT = join(BASE, `${from}_${to}`);
+const floorDay = addDays(targets[0].monday, -7);
 
 loadEnv();
 const ro = (sql) => runSql(REF, `set transaction read only; with ${exclusionCte("michi-maker")} ${sql}`);
-const floorIso = new Date(P.start).toISOString();
+const floorIso = new Date(startOfDay(floorDay)).toISOString();
 const now = Date.now();
 
 // ---------- fetch ----------
-console.log(`window ${from}..${to} (Pacific), compared with ${prevFrom}..${prevTo}; fetching from ${floorIso}`);
+console.log(`weeks ${targets[0].from}..${to} (${nWeeks}, Mon-Sun Pacific); fetching from ${floorIso}`);
 const webSessions = `select s.id from public.analytics_sessions s
   where s.app = 'michi' and s.platform = 'web' and (s.user_id is null or s.user_id not in (select id from excluded_users))`;
 const sessRows = await ro(`
@@ -58,12 +70,17 @@ const sessRows = await ro(`
     and (s.started_at >= ${sqlStr(floorIso)}
          or exists (select 1 from public.analytics_events e where e.session_id = s.id and e.ts >= ${sqlStr(floorIso)}))`);
 const events = [];
-for (let d = prevFrom; d <= today; d = addDays(d, 1)) {
-  const a = new Date(startOfDay(d)).toISOString(), b = new Date(startOfDay(addDays(d, 1))).toISOString();
-  const rows = await ro(`select e.session_id, e.name, e.props, e.ts from public.analytics_events e
-    where e.app = 'michi' and e.ts >= ${sqlStr(a)} and e.ts < ${sqlStr(b)} and e.session_id in (${webSessions})`);
-  events.push(...rows);
+const days = []; for (let d = floorDay; d <= today; d = addDays(d, 1)) days.push(d);
+for (let i = 0; i < days.length; i += 6) {
+  const batch = await Promise.all(days.slice(i, i + 6).map((d) => {
+    const a = new Date(startOfDay(d)).toISOString(), b = new Date(startOfDay(addDays(d, 1))).toISOString();
+    return ro(`select e.session_id, e.name, e.props, e.ts from public.analytics_events e
+      where e.app = 'michi' and e.ts >= ${sqlStr(a)} and e.ts < ${sqlStr(b)} and e.session_id in (${webSessions})`);
+  }));
+  for (const rows of batch) events.push(...rows);
+  if (days.length > 20) process.stdout.write(`\r  events through ${days[Math.min(i + 5, days.length - 1)]}: ${events.length}`);
 }
+if (days.length > 20) process.stdout.write("\n");
 const userIds = [...new Set(sessRows.map((r) => r.user_id))];
 const meta = new Map();
 for (let i = 0; i < userIds.length; i += 500) {
@@ -194,6 +211,55 @@ for (const p of people) if (p.first) p.first.landingCtaEnter = false;
   }
 }
 
+// ---------- tracking coverage: when each event the metrics read first appeared ----------
+// A stray test event must not make a metric look tracked (one landing press on 09-26 did): tracking
+// starts on the first day that opens a 7-day run with 5 or more events. Rare events (save errors) take
+// their start from config/ftue-changes.json "trackingStarts", which also overrides anything else.
+const dayCounts = await ro(`
+  select k, to_char(ts at time zone 'America/Los_Angeles', 'YYYY-MM-DD') as d, count(*)::int as n from (
+    select case
+      when name = 'landing.cta' and props->>'cta' like 'enter\\_%' then 'landing.cta:enter_'
+      when name = 'card.search' then 'card.search:' || coalesce(props->>'kind', '')
+      else name end as k, ts
+    from public.analytics_events where app = 'michi' and ts > '2026-01-01'
+      and name in ('session.start','page.view','card.add','account.created','landing.cta','wizard.shown','wizard.create','card.search',
+                   'taste.used','demo.theme_search','similar_words.searched','save_error.shown','holiday.popup_shown')
+    union all select 'from_uid', ts from public.analytics_events where app = 'michi' and ts > '2026-01-01' and props ? 'from_uid'
+    union all select 'viewport_w', ts from public.analytics_events where app = 'michi' and ts > '2026-01-01' and name = 'session.start' and props ? 'viewport_w'
+  ) x group by 1, 2`);
+const FIRST = {};
+{
+  const by = {}; for (const r of dayCounts) (by[r.k] = by[r.k] || []).push(r);
+  for (const [k, rows] of Object.entries(by)) {
+    rows.sort((x, y) => (x.d < y.d ? -1 : 1));
+    for (const r of rows) { const end = addDays(r.d, 7); const n = rows.filter((x) => x.d >= r.d && x.d < end).reduce((a, x) => a + x.n, 0); if (n >= 5) { FIRST[k] = r.d; break; } }
+  }
+  const over = JSON.parse((await import("node:fs")).readFileSync(join(ROOT, "config", "ftue-changes.json"), "utf8")).trackingStarts || {};
+  for (const [k, v] of Object.entries(over)) if (!k.startsWith("_")) FIRST[k] = v;
+}
+const firstSession = (await ro(`select to_char(min(started_at) at time zone 'America/Los_Angeles', 'YYYY-MM-DD') as d
+  from public.analytics_sessions where app = 'michi' and platform = 'web'`))[0].d;
+
+function weekRecord(w) {
+  const rec = { report: "Michi weekly new-user numbers (ANA-018)", week: w.monday, from: w.from, to: w.to, collectedAt: new Date(now).toISOString(),
+    dayTz: "America/Los_Angeles", trackingFirstSeen: FIRST, firstStoredSession: firstSession };
+  if (!firstSession || w.to < firstSession) return { ...rec, status: "missing", why: `no Michi website sessions are stored before ${firstSession}` };
+  rec.status = w.from < firstSession ? "partial" : "complete";
+  if (rec.status === "partial") rec.why = `sessions and events start ${firstSession}, mid-week`;
+  rec.metrics = measure(w);
+  rec.saveErrors = saveErrors(w);
+  rec.changes = changes(w);
+  return rec;
+}
+const stored = [];
+mkdirSync(join(BASE, "weeks"), { recursive: true });
+for (const w of [...new Map([P, ...targets].map((x) => [x.monday, x])).values()]) {
+  const rec = weekRecord(w);
+  writeFileSync(join(BASE, "weeks", `${w.monday}.json`), JSON.stringify(rec, null, 1));
+  stored.push(`${w.monday} ${rec.status}${rec.metrics ? ` (${rec.metrics.newUsers} new)` : ""}`);
+}
+console.log(`stored ${stored.length} week files: ${stored.join(", ")}`);
+
 const thisWeek = measure(W), weekBefore = measure(P);
 const numbers = {
   report: "Michi weekly new-user report (ANA-018)", collectedAt: new Date(now).toISOString(), dayTz: "America/Los_Angeles",
@@ -305,3 +371,96 @@ if (!process.argv.includes("--no-charts")) {
   for (const p of r.problems) console.log("PROBLEM " + p);
 }
 console.log(`wrote ${OUT}`);
+
+// ---------- trends: redrawn from every stored week file ----------
+{
+  const { readdirSync, readFileSync } = await import("node:fs");
+  const recs = readdirSync(join(BASE, "weeks")).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort()
+    .map((f) => JSON.parse(readFileSync(join(BASE, "weeks", f), "utf8")));
+  const first = recs[recs.length - 1].trackingFirstSeen || {};
+  const cfg = JSON.parse(readFileSync(join(ROOT, "config", "ftue-changes.json"), "utf8")).changes;
+  // Each trend: lines, the events each line needs, and how to read a point from a week's numbers.
+  const R = (r) => (r ? { value: r.pct, count: r.count, n: r.n } : null);
+  const sumRate = (h, ks) => { const count = ks.reduce((a, k) => a + h[k].count, 0), n = h[ks[0]].n; return { value: n ? Math.round((1000 * count) / n) / 10 : null, count, n }; };
+  const TRENDS = [
+    { id: "new-people", title: "New people per week", yLabel: "People", pct: false, marks: ["from_uid"],
+      lines: [{ name: "New people", needs: ["page.view", "session.start"], get: (m) => ({ value: m.newUsers, count: m.newUsers, n: m.newUsers, noSmall: true }) }],
+      note: "Website only; our own, QA and automated accounts excluded. Before guest-to-account linking, a guest who signed up can count twice." },
+    { id: "signed-up", title: "New people who signed up in their first week", yLabel: "Percent of new people", pct: true, marks: ["from_uid"],
+      lines: [{ name: "Signed up", needs: ["account.created"], get: (m) => R(m.signups) }] },
+    { id: "only-looked", title: "New people who only looked at pages and did nothing", yLabel: "Percent of new people", pct: true,
+      lines: [{ name: "Only looked", needs: ["page.view"], get: (m) => sumRate(m.howFar, ["saw_one_page", "pages_only"]) }],
+      note: "First visit only. Pressing a landing-page button counts as arriving, not doing something." },
+    { id: "no-cards", title: "New people who left their first visit with no cards at all", yLabel: "Percent of new people", pct: true,
+      lines: [{ name: "No cards", needs: ["card.add"], get: (m) => R(m.cardsPlaced.cardsInBindersAnyWayNone) }],
+      note: "Counts cards placed by hand, by a fill, by the wizard or in a starter binder." },
+    { id: "placed-by-hand", title: "New people who placed a card themselves on their first visit", yLabel: "Percent of new people", pct: true,
+      lines: [{ name: "Placed a card", needs: ["card.add"], get: (m) => R(m.firstVisitSteps.firstCardByHand) }] },
+    { id: "start-a-binder", title: "\"Start a binder\" on the landing page: people at each step", yLabel: "People", pct: false,
+      lines: [
+        { name: "Pressed it", needs: ["landing.cta:enter_"], get: (m) => ({ value: m.startABinderFunnel.n, count: m.startABinderFunnel.n, n: m.startABinderFunnel.n }) },
+        { name: "Opened wizard", needs: ["landing.cta:enter_", "wizard.shown"], get: (m) => ({ value: m.startABinderFunnel.openedWizard.count, count: m.startABinderFunnel.openedWizard.count, n: m.startABinderFunnel.n }) },
+        { name: "Made a binder", needs: ["landing.cta:enter_", "wizard.create"], get: (m) => ({ value: m.startABinderFunnel.createdBinder.count, count: m.startABinderFunnel.createdBinder.count, n: m.startABinderFunnel.n }) },
+        { name: "Placed a card", needs: ["landing.cta:enter_"], get: (m) => ({ value: m.startABinderFunnel.placedByHand.count, count: m.startABinderFunnel.placedByHand.count, n: m.startABinderFunnel.n }) },
+      ], note: "Steps anywhere in the first visit. Made a binder = with the wizard. Before 2026-12-28 the button opened Home, not the wizard." },
+    { id: "search-use", title: "New people who used each search on their first visit", yLabel: "Percent of new people", pct: true, marks: ["taste.used", "similar_words.searched"],
+      lines: [
+        { name: "Look-alike", needs: ["card.search:similar"], get: (m) => R(m.search.newUsersFirstVisit.similarity) },
+        { name: "Theme", needs: ["demo.theme_search"], get: (m) => R(m.search.newUsersFirstVisit.theme) },
+        { name: "Color", needs: ["card.search:color"], get: (m) => R(m.search.newUsersFirstVisit.color) },
+      ], note: "Look-alike = Similar; also Find similar in the card browser once that was tracked. Theme = mostly the random Theme button. Color = the press that opens the sheet." },
+    { id: "came-back-next-day", title: "New people who came back the next day", yLabel: "Percent of new people", pct: true,
+      lines: [{ name: "Came back", needs: ["page.view"], get: (m) => R(m.cameBackD1.newUsers) }],
+      note: "Only people whose next Pacific day is over. A guest on a new browser counts as a new guest, so this is a floor." },
+    { id: "save-errors", title: "Save errors: \"A change didn't save\" banners", yLabel: "Count", pct: false, saveErrors: true,
+      lines: [
+        { name: "Banners", needs: ["save_error.shown"], get: (_, se) => ({ value: se.incidents, count: se.incidents, n: se.incidents, noSmall: true }) },
+        { name: "People", needs: ["save_error.shown"], get: (_, se) => ({ value: se.people, count: se.people, n: se.people, noSmall: true }) },
+      ], note: "Every website member and guest, not just new people. Tracked from 2026-12-24; losses with no banner are not visible." },
+  ];
+  const LABELS = { from_uid: "sign-in linking starts", "taste.used": "browser look-alike tracked", "similar_words.searched": "typed themes tracked",
+    "landing.cta:enter_": "Start a binder tracked", "wizard.shown": "wizard tracked", "wizard.create": "wizard tracked", "card.search:similar": "look-alike tracked",
+    "demo.theme_search": "Theme tracked", "card.search:color": "Color tracked", "save_error.shown": "save errors tracked", "account.created": "sign-ups tracked",
+    "card.add": "cards tracked", "page.view": "pages tracked", "session.start": "visits tracked" };
+  const trendsOut = { collectedAt: new Date(now).toISOString(), weeks: recs.map((r) => ({ week: r.week, status: r.status, why: r.why || null })), charts: {} };
+  const items = [];
+  for (const scope of ["all", "last8"]) {
+    let use = recs.filter((r) => r.status !== "missing" || scope === "all");
+    if (scope === "last8") use = use.slice(-8);
+    else { const i = use.findIndex((r) => r.status !== "missing"); use = use.slice(Math.max(0, i)); }
+    const weeks = use.map((r) => r.week);
+    for (const t of TRENDS) {
+      const series = t.lines.map((ln) => ({ name: ln.name, points: use.map((r) => {
+        if (r.status === "missing" || !r.metrics) return { value: null, why: r.why };
+        const starts = ln.needs.map((k) => first[k]);
+        if (starts.some((d) => !d || d > r.to)) return { value: null, why: `not tracked yet (${ln.needs.filter((k) => !first[k] || first[k] > r.to).join(", ")})` };
+        const p = ln.get(r.metrics, r.saveErrors || {});
+        if (!p || p.value == null) return { value: null, why: "no base" };
+        return { ...p, small: !p.noSmall && p.n < SMALL, partial: r.status === "partial" || starts.some((d) => d > r.from) };
+      }) }));
+      const markers = [];
+      for (const c of cfg) if (c.charts === "all" || c.charts.includes(t.id)) markers.push({ week: mondayOf(c.date), label: c.label });
+      for (const k of t.marks || []) if (first[k]) markers.push({ week: mondayOf(first[k]), label: LABELS[k] || `${k} tracked` });
+      for (const k of new Set(t.lines.flatMap((l) => l.needs))) if (first[k] && weeks.indexOf(mondayOf(first[k])) > 0) markers.push({ week: mondayOf(first[k]), label: `${LABELS[k] || k + " tracked"} ${first[k].slice(5)}` });
+      const keep = markers.filter((m, i, a) => weeks.includes(m.week) && a.findIndex((x) => x.week === m.week && x.label === m.label) === i);
+      const bases = use.map((r, i) => { const p = series.map((x) => x.points[i]).find((q) => q.value != null); return t.pct ? (p ? p.n : null) : (r.metrics ? r.metrics.newUsers : null); });
+      const lastP = series[0].points.filter((p) => p.value != null).slice(-1)[0];
+      const spec = { title: t.title, yLabel: t.yLabel, pct: t.pct, weeks, bases, series, markers: keep,
+        subtitle: scope === "last8" ? `Last 8 weeks, ${weeks[0]} to ${addDays(weeks[weeks.length - 1], 6)}` : `Every week with data, ${weeks[0]} to ${addDays(weeks[weeks.length - 1], 6)}`,
+        note: t.note || "", baseNote: t.saveErrors ? "" : t.pct ? "n = people the week's rate is out of." : "n = new people that week." };
+      if (t.saveErrors) spec.bases = null;
+      items.push({ id: `${scope}/${t.id}`, spec });
+      (trendsOut.charts[t.id] = trendsOut.charts[t.id] || {})[scope] = { weeks, series: series.map((s) => ({ name: s.name, points: s.points })), markers: keep };
+    }
+  }
+  mkdirSync(join(BASE, "trends"), { recursive: true });
+  writeFileSync(join(BASE, "trends", "trends.json"), JSON.stringify(trendsOut, null, 1));
+  if (!process.argv.includes("--no-charts")) {
+    const { renderTrends } = await import("./lib/ftue-trend.mjs");
+    for (const scope of ["all", "last8"]) {
+      const r = await renderTrends(items.filter((i) => i.id.startsWith(scope + "/")).map((i) => ({ ...i, id: i.id.split("/")[1] })), join(BASE, "trends", scope));
+      for (const d of r) if (d.issues.length) console.log(`CHECK trends/${scope}/${d.id}: ${d.issues.slice(0, 3).join(" | ")}`);
+    }
+    console.log(`trends: ${items.length} charts in ${join(BASE, "trends")}`);
+  }
+}

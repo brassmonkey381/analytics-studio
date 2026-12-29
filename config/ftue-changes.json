@@ -1,0 +1,56 @@
+{
+  "_doc": "Site and traffic changes drawn as dotted lines on the weekly Michi new-user trend charts (scripts/ftue-week.mjs, ANA-018). Each mark sits on the week containing `date` (Pacific) and says the line is unfair to read straight across that week. `charts` lists trend ids, or \"all\". Tracking starts (an event first appearing) are marked automatically from the data and do not belong here. Dates are when the change reached users as far as the Michi git log and the event stream show; add a line when a first-run screen, the landing page or the traffic mix changes.",
+  "changes": [
+    {
+      "date": "2026-10-29",
+      "label": "Reddit ads start",
+      "charts": "all",
+      "source": "campaign-results.json first rd_* arrivals 2026-10-29; memory: ads live 2026-10-29"
+    },
+    {
+      "date": "2026-11-05",
+      "label": "new-binder wizard + guide",
+      "charts": [
+        "only-looked",
+        "no-cards",
+        "placed-by-hand",
+        "start-a-binder"
+      ],
+      "source": "michi 5acb59db, 3ea60d95 (2026-11-05)"
+    },
+    {
+      "date": "2026-11-17",
+      "label": "redesign live, landing v2",
+      "charts": "all",
+      "source": "michi d5bcc783, 045e8fdc (2026-11-17)"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "holiday offer popup",
+      "charts": [
+        "only-looked",
+        "no-cards",
+        "placed-by-hand",
+        "came-back-next-day"
+      ],
+      "source": "first holiday.popup_shown 2026-11-26"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "Start a binder opens wizard",
+      "charts": [
+        "start-a-binder",
+        "only-looked",
+        "placed-by-hand"
+      ],
+      "source": "michi 4fbe7058 (MIC-119), 2026-12-28 23:36"
+    }
+  ],
+  "trackingStarts": {
+    "_doc": "Overrides for when an event's tracking started (Pacific date), for events too rare for the data rule (5+ events in a 7-day run) to find.",
+    "save_error.shown": "2026-12-24"
+  },
+  "trackingStartsSource": {
+    "save_error.shown": "michi 1d08dcc0, live on the website 2026-12-24 ~20:20 PT (MIC-100)"
+  }
+}

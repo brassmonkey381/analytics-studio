@@ -508,26 +508,44 @@ everyone who used it is excluded — because those are not the same fact.
 
 ## Weekly Michi new-user report
 
-`node scripts/ftue-week.mjs` (ANA-018, added 2026-12-29). One 7-day window, by
-default the 7 full Pacific days before today, next to the 7 days before that;
-`--from` / `--to` pick another window and `--no-charts` skips the PNGs. Read-only
-on the Michi database, website only.
+`node scripts/ftue-week.mjs` (ANA-018, added 2026-12-29). By default the latest
+full Monday-to-Sunday Pacific week, next to the week before; `--week <date>` picks
+the week containing a date, `--weeks 24` backfills the last 24 weeks (about 2.5
+minutes; the default run is about 20 seconds) and `--no-charts` skips the PNGs.
+Read-only on the Michi database, website only.
 
-It writes `state/ftue-week/<from>_<to>/` (gitignored): `numbers.json` (counts
-only, no ids), `findings.md` and 7 charts: how far new users get in the first
-visit, where one-visit people left, the "Start a binder" funnel, cards placed,
-search use, came back the next day, and new people by device and account. Every
-rate carries its count and base; a base under 15 people is marked small. It also
-lists Michi commits in the window that touch tracking or first-run screens, since
-those make a week-on-week comparison unfair.
+Everything lands in `state/ftue-week/` (gitignored):
+
+- `weeks/<monday>.json`: one numbers file per week, counts only, no ids. Each
+  says `complete`, `partial` (tracking began mid-week) or `missing` (no stored
+  sessions; Michi's stream starts 2026-08-05) and why.
+- `<monday>_<sunday>/`: the latest week's `numbers.json`, `findings.md` and 7
+  comparison charts (how far new users get in the first visit, where one-visit
+  people left, the "Start a binder" funnel, cards placed, search use, came back
+  the next day, new people by device). It also lists Michi commits in the week
+  that touch tracking or first-run screens.
+- `trends/all/` and `trends/last8/`: 9 line charts each, redrawn every run from
+  all stored week files, so each Monday adds a point. `trends/trends.json` holds
+  the plotted points.
+
+Trend rules: one metric per chart; every rate carries its count and base; a base
+under 15 is a grey point; the week a metric's tracking started is a hollow point
+and earlier weeks are not drawn (never zero). Tracking starts come from the data
+(the first day opening a 7-day run with 5+ events, so a stray test event does not
+count) and are marked with a dotted line. Site and traffic changes that make a
+line unfair to read across are dotted lines too, listed by hand in
+`config/ftue-changes.json`: add one when a first-run screen, the landing page or
+the traffic mix changes. A default run recomputes the last two weeks with less
+history than a backfill, so a stored week can move by a person or so.
 
 Definitions are Triage's 2026-12-28 study
 (`triage-studio/state/ftue/2026-12-28/DEFINITIONS.md`), ported into
 `scripts/lib/ftue.mjs`. That file lists the three differences: Pacific days,
 "new" checked against all history, and the study's corrections built in. The
 chart renderer (`scripts/lib/ftue-render.mjs`) borrows playwright-core from
-michi-maker's `node_modules` and runs Edge headless. Not in `run-daily.ps1`:
-Triage runs it weekly.
+michi-maker's `node_modules` and runs Edge headless; the trend lines use
+`scripts/lib/ftue-trend.mjs`, same browser. Not in `run-daily.ps1`: Triage runs it
+weekly.
 
 ## Events lane
 
