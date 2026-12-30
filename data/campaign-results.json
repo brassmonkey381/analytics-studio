@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-29T18:13:49.999Z",
+  "collectedAt": "2026-12-30T18:50:49.826Z",
   "scope": "All time. Excludes our own and QA accounts, verification codes (test_), and OAuth callback UUIDs; a person counts once per row. went_further = did more than land; members = arrived anonymous and gained an identity (ground truth, not the submitted sign-up); came_back = had a later session. utm_* are what the landing URL carried; code is null when the link had none.",
   "columns": [
     "app",
@@ -130,6 +130,20 @@
     },
     {
       "app": "michi-maker",
+      "code": null,
+      "utm_source": "instagram",
+      "utm_campaign": "ig_bio",
+      "utm_content": "link_in_bio",
+      "arrivals": 45,
+      "people": 42,
+      "went_further": 38,
+      "members": 6,
+      "came_back": 8,
+      "first_seen": "2026-11-18 00:18:21.881785+00",
+      "last_seen": "2026-12-30 15:29:12.39122+00"
+    },
+    {
+      "app": "michi-maker",
       "code": "rd_rainbow_image",
       "utm_source": "reddit",
       "utm_campaign": "michi_wizard_2026_11",
@@ -141,20 +155,6 @@
       "came_back": 7,
       "first_seen": "2026-11-07 14:24:32.73065+00",
       "last_seen": "2026-11-09 03:48:35.654833+00"
-    },
-    {
-      "app": "michi-maker",
-      "code": null,
-      "utm_source": "instagram",
-      "utm_campaign": "ig_bio",
-      "utm_content": "link_in_bio",
-      "arrivals": 32,
-      "people": 31,
-      "went_further": 29,
-      "members": 5,
-      "came_back": 5,
-      "first_seen": "2026-11-18 00:18:21.881785+00",
-      "last_seen": "2026-12-23 17:50:38.530677+00"
     },
     {
       "app": "michi-maker",
@@ -659,6 +659,20 @@
       "came_back": 0,
       "first_seen": "2026-12-22 06:32:11.007629+00",
       "last_seen": "2026-12-22 06:32:11.007629+00"
+    },
+    {
+      "app": "michi-maker",
+      "code": null,
+      "utm_source": null,
+      "utm_campaign": "ig_bio",
+      "utm_content": null,
+      "arrivals": 1,
+      "people": 1,
+      "went_further": 1,
+      "members": 1,
+      "came_back": 1,
+      "first_seen": "2026-12-30 00:28:40.598855+00",
+      "last_seen": "2026-12-30 00:28:40.598855+00"
     },
     {
       "app": "michi-maker",
