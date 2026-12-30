@@ -72,7 +72,7 @@ $coverageRequestsExit = $LASTEXITCODE
 $wishlistExit = $LASTEXITCODE
 
 # Sources lane (ANA-015): visits sent by AI assistants and search engines, per site. Non-fatal.
-& node (Join-Path $root "scriptssources.mjs") 2>&1 | Out-File $log -Append -Encoding utf8
+& node (Join-Path $root "scripts\sources.mjs") 2>&1 | Out-File $log -Append -Encoding utf8
 $sourcesExit = $LASTEXITCODE
 
 "collect exit=$collectExit report exit=$reportExit events exit=$eventsExit eventsReport exit=$eventsReportExit campaigns exit=$campaignsExit reddit exit=$redditExit plans exit=$plansExit shares exit=$sharesExit usage exit=$usageExit economy exit=$economyExit geo exit=$geoExit newuser-geo exit=$newuserGeoExit coverage-requests exit=$coverageRequestsExit wishlist exit=$wishlistExit sources exit=$sourcesExit" | Out-File $log -Append -Encoding utf8
