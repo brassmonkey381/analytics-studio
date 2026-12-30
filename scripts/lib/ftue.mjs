@@ -23,7 +23,7 @@ const dayStr = (n) => new Date(n * DAY).toISOString().slice(0, 10);
 // Events the app fires by itself (something was SHOWN), as opposed to something the person did.
 export const AUTO_EVENTS = new Set(["session.start", "page.leave", "holiday.popup_shown", "walkthrough.shown", "walkthrough.step", "walkthrough.celebration",
   "signin.perk_shown", "prompt.shown", "puzzle.offer_shown", "wizard.shown", "cap.gate_shown", "returned_binder.shown", "wishlist.shown",
-  "feedback.shown", "taste.used", "auth.link_exists", "auth.callback_failed", "save_error.shown", "account.created", "auth.login", "wizard.cap_ask", "csv.analyzed"]);
+  "feedback.shown", "taste.used", "auth.link_exists", "auth.callback_failed", "save_error.shown", "account.created", "auth.login", "wizard.cap_ask", "csv.analyzed", "app.error", "net.fail"]);
 export const NOT_DOING = new Set([...AUTO_EVENTS, "page.view", "landing.cta", "landing.skip"]);
 
 export const normRoute = (r) => {
@@ -127,7 +127,7 @@ function countFeatures(events) {
       case "puzzle.guess_submitted": f.puzzleGuesses++; break;
       case "binder.public": if (p.public) f.share++; break;
       case "page.picture": case "share.hires": case "card.picture": f.share++; break;
-      case "csv.analyzed": case "csv.import": case "demo.csv_import": f.csv++; break;
+      case "csv.analyzed": case "csv.import": case "demo.csv_import": case "csv.import_started": f.csv++; break;
       case "collector.binder": if (typeof p.pockets === "number") f.cardsFromCollector += p.pockets; break;
       case "pocket.move": f.pocketMoves++; break;
       case "pocket.clear": f.pocketClears++; break;

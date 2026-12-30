@@ -481,6 +481,59 @@
       ],
       "failure": true
     },
+    "_csvFunnelDoc": "CSV import funnel (michi 142839c0, live 2026-12-30, MIC-128; web). csv.sheet_opened {demo, guest_gated} -> csv.file_chosen {bytes,type,ext,rows,cols,format} -> csv.analyzed (shape, skipped for the example import) -> csv.import_started {demo,cards,copies,format,source} -> csv.import (real) or demo.csv_imported (example) or csv.import_failed. csv.import_failed.reason is cap | save | unreadable_file from 2026-12-30; before that 'parse' was mislabelled and meant the portfolio save to the database failed, not a parse error (12 of 89 such failures Sep-Dec followed the example import). New failure props: step (create_portfolio | insert_entries), cap, error_class, code, scrubbed message, demo, format, first_bad_row. format is tcgplayer | collectr | pricecharting | headerless | list | other | empty.",
+    "csv.sheet_opened": {
+      "label": "Opened the CSV import sheet",
+      "stage": "activation",
+      "apps": [
+        "michi"
+      ]
+    },
+    "csv.file_chosen": {
+      "label": "Chose a CSV file",
+      "stage": "activation",
+      "apps": [
+        "michi"
+      ]
+    },
+    "csv.analyzed": {
+      "label": "Pasted or loaded a CSV (shape read)",
+      "stage": "activation",
+      "apps": [
+        "michi"
+      ]
+    },
+    "csv.import_started": {
+      "label": "Started a CSV import",
+      "stage": "activation",
+      "apps": [
+        "michi"
+      ]
+    },
+    "demo.csv_imported": {
+      "label": "Example import finished",
+      "stage": "activation",
+      "apps": [
+        "michi"
+      ]
+    },
+    "_glitchDoc": "app.error and net.fail (michi 142839c0, live 2026-12-30, MIC-128; web only). app.error {kind: js|promise, message scrubbed (names and ids become ... and <id>), file, line, col, route}, at most 8 per page load. net.fail {server: app|data|site, path with ids replaced, method, status, online, route}, our own hosts only, skipping analytics calls, 401, 406 and aborted requests, at most 15 per page load. Before 2026-12-30 no row does not mean no error: it was not tracked. Neither counts as the person doing something (scripts/lib/ftue.mjs AUTO_EVENTS).",
+    "app.error": {
+      "label": "Hit a page error",
+      "stage": "engagement",
+      "apps": [
+        "michi"
+      ],
+      "failure": true
+    },
+    "net.fail": {
+      "label": "A request to our servers failed",
+      "stage": "engagement",
+      "apps": [
+        "michi"
+      ],
+      "failure": true
+    },
     "scan.failed": {
       "label": "Scan failed",
       "stage": "activation",
@@ -489,7 +542,7 @@
       ],
       "failure": true
     },
-    "_saveErrorDoc": "save_error.* (michi 695b260, live on the website about 20:20 PT 2026-12-24, MIC-100; web only). .shown fires when the 'A change didn't save' banner appears; group it by props.edit and props.error_class. The rest join to it on props.incident_id: .reload / .reload_failed / .dismissed are what the member did next, .checked carries counts of cards, art and other items affected plus whether the server was compared, .put_back carries tried / restored / skipped / failed. Read by ts, not insert time: offline events arrive late. No card names or titles are sent. The release checks used a mocked server, so no rows before the first real failure is not proof of a fault. First read planned 2026-12-31: people affected, top cause, how often put_back restored everything, and 1-7 day return rate against active members with no .shown that week.",
+    "_saveErrorDoc": "save_error.* (michi 695b260, live on the website about 20:20 PT 2026-12-24, MIC-100; web only). .shown fires when the 'A change didn't save' banner appears; group it by props.edit and props.error_class. The rest join to it on props.incident_id: .reload / .reload_failed / .dismissed are what the member did next, .checked carries counts of cards, art and other items affected plus whether the server was compared, .put_back carries tried / restored / skipped / failed. Read by ts, not insert time: offline events arrive late. No card names or titles are sent. The release checks used a mocked server, so no rows before the first real failure is not proof of a fault. First read planned 2026-12-31: people affected, top cause, how often put_back restored everything, and 1-7 day return rate against active members with no .shown that week. From michi 22d8d0ba (MIC-129, 2026-12-30) .shown also carries the real database code and `where` (table or constraint name).",
     "save_error.shown": {
       "label": "Saw a change-didn't-save banner",
       "stage": "engagement",
@@ -1280,7 +1333,8 @@
       ]
     },
     "_underscoreNamesDoc": "arrange_open, arrange_pick, complete_open and complete_pick are the sheets' own pre-existing spellings (ArrangeSheet.tsx, CompletePageSheet.tsx), emitted since September and unregistered until 2026-10-22. They keep their underscores because rows already carry them; a rename would split each tool's history in two. complete_open and complete_pick carry guest: boolean since michi 5a83ee0 (guests can open Complete once as their Fill page taste).",
-    "_cardAddViaDoc": "card.add carries `via` from 2026-10-22: how the card got into the pocket. pocket (a path that did not say), browse_all / browse_set / browse_search / browse_similar / browse_theme (the pocket picker, read from the kit's browse state at pick time), multi (multi-select or Add to another binder), collection (a batch from the user's own cards), add_to_binder (from outside the editor), fill (Auto fill or Complete page), vunion, duplicate. Rows before that date have no via and read as 'unknown', not as 'pocket'. Found from @cardorg's 144-card night: every path said source:'manual', and the only way to see they browse sets with no search was the slots table."
+    "_cardAddViaDoc": "card.add carries `via` from 2026-10-22: how the card got into the pocket. pocket (a path that did not say), browse_all / browse_set / browse_search / browse_similar / browse_theme (the pocket picker, read from the kit's browse state at pick time), multi (multi-select or Add to another binder), collection (a batch from the user's own cards), add_to_binder (from outside the editor), fill (Auto fill or Complete page), vunion, duplicate. Rows before that date have no via and read as 'unknown', not as 'pocket'. Found from @cardorg's 144-card night: every path said source:'manual', and the only way to see they browse sets with no search was the slots table.",
+    "_sessionStartBrowserDoc": "session.start gains browser (e.g. 'edge 159') and os on michi web from 142839c0 (2026-12-30); earlier sessions only have viewport_w/h."
   },
   "_routesDoc": "page.view routes that carry intent. `intent: pricing` marks the pages that constitute *demonstrated* PRO awareness \u2014 the strongest awareness signal available until an impression event exists (see gaps.trial_awareness).",
   "routes": {
