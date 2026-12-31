@@ -23,8 +23,8 @@ const dayStr = (n) => new Date(n * DAY).toISOString().slice(0, 10);
 // Events the app fires by itself (something was SHOWN), as opposed to something the person did.
 export const AUTO_EVENTS = new Set(["session.start", "page.leave", "holiday.popup_shown", "walkthrough.shown", "walkthrough.step", "walkthrough.celebration",
   "signin.perk_shown", "prompt.shown", "puzzle.offer_shown", "wizard.shown", "cap.gate_shown", "returned_binder.shown", "wishlist.shown",
-  "feedback.shown", "taste.used", "auth.link_exists", "auth.callback_failed", "save_error.shown", "account.created", "auth.login", "wizard.cap_ask", "csv.analyzed", "app.error", "net.fail"]);
-export const NOT_DOING = new Set([...AUTO_EVENTS, "page.view", "landing.cta", "landing.skip"]);
+  "feedback.shown", "taste.used", "auth.link_exists", "auth.callback_failed", "save_error.shown", "account.created", "auth.login", "wizard.cap_ask", "csv.analyzed", "app.error", "net.fail", "signup.landing"]);
+export const NOT_DOING = new Set([...AUTO_EVENTS, "page.view", "landing.cta", "landing.skip", "auth.sheet_open"]);
 
 export const normRoute = (r) => {
   if (!r) return null;

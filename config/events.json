@@ -229,6 +229,28 @@
     },
     "_authCallbackFailedDoc": "auth.callback_failed { provider, stage: refused|exchange|no_session, code, message } - michi 56e3760, deploy.live 2026-11-07 10:40:12 UTC: a sign-in return ended without an account. stage is the closed qualifier; code is open; message is free text cut at 160 characters, so do not print it in a committed report without reading it. Zero rows before that stamp means cannot see, not no failures. NOISE: oauth_start and link_exists rows from 2026-11-07 09:49 to 10:09 UTC are mostly the owner troubleshooting a Google Workspace account issue on the owner's side, not a site fault (michi, 2026-11-07); they sit on fresh guest uids, so exclusions do not remove them.",
     "_authHopDoc": "auth.link_exists { provider } (michi-maker 7bc1d40): a guest tapped Create account with a Google account that already owns a michi account; GoTrue refused the link (identity_already_exists) and /auth-callback signs them into that account with one more hop instead, so the person is a returning user and their guest binder stays on the anonymous uid by design. From the same commit the web page stores campaign params, referrer, guest uid and analytics session id in sessionStorage at the tap (lib/authHop) and the return page load adopts them: session.start / landing_route carry the utm_* again, and session.start, account.created and auth.login carry from_uid and from_session. STITCH a guest session to the account it became with those two props, never by uid alone: the provider may mint a new uid.",
+    "auth.sheet_open": {
+      "label": "Opened the account sheet",
+      "stage": "acquisition",
+      "apps": [
+        "michi"
+      ]
+    },
+    "auth.signup_start": {
+      "label": "Started creating an account",
+      "stage": "acquisition",
+      "apps": [
+        "michi"
+      ]
+    },
+    "signup.landing": {
+      "label": "New account sent on after sign-up",
+      "stage": "acquisition",
+      "apps": [
+        "michi"
+      ]
+    },
+    "_signupStartDoc": "MIC-132 (michi-maker d1995b7a, deployed 799d5a5d 2026-12-30). auth.sheet_open { page, button, guest, pitch } fires once each time the account sheet opens, for every visitor; button is the label of the last press (aria-label, text or testid, up to 60 chars), pitch is true when the sheet opened with an upsell pitch. auth.signup_start { method: password|code|<oauth provider>, guest, page, button } fires when a create-account attempt starts; page and button come from the sheet that opened it. signup.landing { from, to, moved, visited } fires once about 400 ms after a brand-new account (created in the last 10 minutes) is signed in and its binder list has loaded; to is where it was sent (or from if it stayed), visited is true when this browser had already opened the wizard or a binder editor. signup.landing is dev-only (?dev=1, flag signup-wizard) until the flag goes live, so it is excluded from every number until then; a zero before that means not live, not no one moved. None of the three existed before 2026-12-30: a zero before that day means cannot see. The sign-up funnel's 'Where sign-ups start' table splits by page and button from these.",
     "demo.tricolor_search": {
       "label": "Tried tri-color search",
       "stage": "activation",
@@ -1537,6 +1559,12 @@
     {
       "id": "signup",
       "title": "Guest to account",
+      "split": {
+        "title": "Where sign-ups start",
+        "since": "2026-12-30",
+        "apps": ["michi"],
+        "note": "Per page and button that opened the account sheet (MIC-132). Opened: people with auth.sheet_open there. Started: auth.signup_start there. Made an account: account.created after their last sign-up start, which was there. One person can appear on several rows. Tracked from 2026-12-30; earlier days have no rows, which means not tracked, not no one."
+      },
       "question": "Do anonymous guests ever convert into real accounts, and does the upgrade actually complete?",
       "apps": [
         "michi",

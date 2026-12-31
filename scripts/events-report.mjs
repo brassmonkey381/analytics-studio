@@ -164,7 +164,27 @@ function funnel(f, appId) {
   return `<div class="funnel">
   <div class="q">${esc(f.question)}</div>
   ${scope}<table class="ftab">${rows}</table>
-</div>`;
+${splitTable(f, appId)}</div>`;
+}
+
+// Per entry point (MIC-132): which page and button opened the account sheet,
+// and how many of those people started and finished a sign-up from there.
+function splitTable(f, appId) {
+  const s = f.split;
+  if (!s) return "";
+  const since = s.since ? ` Tracked from ${esc(s.since)}.` : "";
+  if (!s.rows.length) {
+    return `<h5>${esc(s.title)}</h5><p class="empty">No account-sheet opens in this window.${since}</p>`;
+  }
+  const cell = (r, i, k) => `<td class="num hoverable"${hov(appId, "funnels", `${f.id}|split|${i}|${k}`)}>${r[k]}</td>`;
+  const body = s.rows
+    .map((r, i) => `<tr><td><code>${esc(r.page)}</code></td><td>${esc(r.button)}</td>${cell(r, i, "opened")}${cell(r, i, "started")}${cell(r, i, "made")}</tr>`)
+    .join("\n");
+  return `<h5>${esc(s.title)}</h5>
+<table class="tbl"><thead><tr><th>Page</th><th>Button</th><th class="num">Opened the sheet</th><th class="num">Started sign-up</th><th class="num">Made an account</th></tr></thead><tbody>
+${body}
+</tbody></table>
+${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}`;
 }
 
 function truthPanel(w) {
@@ -800,6 +820,12 @@ const md = [
         lines.push(`- **${s.users}** ${s.label}${s.ofTop != null ? ` (${s.ofTop}% of top)` : ""}${caveat}`);
       }
       lines.push(``);
+      if (f.split?.rows.length) {
+        lines.push(`#### ${f.split.title}`, ``, `| Page | Button | Opened the sheet | Started sign-up | Made an account |`, `| --- | --- | ---: | ---: | ---: |`);
+        const md = (x) => String(x).replace(/[|\\`]/g, " ");
+        for (const r of f.split.rows) lines.push(`| \`${md(r.page)}\` | ${md(r.button)} | ${r.opened} | ${r.started} | ${r.made} |`);
+        lines.push(``, `_${f.split.note ?? ""}_`, ``);
+      }
     }
     if (w.campaigns?.length) {
       lines.push(`### Print & QR campaigns`, ``, `| Campaign | People | Sessions | Converted on a visit | Signups carrying the code |`, `| --- | ---: | ---: | ---: | ---: |`);

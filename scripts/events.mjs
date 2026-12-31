@@ -179,6 +179,53 @@ function normalizeRoute(route) {
     .join("/");
 }
 
+// WHERE SIGN-UPS START (MIC-132). The account sheet records the page and the
+// button that opened it (auth.sheet_open) and the sign-up start carries the same
+// pair (auth.signup_start), so the signup funnel can be read per entry point.
+// An account.created is credited to the pair of that person's LAST sign-up start
+// before it. Button is a UI label, not a closed set, so rows are capped and the
+// tail folds into one "other" row; an email-shaped label is masked because this
+// lands in a committed counts file.
+const SPLIT_ROWS = 12;
+const cleanLabel = (s) =>
+  String(s ?? "").replace(/[\u0000-\u001f]/g, " ").replace(/[^\s@]+@[^\s@]+/g, "[email]").trim().slice(0, 60) || "(none)";
+function signupSplit(f, events, rosters, identity) {
+  const rows = new Map();
+  const row = (page, button) => {
+    const k = `${page}|${button}`;
+    if (!rows.has(k)) rows.set(k, { page, button, opened: new Set(), started: new Set(), made: new Set() });
+    return rows.get(k);
+  };
+  const pairOf = (e) => [normalizeRoute(e.props?.page) ?? "(none)", cleanLabel(e.props?.button)];
+  const lastStart = new Map();
+  const sorted = [...events].sort((a, b) => Date.parse(a.ts) - Date.parse(b.ts));
+  for (const e of sorted) {
+    if (e.name === "auth.sheet_open") row(...pairOf(e)).opened.add(e.user_id);
+    else if (e.name === "auth.signup_start") {
+      const pr = pairOf(e);
+      row(...pr).started.add(e.user_id);
+      lastStart.set(e.user_id, pr);
+    } else if (e.name === "account.created" && lastStart.has(e.user_id)) {
+      row(...lastStart.get(e.user_id)).made.add(e.user_id);
+    }
+  }
+  const all = [...rows.values()].sort(
+    (a, b) => b.opened.size - a.opened.size || b.started.size - a.started.size || a.page.localeCompare(b.page),
+  );
+  let shown = all.slice(0, SPLIT_ROWS);
+  const rest = all.slice(SPLIT_ROWS);
+  if (rest.length) {
+    const o = { page: "(other)", button: `${rest.length} more`, opened: new Set(), started: new Set(), made: new Set() };
+    for (const r of rest) for (const s of ["opened", "started", "made"]) for (const id of r[s]) o[s].add(id);
+    shown = [...shown, o];
+  }
+  const out = shown.map((r, i) => {
+    for (const s of ["opened", "started", "made"]) rosters.funnels[`${f.id}|split|${i}|${s}`] = roster(r[s], identity);
+    return { page: r.page, button: r.button, opened: r.opened.size, started: r.started.size, made: r.made.size };
+  });
+  return { title: f.split.title, since: f.split.since ?? null, note: f.split.note ?? null, rows: out };
+}
+
 function pct(n, d) {
   return d > 0 ? Math.round((n / d) * 1000) / 10 : null;
 }
@@ -637,7 +684,8 @@ function computeWindow(key, allSessionsIn, allEventsIn, days, identity) {
       rosters.funnels[`${f.id}|${st.id}`] = roster(next, identity);
       carried = next;
     }
-    funnels.push({ id: f.id, title: f.title, question: f.question, stages, scope });
+    const split = f.split && (f.split.apps ?? f.apps ?? []).includes(key) ? signupSplit(f, events, rosters, identity) : null;
+    funnels.push({ id: f.id, title: f.title, question: f.question, stages, scope, split });
   }
 
   // --- event / route / day rollups ---
@@ -935,6 +983,7 @@ function computeWindow(key, allSessionsIn, allEventsIn, days, identity) {
     "wizard.cap_ask": "chosen",
     "similar_words.searched": "game",
     "auth.callback_failed": "stage",
+    "auth.signup_start": "method",
     "page.picture": "via",
     "card.picture": "via",
     "prompt.shown": "prompt",
